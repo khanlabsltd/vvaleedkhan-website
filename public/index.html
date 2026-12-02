@@ -36,541 +36,112 @@
 <meta name="google-adsense-account" content="ca-pub-1356293872894760">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
 <style>
-  :root {
-    --red: #FF0000;
-    --red-deep: #CC0000;
-    --ink: #FFFFFF;
-    --ink-2: #F2F2F2;
-    --ink-3: #E6E6E6;
-    --paper: #000000;
-    --muted: #333333;
-    --brass: #000000;
-    --display: 'Space Grotesk', Arial, sans-serif;
-    --body: 'Lora', Georgia, serif;
-    --panel-w: 320px;
-  }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--ink);
-    color: var(--paper);
-    font-family: var(--body);
-    font-weight: 400;
-    line-height: 1.55;
-    overflow-x: hidden;
-  }
-  a { color: inherit; }
-  img { max-width: 100%; display: block; }
-
-  /* Film grain overlay for the painted, aged feel */
-  body::after {
-    content: "";
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    opacity: 0.07;
-    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
-    z-index: 50;
-  }
-
-  /* Red painted panel with torn edge */
-  .panel {
-    position: fixed;
-    top: 0; left: 0; bottom: 0;
-    width: var(--panel-w);
-    background: var(--red);
-    clip-path: polygon(0 0, 48% 0, 50% 6%, 47% 14%, 51% 22%, 46% 31%, 54% 40%, 52% 48%, 60% 57%, 58% 66%, 67% 74%, 64% 83%, 80% 90%, 77% 96%, 100% 100%, 0 100%);
-    z-index: 20;
-    display: flex;
-    flex-direction: column;
-    padding: 28px 0 28px 44px;
-    color: var(--ink);
-  }
-  .watch {
-    width: 64px; height: 64px;
-    margin-bottom: 40px;
-    animation: tick 6s steps(60) infinite;
-    transform-origin: 50% 60%;
-  }
-  @keyframes tick { to { transform: rotate(360deg); } }
-  .panel::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='p'><feTurbulence type='fractalNoise' baseFrequency='0.02 0.6' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23p)'/></svg>");
-    opacity: 0.18;
-    mix-blend-mode: multiply;
-    pointer-events: none;
-  }
-  .menu { list-style: none; margin: 0; padding: 0; }
-  .menu a {
-    display: block;
-    padding: 4px 0;
-    font-family: var(--display);
-    font-size: 34px;
-    letter-spacing: 0.04em;
-    text-decoration: none;
-    color: var(--ink);
-    transition: transform .35s cubic-bezier(.2,.8,.2,1), color .25s;
-  }
-  .menu a:hover, .menu a.active { color: var(--paper); transform: translateX(14px); }
-  .menu li:nth-child(1) a { margin-left: 0; }
-  .menu li:nth-child(2) a { margin-left: 24px; }
-  .menu li:nth-child(3) a { margin-left: 42px; }
-  .menu li:nth-child(4) a { margin-left: -8px; }
-  .menu li:nth-child(5) a { margin-left: 22px; }
-  .panel-foot {
-    margin-top: auto;
-    font-size: 13px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--paper);
-    padding-right: 40px;
-  }
-  .panel-foot a { text-decoration: underline; text-underline-offset: 4px; }
-
-  /* Paint splatter beyond the panel edge */
-  .drop {
-    position: fixed;
-    background: var(--red);
-    z-index: 19;
-    pointer-events: none;
-  }
-  .drop.blob { border-radius: 60% 40% 55% 45% / 50% 60% 40% 50%; }
-  .drop.round { border-radius: 50%; }
-
-  /* Main content */
-  main {
-    margin-left: 0;
-    position: relative;
-    z-index: 1;
-  }
-  section {
-    position: relative;
-    padding: 120px 64px;
-    min-height: 60vh;
-  }
-  .eyebrow {
-    font-size: 13px;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    color: var(--brass);
-    margin: 0 0 12px;
-  }
-  h1, h2, h3 { font-family: var(--display); font-weight: 700; margin: 0; line-height: 1.05; letter-spacing: -0.01em; }
-  h1 { font-size: clamp(44px, 6.5vw, 92px); text-transform: uppercase; }
-  h2 { font-size: clamp(34px, 4.2vw, 58px); text-transform: uppercase; margin-bottom: 36px; }
-  h3 { font-size: 34px; text-transform: uppercase; }
-  .lede { font-size: 19px; color: var(--muted); max-width: 620px; margin: 24px 0 0; }
-
-  /* Hero: black-and-white photograph with vignette */
-  .hero {
-    position: relative;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    padding-bottom: 96px;
-    overflow: hidden;
-    background: var(--ink);
-  }
-  .hero-photo {
-    position: absolute;
-    inset: 0;
-    background:
-      radial-gradient(ellipse at 60% 40%, #FFFFFF 0%, #EDEDED 50%, #DADADA 100%);
-    filter: grayscale(1) contrast(1.15);
-    transform: scale(1.06);
-    animation: drift 18s ease-in-out infinite alternate;
-  }
-  @media (max-width: 520px) { #entrepreneurialism h2 { font-size: clamp(26px, 8vw, 40px); } }
-  @keyframes drift { to { transform: scale(1.12) translate(-1%, 1%); } }
-  .hero-vignette {
-    position: absolute; inset: 0;
-    box-shadow: inset 0 0 220px 80px var(--ink);
-    pointer-events: none;
-  }
-  .hero-content { position: relative; z-index: 2; max-width: 900px; }
-  .hero h1 span { display: block; }
-  .hero h1 .reveal-line {
-    display: block;
-    transform: translateY(40px);
-    opacity: 0;
-    animation: lineUp .9s cubic-bezier(.2,.8,.2,1) forwards;
-  }
-  .hero h1 .reveal-line:nth-child(2) { animation-delay: .15s; }
-  .hero h1 .reveal-line:nth-child(3) { animation-delay: .3s; color: var(--red); }
-  @keyframes lineUp { to { transform: none; opacity: 1; } }
-  .cta-row { display: flex; gap: 14px; margin-top: 36px; flex-wrap: wrap; }
-  .btn {
-    display: inline-block;
-    padding: 14px 28px;
-    font-family: var(--display);
-    font-size: 22px;
-    letter-spacing: 0.06em;
-    text-decoration: none;
-    text-transform: uppercase;
-    border: 2px solid #000;
-    background: #000;
-    color: #fff;
-    transition: background .25s, color .25s, transform .25s;
-  }
-  .btn:hover { background: transparent; color: #000; transform: translateY(-3px); }
-  .btn.ghost { background: transparent; color: var(--paper); border-color: var(--paper); }
-  .btn.ghost:hover { background: var(--paper); color: var(--ink); }
-
-  /* Stats */
-  .stats {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0,1fr));
-    gap: 24px;
-    margin-top: 16px;
-  }
-  .stat { border-top: 3px solid var(--red); padding-top: 14px; }
-  .stat .num {
-    font-family: var(--display);
-    font-size: 84px;
-    line-height: 1;
-    color: var(--paper);
-  }
-  .stat .label { font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
-
-  /* Ventures */
-  .filters { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 28px; }
-  .chip {
-    background: transparent;
-    color: var(--paper);
-    border: 1.5px solid var(--paper);
-    padding: 8px 18px;
-    font-family: var(--body);
-    font-size: 14px;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    cursor: pointer;
-    transition: background .2s, color .2s;
-  }
-  .chip.on, .chip:hover { background: #000; border-color: #000; color: #fff; }
-  .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-    gap: 8px;
-  }
-  .card {
-    position: relative;
-    background: var(--ink-2);
-    border: 1px solid #CFCFCF;
-    padding: 24px;
-    min-height: 230px;
-    display: flex;
-    flex-direction: column;
-    transition: transform .35s cubic-bezier(.2,.8,.2,1), background .3s, border-color .3s;
-    overflow: hidden;
-  }
-  .card::before {
-    content: "";
-    position: absolute;
-    left: 0; top: 0; bottom: 0;
-    width: 6px;
-    background: var(--red);
-    transform: scaleY(0.25);
-    transform-origin: top;
-    transition: transform .45s cubic-bezier(.2,.8,.2,1);
-  }
-  .card:hover { transform: translateY(-6px); background: var(--ink-3); border-color: var(--red); }
-  .card:hover::before { transform: scaleY(1); }
-  .card.featured { border: 2px solid var(--red); }
-  
-  .card h3 { margin-bottom: 10px; }
-  .card p { margin: 0 0 auto; color: var(--muted); font-size: 16px; }
-  
-  .tag {
-    margin-top: 18px;
-    align-self: flex-start;
-    font-size: 12px;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    padding: 4px 10px;
-    border: 1px solid currentColor;
-    color: var(--brass);
-  }
-  
-  .card[hidden] { display: none; }
-
-  /* Timeline */
-  .timeline { position: relative; padding-left: 36px; border-left: 2px solid var(--red); }
-  .tl-item { position: relative; padding: 0 0 40px 24px; }
-  .tl-item::before {
-    content: "";
-    position: absolute;
-    left: -49px; top: 6px;
-    width: 18px; height: 18px;
-    background: var(--red);
-    border: 3px solid var(--ink);
-    border-radius: 50%;
-  }
-  .tl-year { font-family: var(--display); font-size: 40px; color: var(--red); line-height: 1; }
-  .tl-item h3 { font-size: 26px; margin: 6px 0 6px; }
-  .tl-item p { margin: 0; color: var(--muted); }
-
-  /* Thinking / blog */
-  .posts { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px,1fr)); gap: 18px; }
-  .post {
-    display: block;
-    padding: 22px;
-    background: #F2F2F2;
-    color: #000;
-    text-decoration: none;
-    transition: transform .3s, background .3s;
-  }
-  .post:hover { transform: translateY(-4px); background: #E6E6E6; }
-  .post .kicker { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); }
-  .post h3 { font-size: 26px; margin: 8px 0; color: #000; line-height: 1.02; }
-  .post p { margin: 0; font-size: 15px; color: #333; }
-
-  /* Contact */
-  .contact { background: #F2F2F2; color: #000; border-top: 6px solid var(--red); }
-  .contact h2 { color: var(--paper); }
-  .contact p { font-size: 18px; max-width: 560px; }
-  form { display: grid; gap: 12px; max-width: 560px; margin-top: 28px; }
-  input, textarea {
-    background: #FFFFFF;
-    color: #000;
-    border: 0;
-    padding: 14px 16px;
-    font-family: var(--body);
-    font-size: 16px;
-    outline: none;
-  }
-  input:focus, textarea:focus { box-shadow: 0 0 0 3px #000; }
-  textarea { min-height: 120px; resize: vertical; }
-  .socials { display: flex; flex-wrap: wrap; gap: 10px; }
-  .socials a { font-family: var(--display); font-size: 22px; letter-spacing: .06em; text-transform: uppercase; text-decoration: none; color: #000; border: 2px solid #000; padding: 6px 18px; transition: background .2s, color .2s; }
-  .socials a:hover { background: #000; color: #fff; }
-  .contact .btn { justify-self: start; }
-  
-
-  footer {
-    padding: 36px 64px;
-    font-size: 13px;
-    letter-spacing: .1em;
-    text-transform: uppercase;
-    color: var(--muted);
-    border-top: 1px solid #CFCFCF;
-  }
-
-  /* Our companies */
-  .co-title { font-family: var(--display); font-size: clamp(40px, 5.6vw, 76px); line-height: 0.95; text-transform: uppercase; margin: 0 0 40px; text-align: center; }
-  .co-title .dot { color: var(--red); }
-  .co-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; max-width: 1100px; margin: 0 auto; }
-  .co-card {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 18px;
-    min-height: 220px;
-    padding: 28px 20px;
-    background: var(--ink-2);
-    border: 1px solid #CFCFCF;
-    text-decoration: none;
-    transition: background .3s, border-color .3s, transform .35s cubic-bezier(.2,.8,.2,1);
-  }
-  .co-card:hover { background: var(--ink-3); border-color: var(--red); transform: translateY(-4px); }
-  .co-mark {
-    width: 72px; height: 72px;
-    border-radius: 50%;
-    background: #000;
-    color: #fff;
-    display: flex; align-items: center; justify-content: center;
-    font-family: var(--display);
-    font-size: 36px;
-  }
-  .co-name { font-size: 18px; letter-spacing: 0.02em; color: var(--paper); text-align: center; }
-  .co-name::after { content: " \203A"; color: var(--brass); }
-
-
-  .topnav { position: sticky; top: 0; z-index: 40; background: #FFFFFF; color: #000000; border-bottom: 4px solid #FF0000; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 28px; padding: 14px 64px; }
-  .topnav .brand { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 22px; font-weight: 700; letter-spacing: 0; color: #000000; text-decoration: none; }
-  .topnav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 0; padding: 0; }
-  .topnav a { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 16px; font-weight: 500; letter-spacing: 0; color: #000000; text-decoration: none; }
-  .topnav a:hover { text-decoration: underline; text-underline-offset: 4px; }
-  @media (max-width: 620px) { .topnav { padding: 12px 20px; } .topnav a { font-size: 19px; } }
-
-  /* Scroll reveal */
-  .reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s, transform .8s cubic-bezier(.2,.8,.2,1); }
-  .reveal.in { opacity: 1; transform: none; }
-
-  /* Responsive */
-  @media (max-width: 860px) {
-    :root { --panel-w: 210px; }
-    .menu a { font-size: 26px; }
-    section { padding: 72px 28px; }
-    .stats { grid-template-columns: 1fr; }
-    footer { padding: 28px; }
-  }
-  @media (max-width: 620px) {
-    :root { --panel-w: 0px; }
-    .panel { position: static; width: 100%; clip-path: none; padding: 20px; flex-direction: row; flex-wrap: wrap; gap: 14px; align-items: center; }
-    .watch { margin: 0; width: 44px; height: 44px; }
-    .menu { display: flex; flex-wrap: wrap; gap: 4px 14px; }
-    .menu a { font-size: 22px; padding: 0; }
-    .menu a:hover, .menu a.active { transform: none; }
-    .menu li:nth-child(n) a { padding-left: 0; margin-left: 0; }
-    .panel-foot { display: none; }
-    main { margin-left: 0; }
-    .hero { padding-bottom: 60px; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after { animation: none !important; transition: none !important; }
-    .reveal { opacity: 1; transform: none; }
-  }
+.hw{max-width:1440px;margin:0 auto;padding:0 40px}
+.strip{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding:12px 0;border-bottom:1px solid #000;font-family:var(--display);font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.mast{margin:0;padding:28px 0 16px;border-bottom:8px solid #000;text-align:center;font-family:var(--display);font-weight:700;font-size:clamp(64px,17vw,250px);letter-spacing:-.06em;line-height:.85}
+.mast i{font-style:normal;color:var(--red)}
+.cover{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));border-bottom:1px solid #000}
+.cover>div{padding:48px 40px 48px 0}
+.cover>div+div{padding:48px 0 48px 40px;border-left:1px solid #000;display:flex;flex-direction:column;justify-content:space-between;gap:32px}
+.cover h1{font-size:clamp(44px,6vw,92px);line-height:.95;margin:0 0 24px}
+.cover .lede{font-size:21px;line-height:1.6;max-width:560px;margin:0 0 32px}
+.btns{display:flex;flex-wrap:wrap;gap:16px}
+.big16{display:flex;align-items:flex-end;gap:24px;font-family:var(--display)}
+.big16 b{font-size:clamp(120px,16vw,240px);font-weight:700;letter-spacing:-.06em;line-height:.8;color:var(--red)}
+.big16 span{font-weight:700;font-size:20px;line-height:1.2;padding-bottom:12px}
+.facts{border-top:6px solid #000;padding-top:16px;font-family:var(--display);font-size:15px;line-height:1.5;font-weight:500;margin:0}
+.sec{padding:72px 0;border-bottom:1px solid #000}
+.sec>.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:36px}
+.sec h2{margin:0;font-size:clamp(40px,6vw,88px);letter-spacing:-.04em;line-height:.95}
+.sec .k{font-family:var(--display);font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.vl{border-top:3px solid #000}
+.vr{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:8px 24px;align-items:baseline;padding:30px 0;border-bottom:1px solid #000;text-decoration:none;color:#000}
+.vr:last-child{border-bottom:3px solid #000}
+.vr .n{font-family:var(--display);font-weight:700;color:var(--red);font-size:20px}
+.vr .t{display:block;font-family:var(--display);font-size:clamp(28px,3.6vw,46px);font-weight:700;letter-spacing:-.03em;line-height:1.05}
+.vr .d{display:block;font-size:18px;margin-top:6px;line-height:1.5}
+.vr .s{font-family:var(--display);font-weight:700;font-size:15px}
+a.vr:hover .t,a.vr:hover .s,a.vr:hover .d{color:var(--red)}
+.about{padding:72px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:48px;border-bottom:1px solid #000;align-items:start}
+.about blockquote{margin:0;font-size:clamp(30px,4vw,56px);line-height:1.15;letter-spacing:-.02em;padding-left:24px}
+.about p{margin:0 0 18px;font-size:20px;line-height:1.65}
+.contact{position:relative;border:3px solid #000;padding:56px;margin:72px 0}
+.contact::before{content:"";position:absolute;top:-3px;left:-3px;width:120px;height:20px;background:var(--red)}
+.contact h2{margin:0 0 16px;font-size:clamp(40px,7vw,96px);letter-spacing:-.04em;line-height:.95}
+.contact .mail{display:inline-block;font-family:var(--display);font-size:clamp(22px,3vw,40px);font-weight:700;text-decoration:none;border-bottom:4px solid var(--red)}
+.contact p{max-width:640px;font-size:20px;margin:0 0 24px}
+.hfoot{display:flex;flex-wrap:wrap;gap:16px 24px;justify-content:space-between;padding:22px 0 32px;border-top:8px solid #000;font-family:var(--display);font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.hfoot>span{display:flex;flex-wrap:wrap;gap:8px 24px}.hfoot>span:first-child{display:block}#entrepreneurialism .cards{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+@media(max-width:700px){.hw{padding:0 20px}.cover>div{padding:36px 0}.cover>div+div{padding:36px 0;border-left:0;border-top:1px solid #000}.vr{grid-template-columns:44px minmax(0,1fr)}.vr .s{grid-column:2}.contact{padding:32px 22px}}
 </style>
 </head>
 <body>
-<!-- build 2026-11-01 16:49 -->
-
 <header class="topnav">
-  <a class="brand" href="/">Waleed Khan</a>
-  <nav aria-label="Main">
-    <ul>
-      <li><a href="/#ventures">Ventures</a></li>
-      <li><a href="/entrepreneurialism.html">Entrepreneurialism</a></li>
-      <li><a href="/about.html">About</a></li>
-      <li><a href="/#contact">Contact</a></li>
-    </ul>
-  </nav>
+  <a class="brand" href="/">Waleed Khan<i>.</i></a>
+  <nav aria-label="Main"><ul>
+    <li><a href="/#ventures">Ventures</a></li>
+    <li><a href="/entrepreneurialism.html">Entrepreneurialism</a></li>
+    <li><a href="/about.html">About</a></li>
+    <li><a href="/#contact">Contact</a></li>
+  </ul></nav>
 </header>
-<main>
-
-  <!-- HERO -->
-  <section class="hero" id="home">
-    <div class="hero-photo" aria-hidden="true"></div>
-    <div class="hero-vignette" aria-hidden="true"></div>
-    <div class="hero-content">
-      <p class="eyebrow reveal in">Founder. Operator. Investor.</p>
-      <h1>
-        <span class="reveal-line">Serial entrepreneur.</span>
-        <span class="reveal-line">Building the</span>
-        <span class="reveal-line">next one.</span>
-      </h1>
-      <p class="lede reveal">Business, technology and investments. I start companies, build them to working order, and move on to the next problem worth solving.</p>
-      <div class="cta-row reveal">
-        <a class="btn" href="#ventures">See the ventures</a>
-        <a class="btn ghost" href="#contact">Work with me</a>
-      </div>
+<main class="hw">
+  <div class="strip"><span>Serial entrepreneur</span><span>Business &middot; Strategy &middot; Growth</span><span>Pakistan</span></div>
+  <p class="mast" aria-hidden="true">WALEED<i>.</i></p>
+  <section class="cover" id="home">
+    <div>
+      <p class="eyebrow">Cover story</p>
+      <h1>Building the next one.</h1>
+      <p class="lede">Sixteen years of starting, running and fixing small businesses, written down so you can skip a few of my mistakes.</p>
+      <div class="btns"><a class="cta" href="#contact">Work with me</a><a class="cta alt" href="/entrepreneurialism.html">Start reading</a></div>
+    </div>
+    <div>
+      <div class="big16"><b id="years-num">16</b><span>years<br>in business</span></div>
+      <p class="facts">Three ventures running. Fifteen free guides and tools. One inbox: hello@vvaleedkhan.com</p>
     </div>
   </section>
 
-  <!-- STATS -->
-  <section aria-label="Track record">
-    <div class="stats">
-      <div class="stat reveal"><div class="num" id="years-num">00</div><div class="label">Years in business</div></div>
-      <div class="stat reveal"><div class="num" id="ventures-num">00</div><div class="label">Ventures launched</div></div>
+  <section class="sec" id="ventures">
+    <div class="sh"><h2>Ventures</h2><span class="k">The portfolio</span></div>
+    <div class="vl">
+      <a class="vr" href="https://madebywaleed.com" target="_blank" rel="noopener"><span class="n">01</span><span><span class="t">MadeByWaleed</span><span class="d">Android apps and free web tools, published as Made by Waleed.</span></span><span class="s">Live &rarr;</span></a>
+      <a class="vr" href="https://waleedkhan.agency" target="_blank" rel="noopener"><span class="n">02</span><span><span class="t">Waleed Khan Agency</span><span class="d">My agency, building websites and digital work for clients.</span></span><span class="s">Live &rarr;</span></a>
+      <div class="vr"><span class="n">03</span><span><span class="t">Brother's Printing &amp; Packaging</span><span class="d">All kinds of printing and packaging, for businesses and individuals.</span></span></div>
     </div>
   </section>
 
-  <!-- VENTURES -->
-  <section id="ventures">
-    <p class="eyebrow reveal">The portfolio</p>
-    <h2 class="reveal">Ventures</h2>
-    <div class="filters reveal" role="group" aria-label="Filter ventures">
-      <button class="chip on" data-filter="all">All</button>
-      <button class="chip" data-filter="business">Business</button>
-      <button class="chip" data-filter="tech">Technology</button>
-    </div>
-    <div class="grid" id="grid">
-      <article class="card featured reveal" data-type="business">
-        <h3><a href="https://madebywaleed.com" target="_blank" rel="noopener">MadeByWaleed</a></h3>
-        <p>Android apps and free web tools, published as Made by Waleed.</p>
-        <span class="tag">Live</span>
-      </article>
-      <article class="card reveal" data-type="business">
-        <h3><a href="https://waleedkhan.agency" target="_blank" rel="noopener">Waleed Khan Agency</a></h3>
-        <p>My agency, building websites and digital work for clients.</p>
-        <span class="tag">Live</span>
-      </article>
-      <article class="card reveal" data-type="business">
-        <h3>Brother's Printing &amp; Packaging</h3>
-        <p>All kinds of printing and packaging, for businesses and individuals.</p>
-      </article>
-    </div>
+  <section class="sec" id="entrepreneurialism">
+    <div class="sh"><h2>Entrepreneurialism</h2><a class="cta" href="/entrepreneurialism.html">All 15 articles and free tools &rarr;</a></div>
+    <ul class="cards">
+      <li><a class="card" href="/entrepreneurialism/small-business-strategy-in-one-afternoon.html"><div class="blk" aria-hidden="true">Plan</div><small>15 November 2026</small><strong>How to build a strategy for a small business in one afternoon</strong></a></li>
+      <li><a class="card" href="/entrepreneurialism/cash-flow-for-small-businesses.html"><div class="blk r" aria-hidden="true">Money</div><small>14 November 2026</small><strong>Cash flow for small businesses: a simple 13-week forecast</strong></a></li>
+      <li><a class="card" href="/entrepreneurialism/business-development-for-small-companies.html"><div class="blk g" aria-hidden="true">Grow</div><small>13 November 2026</small><strong>Business development for small companies: where to start</strong></a></li>
+    </ul>
   </section>
 
-  <section id="entrepreneurialism">
-    <p class="eyebrow reveal">Writing</p>
-    <h2 class="reveal">Entrepreneurialism</h2>
-    <p class="lede reveal">Notes on starting, running and growing businesses, from someone who has been in business since 2010.</p>
-    <div class="posts reveal" style="margin-top:36px">
-      <a class="post" href="/entrepreneurialism/small-business-strategy-in-one-afternoon.html"><span class="kicker">Plan</span><h3>How to build a strategy for a small business in one afternoon</h3></a>
-      <a class="post" href="/entrepreneurialism/cash-flow-for-small-businesses.html"><span class="kicker">Money</span><h3>Cash flow for small businesses: a simple 13-week forecast</h3></a>
-      <a class="post" href="/entrepreneurialism/business-development-for-small-companies.html"><span class="kicker">Grow</span><h3>Business development for small companies: where to start</h3></a>
-      <a class="post" href="/entrepreneurialism/when-to-hire-your-first-employee.html"><span class="kicker">Grow</span><h3>When to hire your first employee (and what it really costs)</h3></a>
-      <a class="post" href="/entrepreneurialism/find-your-first-10-customers.html"><span class="kicker">Grow</span><h3>How to find your first 10 customers (without a big budget)</h3></a>
-      <a class="post" href="/entrepreneurialism/start-a-business-in-the-uae-as-a-foreigner.html"><span class="kicker">Pakistan & UAE</span><h3>How to start a business in the UAE as a foreigner</h3></a>
-    </div>
-    <div class="cta-row reveal"><a class="btn" href="/entrepreneurialism.html">All 15 articles and free tools</a></div>
+  <section class="about" id="about">
+    <blockquote>Some ventures worked. Some taught me more than they paid.</blockquote>
+    <div><p>I'm Waleed Khan. I started in 2010 and have been building ever since. I help founders and small businesses with consultancy, strategy and business development.</p><p><a href="/about.html"><b>More about me</b></a></p></div>
   </section>
 
-  <section id="contact" class="contact">
-    <p class="eyebrow reveal" style="color:#000">Get in touch</p>
-    <h2 class="reveal">Work with me</h2>
-    <p class="reveal">Business consultancy, strategy and business development for founders and small businesses. Tell me what you're building.</p>
-    <p class="reveal" style="margin-top:24px;font-size:18px;">Email: hello@vvaleedkhan.com</p>
-    <p class="eyebrow reveal" style="color:#000;margin-top:32px">Follow</p>
-    <div class="socials reveal"><a href="https://www.instagram.com/vvaleedkhan/" target="_blank" rel="noopener me">Instagram</a><a href="https://www.youtube.com/@vvaleedkhan" target="_blank" rel="noopener me">YouTube</a><a href="https://www.facebook.com/Vvaleedkhan/" target="_blank" rel="noopener me">Facebook</a><a href="https://medium.com/@vvaleedkhan" target="_blank" rel="noopener me">Medium</a><a href="https://x.com/vvaleedkhan" target="_blank" rel="noopener me">X</a></div>
+  <section class="contact" id="contact">
+    <p class="eyebrow">Get in touch</p>
+    <h2>Tell me what<br>you're building.</h2>
+    <p>Business consultancy, strategy and business development for founders and small businesses.</p>
+    <a class="mail" href="mailto:hello@vvaleedkhan.com">hello@vvaleedkhan.com</a>
   </section>
 
-  <footer>
-    <p style="margin:0 0 14px;font-size:15px;"><a href="/about.html">About</a> &middot; <a href="/privacy.html">Privacy policy</a> &middot; <a href="mailto:hello@vvaleedkhan.com">hello@vvaleedkhan.com</a></p>
-    &copy; <span id="year"></span> Waleed Khan. All rights reserved.
+  <footer class="hfoot">
+    <span>&copy; <span id="year"></span> Waleed Khan</span>
+    <span><a href="https://www.instagram.com/vvaleedkhan/" target="_blank" rel="noopener me">Instagram</a><a href="https://www.youtube.com/@vvaleedkhan" target="_blank" rel="noopener me">YouTube</a><a href="https://www.facebook.com/Vvaleedkhan/" target="_blank" rel="noopener me">Facebook</a><a href="https://medium.com/@vvaleedkhan" target="_blank" rel="noopener me">Medium</a><a href="https://x.com/vvaleedkhan" target="_blank" rel="noopener me">X</a><a href="/about.html">About</a><a href="/privacy.html">Privacy</a></span>
   </footer>
-
 </main>
-
 <script>
-  document.getElementById('year').textContent = new Date().getFullYear();
-
-  // Scroll reveal
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach((e) => {
-      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-    });
-  }, { threshold: 0.15 });
-  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
-
-
-
-  // Venture filters
-  const chips = document.querySelectorAll('.chip');
-  const cards = document.querySelectorAll('#grid .card');
-  chips.forEach((chip) => {
-    chip.addEventListener('click', () => {
-      chips.forEach((c) => c.classList.remove('on'));
-      chip.classList.add('on');
-      const f = chip.dataset.filter;
-      cards.forEach((card) => {
-        card.hidden = !(f === 'all' || card.dataset.type === f);
-      });
-    });
-  });
-
-  // Highlight the nav item for the section in view
-  const links = document.querySelectorAll('.menu a');
-  const sectionIo = new IntersectionObserver((entries) => {
-    entries.forEach((e) => {
-      if (e.isIntersecting) {
-        links.forEach((l) => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
-      }
-    });
-  }, { rootMargin: '-45% 0px -45% 0px' });
-  document.querySelectorAll('main section[id]').forEach((s) => sectionIo.observe(s));
-
-  // Stats: years since 2010 and the number of ventures listed
-  document.getElementById('years-num').textContent = String(new Date().getFullYear() - 2010).padStart(2, '0');
-  document.getElementById('ventures-num').textContent = String(document.querySelectorAll('#grid .card').length).padStart(2, '0');
+document.getElementById('year').textContent = new Date().getFullYear();
+document.getElementById('years-num').textContent = String(new Date().getFullYear() - 2010);
 </script>
 </body>
 </html>

@@ -28,27 +28,12 @@
 <meta name="twitter:description" content="About Waleed Khan, a serial entrepreneur in business since 2010 who runs an agency and other ventures and advises founders.">
 <meta name="twitter:image" content="https://vvaleedkhan.com/assets/og/default.png">
 <link rel="canonical" href="https://vvaleedkhan.com/about.html">
-<style>
-  body { margin: 0; background: #FFFFFF; color: #000000; font-family: 'Lora', Georgia, serif; line-height: 1.7; }
-  main { max-width: 760px; margin: 0 auto; padding: 72px 24px; }
-  h1 { font-family: 'Space Grotesk', Arial, sans-serif; font-weight: 400; font-size: 72px; line-height: 1; margin: 0 0 24px; text-transform: uppercase; }
-  h2 { font-family: 'Space Grotesk', Arial, sans-serif; font-weight: 400; font-size: 36px; margin: 40px 0 12px; text-transform: uppercase; }
-  a { color: #000000; }
-  .back { display: inline-block; margin-bottom: 32px; }
-  footer { margin-top: 56px; font-size: 14px; color: #333333; }
-
-  .topnav { position: sticky; top: 0; z-index: 40; background: #FFFFFF; color: #000000; border-bottom: 4px solid #FF0000; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 28px; padding: 14px 64px; }
-  .topnav .brand { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 22px; font-weight: 700; letter-spacing: 0; color: #000000; text-decoration: none; }
-  .topnav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 0; padding: 0; }
-  .topnav a { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 16px; font-weight: 500; letter-spacing: 0; color: #000000; text-decoration: none; }
-  .topnav a:hover { text-decoration: underline; text-underline-offset: 4px; }
-  @media (max-width: 620px) { .topnav { padding: 12px 20px; } .topnav a { font-size: 19px; } }
-</style>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 </head>
 <body>
 <header class="topnav">
-  <a class="brand" href="/">Waleed Khan</a>
+  <a class="brand" href="/">Waleed Khan<i>.</i></a>
   <nav aria-label="Main">
     <ul>
       <li><a href="/#ventures">Ventures</a></li>
@@ -58,9 +43,9 @@
     </ul>
   </nav>
 </header>
-<main>
-  <a class="back" href="/">&larr; Back to home</a>
-  <h1>About</h1>
+<main class="wrap" id="main">
+  <div class="head"><p class="eyebrow">Waleed Khan</p><h1>About<span style="color:var(--red)">.</span></h1></div>
+  <div style="max-width:760px">
   <p>I am a serial entrepreneur. I start and run businesses, apps and projects across printing, packaging, web and mobile.</p>
 
   <h2>What I run</h2>
@@ -71,7 +56,8 @@
   <h2>Contact</h2>
   <p>Email: hello@vvaleedkhan.com</p>
 
-  <footer><a href="/privacy.html">Privacy policy</a></footer>
+  </div>
+  <footer class="foot"><a href="/privacy.html">Privacy policy</a> &middot; <a href="/about.html">About</a> &middot; <a href="/entrepreneurialism.html">Entrepreneurialism</a> &middot; <a href="/feed.xml">RSS</a> &middot; &copy; 2026 Waleed Khan</footer>
 </main>
 </body>
 </html>
