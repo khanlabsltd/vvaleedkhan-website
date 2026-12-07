@@ -17,3 +17,5 @@ body.blog{background:#fff}
 .note{border:1px solid #000;background:#fff;padding:10px 14px;font-size:15px}
 .more{margin-top:64px}
 .pager{display:flex;justify-content:space-between;gap:16px;margin-top:32px;font-family:var(--display)}
+
+.soc{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}.soc .card h3{margin:4px 0 0;font-size:26px}.cb{padding:18px}.cb h3{margin:0 0 8px}.cb ul{margin:0;padding-left:18px}.cb li{font-size:15px;line-height:1.45;margin:0 0 4px}.post blockquote{border-left:5px solid #000;background:#fff;margin:0 0 20px;padding:14px 20px}
