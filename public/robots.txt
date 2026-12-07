@@ -2,4 +2,3 @@ User-agent: *
 Allow: /
 
 Sitemap: https://vvaleedkhan.com/sitemap.xml
-Sitemap: https://vvaleedkhan.com/sitemap-blog.xml
