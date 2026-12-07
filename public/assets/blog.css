@@ -1,0 +1,19 @@
+body.blog{background:#fff}
+.blog .wrap{background:#fff9d6;max-width:none;padding-left:max(40px,calc((100vw - 1160px)/2));padding-right:max(40px,calc((100vw - 1160px)/2));min-height:70vh}
+.blog .foot{background:#fff}
+.blog a:hover{background:#fff200;color:#000;text-decoration:none}
+.blog .topnav a:hover,.blog .brand:hover{background:transparent;color:var(--red)}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:20px 0 0}
+.chips a,.tag{display:inline-block;border:1px solid #000;border-radius:999px;padding:4px 14px;font-family:var(--display);font-size:14px;text-decoration:none;background:#fff}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px}
+.cards{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px}
+.card{margin:0;border:1px solid #000;background:#fff}
+.card a{display:block;padding:18px;height:100%;text-decoration:none}
+.card:hover{box-shadow:6px 6px 0 #000}.card a:hover{background:#fff}
+.card img{width:100%;height:170px;object-fit:cover;margin-bottom:12px;display:block}
+.card h3{margin:6px 0 8px;font-size:21px}.card p{font-size:15px;line-height:1.5;margin:0;color:#333}
+.meta{font-family:var(--display);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#333}
+.post{max-width:760px}.post img{max-width:100%;height:auto}.post table{border-collapse:collapse;display:block;overflow-x:auto}.post td,.post th{border:1px solid #000;padding:6px 10px}
+.note{border:1px solid #000;background:#fff;padding:10px 14px;font-size:15px}
+.more{margin-top:64px}
+.pager{display:flex;justify-content:space-between;gap:16px;margin-top:32px;font-family:var(--display)}
