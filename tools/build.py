@@ -107,11 +107,14 @@ def topic_of(path):
     return parts[1] if len(parts)>1 and parts[0]=='blog' and parts[1] in TOPICS else ''
 def adbox(top,kind,cls='',chan=''):
     """Real AdSense unit if configured in content/ads.json, else a labelled placeholder (preview)."""
-    u=((ADS.get('slots') or {}).get(top) or {}).get(kind) or {}
+    units=(ADS.get('slots') or {}).get(top) or {}
+    u=units.get(chan) or units.get(kind) or {}
     if isinstance(u,str): u={'slot':u}
     if u.get('slot'):
         fmt={'display':'data-ad-format="auto" data-full-width-responsive="true"','inarticle':'data-ad-layout="in-article" data-ad-format="fluid"','infeed':'data-ad-format="fluid" data-ad-layout-key="%s"'%u.get('layout_key',''),'multiplex':'data-ad-format="autorelaxed"'}[kind]
-        return '<aside class="adslot %s" aria-label="Advertisement"><span class="adlab">Advertisement</span><ins class="adsbygoogle" style="display:block%s" data-ad-client="%s" data-ad-slot="%s" %s%s></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside>'%(cls,';text-align:center' if kind=='inarticle' else '',ADS['client'],u['slot'],fmt,(' data-ad-channel="%s"'%ADS['channels'][chan]) if chan and (ADS.get('channels') or {}).get(chan) else '')
+        guard="if(window.matchMedia('(min-width:1480px)').matches)" if chan.startswith('side-') else ''
+        chanattr=(' data-ad-channel="%s"'%ADS['channels'][chan]) if chan and (ADS.get('channels') or {}).get(chan) else ''
+        return '<aside class="adslot %s" aria-label="Advertisement"><span class="adlab">Advertisement</span><ins class="adsbygoogle" style="display:block" data-ad-client="%s" data-ad-slot="%s" %s%s></ins><script>%s(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside>'%(cls,ADS['client'],u['slot'],fmt,chanattr,guard)
     if not ADS.get('preview'): return ''
     return '<aside class="adslot adph %s" aria-label="Ad placeholder"><b>AD SPOT</b><span>%s &middot; %s%s</span></aside>'%(cls,KINDS[kind],E_(TOPICS[top][0]),(' &middot; '+chan) if chan else '')
 def place_ads(body,top):
@@ -125,7 +128,7 @@ def sponsorhtml(path):
     top=topic_of(path)
     return adbox(top,'display','ad-bottom','bottom') if top else ''
 def has_ads():
-    return any(((v if isinstance(v,dict) else {'display':v}).get(k)) for v in (ADS.get('slots') or {}).values() for k in KINDS)
+    return any(x for v in (ADS.get('slots') or {}).values() if isinstance(v,dict) for x in v.values())
 ADS_HEAD='<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=%s" crossorigin="anonymous"></script>'%ADS['client'] if has_ads() else ''
 def page(path,title,desc,body,robots='index, follow, max-image-preview:large',ogtype='website',image=BASE+'/assets/og/default.png',ld=''):
     write(path,HEAD%dict(title=E_(title),desc=E_(desc),robots=robots,canon=BASE+path,ogtype=ogtype,image=E_(image),ld=ld,ads=ADS_HEAD,nav=navhtml(path),bc=bodyclass(path))+body+FOOT%dict(footer=sponsorhtml(path)+footerhtml()))
