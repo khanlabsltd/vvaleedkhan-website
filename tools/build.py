@@ -54,7 +54,7 @@ HEAD='''<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=DM+Serif+Display&family=IBM+Plex+Sans:wght@500;700&family=IBM+Plex+Serif:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Nunito+Sans:wght@400;600;800&family=Manrope:wght@600;800&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/blog.css">
-%(ld)s
+%(ads)s%(ld)s
 </head><body class="blog %(bc)s">
 <a class="skip" href="#main">Skip to content</a><div id="progress" aria-hidden="true"></div>
 %(nav)s
@@ -100,22 +100,16 @@ def lbl(t):
 def write(path,s):
     p=os.path.join(OUT,path.strip('/'),'index.html') if not path.endswith('.xml') else os.path.join(OUT,path.strip('/'))
     os.makedirs(os.path.dirname(p),exist_ok=True); open(p,'w',encoding='utf-8').write(s)
-SPON={'guides':('Official partner','Reach people who need a visa, Emirates ID or bank guide today.'),
-'travel':('Travel partner','Hotel, tour, airline or tourism board? Put your destination in front of readers planning their next trip.'),
-'food-and-drink':('Tasty partner','Restaurant or food brand? Get honest, hungry readers through the door.'),
-'tech-and-gadgets':('Tech partner','Apps, phones and gadgets. Sponsor a review or a spot in the next one.'),
-'lifestyle':('Lifestyle partner','Brands for everyday life, health and home. Tell readers your story here.'),
-'business':('Business partner','Tools, banks, software or services for founders? Reach people starting and growing a business.'),
-'culture':('Culture partner','Events, venues and brands tied to culture. Share your story with curious readers.'),
-'health-and-fitness':('Wellness partner','Gyms, nutrition and wellbeing brands. Reach readers who care about healthy habits.')}
+ADS=json.load(open(os.path.join(ROOT,'content','ads.json'),encoding='utf-8'))
 def sponsorhtml(path):
     parts=path.strip('/').split('/')
     top=parts[1] if len(parts)>1 and parts[0]=='blog' else ''
-    if top not in TOPICS: return ''
-    k,t=SPON[top]
-    return '<aside class="sponsor" aria-label="Sponsor"><span class="sk">Ad &middot; %s</span><p>%s</p><a class="sbtn" href="/blog/work-with-me/">Advertise here</a></aside>'%(k,E_(t))
+    slot=(ADS.get('slots') or {}).get(top,'')
+    if top not in TOPICS or not slot: return ''
+    return '<aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="%s" data-ad-slot="%s" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside>'%(ADS['client'],slot)
+ADS_HEAD='<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=%s" crossorigin="anonymous"></script>'%ADS['client'] if any((ADS.get('slots') or {}).values()) else ''
 def page(path,title,desc,body,robots='index, follow, max-image-preview:large',ogtype='website',image=BASE+'/assets/og/default.png',ld=''):
-    write(path,HEAD%dict(title=E_(title),desc=E_(desc),robots=robots,canon=BASE+path,ogtype=ogtype,image=E_(image),ld=ld,nav=navhtml(path),bc=bodyclass(path))+body+FOOT%dict(footer=sponsorhtml(path)+footerhtml()))
+    write(path,HEAD%dict(title=E_(title),desc=E_(desc),robots=robots,canon=BASE+path,ogtype=ogtype,image=E_(image),ld=ld,ads=ADS_HEAD,nav=navhtml(path),bc=bodyclass(path))+body+FOOT%dict(footer=sponsorhtml(path)+footerhtml()))
 def crumbs(items):
     return '<nav class="crumbs" aria-label="Breadcrumb">'+'<span>/</span>'.join('<a href="%s">%s</a>'%i if isinstance(i,tuple) else E_(i) for i in items)+'</nav>'
 def media(p):
