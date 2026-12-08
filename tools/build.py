@@ -122,7 +122,13 @@ def adbox(top,kind,cls='',chan=''):
     return '<aside class="adslot adph %s" aria-label="Ad placeholder"><b>AD SPOT</b><span>%s &middot; %s%s</span></aside>'%(cls,KINDS[kind],E_(TOPICS[top][0]),(' &middot; '+chan) if chan else '')
 def place_ads(body,top):
     hs=[m.start() for m in re.finditer(r'<h2 id=',body)]
-    if not hs: return body
+    if not hs:
+        ps=[m.start()+1 for m in re.finditer(r'\n<p>',body)]
+        if len(ps)<6: return body
+        pos=[(ps[2],adbox(top,'inarticle','ad-in','in-article'))]
+        if len(ps)>=12: pos.append((ps[int(len(ps)*0.65)],adbox(top,'inarticle','ad-in','in-article')))
+        for at,h in sorted(pos,reverse=True): body=body[:at]+h+body[at:]
+        return body
     pos=[(hs[0],adbox(top,'inarticle','ad-in','in-article'))]
     if len(hs)>=4: pos.append((hs[int(len(hs)*0.6)],adbox(top,'inarticle','ad-in','in-article')))
     for at,h in sorted(pos,reverse=True): body=body[:at]+h+body[at:]
