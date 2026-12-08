@@ -13,7 +13,9 @@ TOPICS={'guides':('Guides','Visas, Emirates ID, UAE PASS, driving, passports and
 'culture':('Culture','People, places, traditions and ideas.'),
 'health-and-fitness':('Health and fitness','Fitness, wellbeing and healthy everyday habits.')}
 ACTIVE=set()
+MENU_ORDER=['food-and-drink','health-and-fitness','lifestyle','culture','travel','tech-and-gadgets','business']
 def tl(): return [(k,v) for k,v in TOPICS.items() if k in ACTIVE]
+def mt(): return [(k,TOPICS[k]) for k in MENU_ORDER if k in ACTIVE]
 RESERVED={'archive','tags','page','reviews','videos','series','about','contact','work-with-me','feed.xml'}|set(TOPICS)
 E_=html.escape
 def load():
@@ -71,12 +73,12 @@ def navhtml(path):
     top=parts[1] if len(parts)>1 and parts[0]=='blog' else ''
     legal=parts[0] in ('terms','disclaimer')
     def a(h,t,on): return '<li><a href="%s"%s>%s</a></li>'%(h,' aria-current="page"' if on else '',t)
-    items=''.join(a('/blog/%s/'%k,v[0].replace('Technology and gadgets','Tech &amp; gadgets').replace('Food and drink','Food &amp; drink'),top==k) for k,v in tl())
-    items+=a('/blog/reviews/','Reviews',top=='reviews')
-    about_on=top in ('about','work-with-me','contact')
-    items+='<li class="dd"><a href="/blog/about/"%s>About</a><ul><li><a href="/blog/about/">About me</a></li><li><a href="/blog/work-with-me/">Work with me</a></li><li><a href="/blog/contact/">Contact</a></li></ul></li>'%(' aria-current="page"' if about_on else '')
+    lab={'tech-and-gadgets':'Technology','food-and-drink':'Food &amp; Drink','health-and-fitness':'Health &amp; Fitness'}
+    items=''.join(a('/blog/%s/'%k,lab.get(k,E_(v[0])),top==k) for k,v in mt())
+    def u(h,t,on): return '<a href="%s"%s>%s</a>'%(h,' aria-current="page"' if on else '',t)
+    util='<div class="util"><nav aria-label="Secondary"><span>'+(u('/blog/guides/','Guides',top=='guides') if 'guides' in ACTIVE else '')+u('/blog/reviews/','Reviews',top=='reviews')+'</span><span>'+u('/blog/about/','About',top=='about')+u('/blog/work-with-me/','Work with me',top=='work-with-me')+u('/blog/contact/','Contact',top=='contact')+'</span></nav></div>'
     logo=open(os.path.join(ROOT,'content','brand','logo.svg'),encoding='utf-8').read()
-    h='<header class="sitehead"><a class="logo" href="/blog/" aria-label="Waleed Khan, blog home">%s</a><p class="tagline"><i></i>Technology &middot; Travel &middot; Food &middot; Culture<i></i></p></header><nav class="menu" aria-label="Blog"><ul><li><a href="/blog/"%s>Home</a></li>%s</ul></nav>'%(logo,' aria-current="page"' if path=='/blog/' else '',items)
+    h=util+'<header class="sitehead"><a class="logo" href="/blog/" aria-label="Waleed Khan, blog home">%s</a><p class="tagline"><i></i>Technology &middot; Travel &middot; Food &middot; Culture<i></i></p></header><nav class="menu" aria-label="Blog"><ul>%s</ul></nav>'%(logo,items)
     if top in TOPICS and TOPIC_TAGS.get(top):
         sub=''.join('<a href="/blog/tags/%s/">%s</a>'%(t,E_(lbl(t))) for t in TOPIC_TAGS[top])
         grp='<b>%s</b>%s'%(E_(TOPICS[top][0]),sub)

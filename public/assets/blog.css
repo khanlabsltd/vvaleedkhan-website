@@ -168,3 +168,11 @@ body.blog.topic-health-and-fitness{--bg:#f6fcfb;--display:'Nunito Sans',Arial,sa
 body.blog.topic-health-and-fitness h1,body.blog.topic-health-and-fitness h2,body.blog.topic-health-and-fitness h3{font-family:'Nunito Sans',Arial,sans-serif;font-weight:800;letter-spacing:-.02em}
 body.blog.topic-health-and-fitness .subnav{background:linear-gradient(90deg,#d9f4ee,#eaf9f4)}
 body.blog.topic-health-and-fitness .card{border-radius:14px;overflow:hidden;border:2px solid #d3ebe6;padding:10px;background:#fff}
+
+/* Small top menu */
+.util{background:var(--ink);color:#fff;font:600 11px var(--display);letter-spacing:.16em;text-transform:uppercase}
+.util nav{max-width:1180px;margin:0 auto;padding:7px 20px;display:flex;justify-content:space-between;gap:14px}
+.util span{display:flex;gap:20px}
+.util a{color:#fff;text-decoration:none;padding:1px 2px}
+.util a:hover,.util a[aria-current]{background:var(--hl);color:var(--ink)}
+@media(max-width:560px){.util{font-size:10px;letter-spacing:.1em}.util nav{padding:7px 12px}.util span{gap:12px}}
