@@ -208,3 +208,12 @@ body.blog.topic-business .card{border-top:0;border-radius:14px;border:1px solid 
 .ph.topic-business{background:linear-gradient(135deg,#bfe6db,#0f766e);color:#fff}
 body.blog.topic-business{--red:#0f766e}
 body.blog.topic-business .sitehead .logo,body.blog.topic-business .flogo{color:#c8321f}
+
+/* Fix: sticky menu must stay opaque on topic pages */
+body.blog[class*=topic-] .menu{background:var(--bg)}
+/* Lifestyle: pink instead of lilac and red */
+body.blog.topic-lifestyle{--red:#e0207a}
+body.blog.topic-lifestyle .sitehead .logo,body.blog.topic-lifestyle .flogo{color:#c8321f}
+.ph.topic-lifestyle{background:linear-gradient(135deg,#ffd3e6,#e0207a);color:#fff}
+body.blog.topic-lifestyle .post th{background:#fde7f1;color:#1a1a1a;font-family:'Lora',Georgia,serif}
+body.blog.topic-lifestyle .post a{text-decoration-color:#e0207a}
