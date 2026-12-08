@@ -21,7 +21,10 @@
   "food-and-drink": {
    "display": "",
    "inarticle": "3752581049",
-   "infeed": "",
+   "infeed": {
+    "slot": "3425277988",
+    "layout_key": "-5e+cc-1d-ad+te"
+   },
    "multiplex": "3677616083",
    "side-left": "6000756432",
    "side-right": "1282933562"
