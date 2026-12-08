@@ -74,7 +74,7 @@ h2.sec:before,h2.sec:after{content:"";flex:1;height:1px;background:var(--line)}
 .menu li{flex:none}
 .menu .dd>ul{display:none!important}
 .menu{box-shadow:inset -22px 0 18px -18px rgba(251,247,241,1)}
-.subnav{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;gap:0 18px;scrollbar-width:none}.subnav::-webkit-scrollbar{display:none}.subnav>*{flex:none}
+
 }
 @media(max-width:900px){.feature{gap:6px}}
 .foot2{text-align:center;padding:48px 24px 0;margin-top:30px;border-top:1px solid var(--line);background:var(--bg)}
@@ -87,3 +87,11 @@ h2.sec:before,h2.sec:after{content:"";flex:1;height:1px;background:var(--line)}
 .fbar{border-top:1px solid var(--line);padding:18px 0 28px;display:flex;flex-direction:column;gap:6px;align-items:center;font:500 13px var(--display);color:var(--muted)}
 .fbar a:hover{background:var(--hl);color:#000}
 @media(max-width:560px){.frow{gap:8px 18px;font-size:11px}}
+
+.subnav{display:block;overflow:hidden;padding:12px 0;white-space:nowrap}
+.subnav .track{display:flex;width:max-content;animation:subscroll 40s linear infinite}
+.subnav:hover .track,.subnav:focus-within .track{animation-play-state:paused}
+.subnav .grp{display:flex;flex:none;align-items:center;gap:0 28px;padding-right:28px}
+.subnav .grp>*{flex:none}
+@keyframes subscroll{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.subnav{overflow-x:auto}.subnav .track{animation:none}}
