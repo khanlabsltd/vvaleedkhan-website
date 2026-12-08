@@ -9,7 +9,7 @@ TOPICS={'guides':('Guides','Visas, Emirates ID, UAE PASS, driving, passports and
 'food-and-drink':('Food and drink','Restaurants, street food, juices and what to order.'),
 'tech-and-gadgets':('Technology and gadgets','Apps, phones, gadgets and digital services.'),
 'lifestyle':('Lifestyle','Cost of living, where to live, health and everyday life.')}
-RESERVED={'tags','page','reviews','videos','series','about','contact','work-with-me','feed.xml'}|set(TOPICS)
+RESERVED={'archive','tags','page','reviews','videos','series','about','contact','work-with-me','feed.xml'}|set(TOPICS)
 E_=html.escape
 def load():
     posts=[];slugs=set()
@@ -44,7 +44,7 @@ HEAD='''<!doctype html>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/blog.css">
 %(ld)s
-</head><body class="blog">
+</head><body class="blog %(bc)s">
 <a class="skip" href="#main">Skip to content</a><div id="progress" aria-hidden="true"></div>
 %(nav)s
 <div class="wrap" id="main">
@@ -64,11 +64,16 @@ def navhtml(path):
     items+=a('/blog/reviews/','Reviews',top=='reviews')
     about_on=top in ('about','work-with-me','contact')
     items+='<li class="dd"><a href="/blog/about/"%s>About</a><ul><li><a href="/blog/about/">About me</a></li><li><a href="/blog/work-with-me/">Work with me</a></li><li><a href="/blog/contact/">Contact</a></li></ul></li>'%(' aria-current="page"' if about_on else '')
-    h='<header class="topnav"><a class="brand" href="/blog/">Waleed Khan<i>.</i> <span class="bl">Blog</span></a><nav aria-label="Blog"><ul>%s</ul></nav></header>'%items
+    logo=open(os.path.join(ROOT,'content','brand','logo.svg'),encoding='utf-8').read()
+    h='<header class="sitehead"><a class="logo" href="/blog/" aria-label="Waleed Khan, blog home">%s</a><p class="tagline"><i></i>Technology &middot; Travel &middot; Food &middot; Culture<i></i></p></header><nav class="menu" aria-label="Blog"><ul><li><a href="/blog/"%s>Home</a></li>%s</ul></nav>'%(logo,' aria-current="page"' if path=='/blog/' else '',items)
     if top in TOPICS and TOPIC_TAGS.get(top):
         sub=''.join('<a href="/blog/tags/%s/">%s</a>'%(t,E_(lbl(t))) for t in TOPIC_TAGS[top])
         h+='<nav class="subnav" aria-label="%s"><b>%s</b><a href="/blog/%s/">All %s</a>%s</nav>'%(TOPICS[top][0],E_(TOPICS[top][0]),top,E_(TOPICS[top][0]).lower(),sub)
     return h
+def bodyclass(path):
+    parts=path.strip('/').split('/')
+    top=parts[1] if len(parts)>1 and parts[0]=='blog' else ''
+    return ('topic-'+top) if top in TOPICS else ''
 def absimg(i):
     if not i: return BASE+'/assets/og/default.png'
     return BASE+i if i.startswith('/') else i
@@ -78,14 +83,19 @@ def write(path,s):
     p=os.path.join(OUT,path.strip('/'),'index.html') if not path.endswith('.xml') else os.path.join(OUT,path.strip('/'))
     os.makedirs(os.path.dirname(p),exist_ok=True); open(p,'w',encoding='utf-8').write(s)
 def page(path,title,desc,body,robots='index, follow, max-image-preview:large',ogtype='website',image=BASE+'/assets/og/default.png',ld=''):
-    write(path,HEAD%dict(title=E_(title),desc=E_(desc),robots=robots,canon=BASE+path,ogtype=ogtype,image=E_(image),ld=ld,nav=navhtml(path))+body+FOOT)
+    write(path,HEAD%dict(title=E_(title),desc=E_(desc),robots=robots,canon=BASE+path,ogtype=ogtype,image=E_(image),ld=ld,nav=navhtml(path),bc=bodyclass(path))+body+FOOT)
 def crumbs(items):
     return '<nav class="crumbs" aria-label="Breadcrumb">'+'<span>/</span>'.join('<a href="%s">%s</a>'%i if isinstance(i,tuple) else E_(i) for i in items)+'</nav>'
+def media(p):
+    if p.get('image'): return '<span class="media"><img src="%s" alt="%s" loading="lazy"></span>'%(E_(p['image']),E_(p.get('image_alt') or ''))
+    return '<span class="media ph topic-%s"><b>%s</b></span>'%(p['topic'],E_(TOPICS[p['topic']][0]))
 def card(p):
-    img='<img src="%s" alt="%s" loading="lazy">'%(E_(p['image']),E_(p.get('image_alt') or '')) if p.get('image') else ''
-    return '<li class="card"><a href="%s">%s<span class="meta">%s &middot; %s</span><h3>%s</h3><p>%s</p></a></li>'%(p['url'],img,E_(TOPICS[p['topic']][0]),fd(p['date']),E_(p['title']),E_(p['description']))
+    return '<li class="card topic-%s"><a href="%s">%s<span class="k">%s</span><h3>%s</h3><p>%s</p><span class="date">%s</span></a></li>'%(p['topic'],p['url'],media(p),E_(TOPICS[p['topic']][0]),E_(p['title']),E_(p['description']),fd(p['date']))
 def listing(ps): return '<ul class="cards">'+''.join(card(p) for p in ps)+'</ul>'
+def featured(p):
+    return '<section class="feature topic-%s"><a class="fmedia" href="%s">%s</a><div class="ftext"><span class="k">Latest &middot; %s</span><h2><a href="%s">%s</a></h2><p>%s</p><a class="more" href="%s">Read the post</a></div></section>'%(p['topic'],p['url'],media(p),E_(TOPICS[p['topic']][0]),p['url'],E_(p['title']),E_(p['description']),p['url'])
 def paginate(base,title,desc,intro,ps,trail,per=12):
+    if base=='/blog/': per=len(ps)
     n=max(1,-(-len(ps)//per))
     for i in range(n):
         chunk=ps[i*per:(i+1)*per]; path=base if i==0 else base+'page/%d/'%(i+1)
@@ -93,7 +103,21 @@ def paginate(base,title,desc,intro,ps,trail,per=12):
         if n>1:
             nav='<nav class="pager">'+(('<a href="%s">&larr; Newer</a>'%(base if i==1 else base+'page/%d/'%i)) if i>0 else '')+'<span>Page %d of %d</span>'%(i+1,n)+(('<a href="%s">Older &rarr;</a>'%(base+'page/%d/'%(i+2))) if i<n-1 else '')+'</nav>'
         t=title+(' (page %d)'%(i+1) if i else '')
-        page(path,t,desc,crumbs(trail)+'<div class="head">%s</div>'%intro+listing(chunk)+nav,robots='index, follow' if i==0 else 'noindex, follow')
+        if base=='/blog/' and i==0:
+            withimg=[p for p in ps if p.get('image')]
+            feat=withimg[0] if withimg else ps[0]
+            rest=[p for p in ps if p is not feat]
+            by={}
+            for p in rest: by.setdefault(p['topic'],[]).append(p)
+            mix=[]
+            while len(mix)<9 and any(by.values()):
+                for k in TOPICS:
+                    if by.get(k) and len(mix)<9: mix.append(by[k].pop(0))
+            mix.sort(key=lambda p:p['date'],reverse=True)
+            body='<div class="homeintro">%s</div>'%intro+featured(feat)+'<h2 class="sec">Fresh from every topic</h2>'+listing(mix)+'<p class="allposts"><a class="more" href="/blog/archive/">All posts</a></p>'
+        else:
+            body=crumbs(trail)+'<div class="head">%s</div>'%intro+listing(chunk)+nav
+        page(path,t,desc,body,robots='index, follow' if i==0 else 'noindex, follow')
 
 import re as _re
 PB=os.path.join(ROOT,'content','pages')+'/'
@@ -145,7 +169,8 @@ def main():
           {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i+1,"name":n,"item":BASE+u} for i,(u,n) in enumerate([('/blog/','Blog'),('/blog/%s/'%p['topic'],TOPICS[p['topic']][0]),(p['url'],p['title'])])]}]},ensure_ascii=False)
         page(p['url'],p['title']+' | Waleed Khan',p['description'],art,ogtype='article',image=absimg(p['image']),ld='<script type="application/ld+json">%s</script>'%ld)
     chips='<ul class="chips">'+''.join('<li><a href="/blog/%s/">%s</a></li>'%(k,v[0]) for k,v in TOPICS.items())+'<li><a href="/blog/reviews/">Reviews</a></li></ul>'
-    paginate('/blog/','Blog | Waleed Khan','Guides, travel, food, technology and lifestyle from Waleed Khan, based in the UAE.','<p class="eyebrow">Blog</p><h1>Notes from the UAE and beyond</h1><p class="lede">Practical guides, honest reviews and places worth visiting.</p>'+chips,posts,['Blog'])
+    paginate('/blog/','Blog | Waleed Khan','Guides, travel, food, technology and lifestyle from Waleed Khan, based in the UAE.','',posts,['Blog'])
+    paginate('/blog/archive/','All posts | Waleed Khan','Every post on the blog, newest first.','<p class="eyebrow">Archive</p><h1>All posts</h1>',posts,[('/blog/','Blog'),'All posts'])
     for k,(name,desc) in TOPICS.items():
         ps=[p for p in posts if p['topic']==k]
         paginate('/blog/%s/'%k,name+' | Waleed Khan',desc,'<p class="eyebrow">Topic</p><h1>%s</h1><p class="lede">%s</p>'%(name,desc),ps,[('/blog/','Blog'),name])
@@ -155,7 +180,7 @@ def main():
         nm=lbl(t)
         paginate('/blog/tags/%s/'%t,nm+' | Waleed Khan','Posts tagged %s.'%nm,'<p class="eyebrow">Tag</p><h1>%s</h1>'%E_(nm),ps,[('/blog/','Blog'),nm])
     # sitemap, feed, redirects
-    urls=build_pages()+['/blog/']+['/blog/%s/'%k for k in TOPICS]+['/blog/reviews/']+['/blog/tags/%s/'%t for t in tags]
+    urls=build_pages()+['/blog/','/blog/archive/']+['/blog/%s/'%k for k in TOPICS]+['/blog/reviews/']+['/blog/tags/%s/'%t for t in tags]
     sm='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('  <url><loc>%s%s</loc></url>\n'%(BASE,u) for u in urls)+''.join('  <url><loc>%s%s</loc><lastmod>%s</lastmod></url>\n'%(BASE,p['url'],p['updated']) for p in posts)+'</urlset>\n'
     base=open(os.path.join(SITE,'sitemap.xml')).read(); base=re.sub(r'  <url><loc>https://vvaleedkhan.com/(blog/|terms/|disclaimer/)[^<]*</loc>.*?</url>\n','',base)
     ents=re.findall(r'  <url>.*?</url>\n',sm,re.S); write('/sitemap.xml',base.replace('</urlset>',''.join(ents)+'</urlset>'))
