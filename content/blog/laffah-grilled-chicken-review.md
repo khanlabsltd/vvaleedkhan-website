@@ -4,7 +4,7 @@ description: "Laffah grilled chicken review: is 53 AED for a whole chicken worth
 slug: laffah-grilled-chicken-review
 type: review
 topic: food-and-drink
-tags: []
+tags: [grilled, uae, reviews]
 date: 2025-04-15
 updated: 2026-12-04
 author: waleed-khan

@@ -4,7 +4,7 @@ description: "Where to eat the best chapli kabab in the UAE: my favourite restau
 slug: chapli-kabab-restaurants-uae
 type: roundup
 topic: food-and-drink
-tags: []
+tags: [pakistani, chapli-kabab, uae, reviews]
 date: 2025-03-02
 updated: 2026-11-18
 author: waleed-khan

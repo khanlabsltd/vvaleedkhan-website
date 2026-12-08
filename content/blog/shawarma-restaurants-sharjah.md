@@ -4,7 +4,7 @@ description: "The best shawarma in Sharjah: my favourite spots from Al Majaz to 
 slug: shawarma-restaurants-sharjah
 type: roundup
 topic: food-and-drink
-tags: []
+tags: [shawarma, sharjah, uae]
 date: 2025-03-02
 updated: 2026-12-04
 author: waleed-khan

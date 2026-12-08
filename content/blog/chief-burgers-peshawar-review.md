@@ -4,7 +4,7 @@ description: "Chief Burgers Peshawar review: the menu, my zinger steak burger, p
 slug: chief-burgers-peshawar-review
 type: review
 topic: food-and-drink
-tags: []
+tags: [burgers, peshawar, reviews]
 date: 2020-06-19
 updated: 2026-12-04
 author: waleed-khan

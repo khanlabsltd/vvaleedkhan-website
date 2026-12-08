@@ -4,7 +4,7 @@ description: "My favourite sugarcane juice spots in Sharjah, including Golden Su
 slug: sugarcane-juice-spots-sharjah
 type: roundup
 topic: food-and-drink
-tags: []
+tags: [juice, sharjah, uae]
 date: 2025-03-19
 updated: 2026-11-18
 author: waleed-khan

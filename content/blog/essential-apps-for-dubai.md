@@ -4,7 +4,7 @@ description: "The essential apps for life in Dubai: metro and taxis, food delive
 slug: essential-apps-for-dubai
 type: roundup
 topic: tech-and-gadgets
-tags: []
+tags: [apps, dubai, uae]
 date: 2025-03-19
 updated: 2025-04-18
 author: waleed-khan

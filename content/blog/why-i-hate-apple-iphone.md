@@ -4,7 +4,7 @@ description: "Why I dislike the iPhone: app prices, locked-down software, no hea
 slug: why-i-hate-apple-iphone
 type: post
 topic: tech-and-gadgets
-tags: []
+tags: [apple, iphone, opinion]
 date: 2024-11-09
 updated: 2026-12-04
 author: waleed-khan

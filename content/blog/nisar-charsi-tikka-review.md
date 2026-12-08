@@ -4,7 +4,7 @@ description: "Nisar Charsi Tikka review: the legendary Peshawar restaurant in Na
 slug: nisar-charsi-tikka-review
 type: review
 topic: food-and-drink
-tags: []
+tags: [pakistani, grilled, peshawar, reviews]
 date: 2025-03-02
 updated: 2026-11-18
 author: waleed-khan
