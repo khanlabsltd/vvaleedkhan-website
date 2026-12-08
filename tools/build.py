@@ -74,7 +74,7 @@ def navhtml(path):
     h='<header class="sitehead"><a class="logo" href="/blog/" aria-label="Waleed Khan, blog home">%s</a><p class="tagline"><i></i>Technology &middot; Travel &middot; Food &middot; Culture<i></i></p></header><nav class="menu" aria-label="Blog"><ul><li><a href="/blog/"%s>Home</a></li>%s</ul></nav>'%(logo,' aria-current="page"' if path=='/blog/' else '',items)
     if top in TOPICS and TOPIC_TAGS.get(top):
         sub=''.join('<a href="/blog/tags/%s/">%s</a>'%(t,E_(lbl(t))) for t in TOPIC_TAGS[top])
-        grp='<b>%s</b><a href="/blog/%s/">All %s</a>%s'%(E_(TOPICS[top][0]),top,E_(TOPICS[top][0]).lower(),sub)
+        grp='<b>%s</b>%s'%(E_(TOPICS[top][0]),sub)
         h+='<nav class="subnav" aria-label="%s"><div class="track"><div class="grp">%s</div><div class="grp" aria-hidden="true">%s</div></div></nav>'%(TOPICS[top][0],grp*3,(grp*3).replace('<a ','<a tabindex="-1" '))
     return h
 def bodyclass(path):
