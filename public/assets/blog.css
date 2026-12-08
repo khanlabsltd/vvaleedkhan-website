@@ -67,3 +67,15 @@ h2.sec:before,h2.sec:after{content:"";flex:1;height:1px;background:var(--line)}
 @media(max-width:560px){.cards{grid-template-columns:1fr}.sitehead .logo svg{height:60px}.tagline{letter-spacing:.2em;font-size:11px}.tagline i{width:30px}.menu>ul{gap:6px 16px}.blog .wrap{padding:24px 18px 50px}}
 
 .allposts{text-align:center;margin:44px 0 0}
+@media(max-width:700px){
+.sitehead{padding:24px 14px 0}
+.tagline{font-size:10px;letter-spacing:.16em;white-space:nowrap;margin:10px 0 18px;gap:0}
+.tagline i{display:none}
+.menu>ul{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;gap:0 24px;padding:12px 18px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.menu>ul::-webkit-scrollbar{display:none}
+.menu li{flex:none}
+.menu .dd>ul{display:none!important}
+.menu{box-shadow:inset -22px 0 18px -18px rgba(251,247,241,1)}
+.subnav{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;gap:0 18px;scrollbar-width:none}.subnav::-webkit-scrollbar{display:none}.subnav>*{flex:none}
+}
+@media(max-width:900px){.feature{gap:6px}}
