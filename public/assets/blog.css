@@ -241,3 +241,15 @@ body.blog.topic-lifestyle .sbtn:hover{background:#1c1b19;color:#fff}
 body.blog.topic-lifestyle .post th{background:#f3ece0;border-color:#e8e2d8}
 body.blog.topic-lifestyle .post a{text-decoration-color:#9a7b4f}
 body.blog.topic-lifestyle #progress{background:#9a7b4f}
+
+/* Masonry grid for every post list */
+.cards{display:block;column-count:3;column-gap:28px}
+.cards>li{break-inside:avoid;-webkit-column-break-inside:avoid;page-break-inside:avoid;margin:0 0 34px;display:block}
+.cards .card{display:block}
+.media:not(.ph){aspect-ratio:auto}
+.media:not(.ph) img{height:auto}
+.cards>li:nth-child(3n+1) .ph{aspect-ratio:4/3}
+.cards>li:nth-child(3n+2) .ph{aspect-ratio:1/1}
+.cards>li:nth-child(3n) .ph{aspect-ratio:4/5}
+@media(max-width:900px){.cards{column-count:2;grid-template-columns:none}}
+@media(max-width:560px){.cards{column-count:1}}
