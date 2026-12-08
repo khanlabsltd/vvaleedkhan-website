@@ -253,3 +253,4 @@ body.blog.topic-lifestyle #progress{background:#9a7b4f}
 .cards>li:nth-child(3n) .ph{aspect-ratio:4/5}
 @media(max-width:900px){.cards{column-count:2;grid-template-columns:none}}
 @media(max-width:560px){.cards{column-count:1}}
+.blog section.more{font:inherit;letter-spacing:normal;text-transform:none;border-bottom:0;padding-bottom:0}
