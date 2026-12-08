@@ -57,7 +57,10 @@
   "business": {
    "display": "",
    "inarticle": "7747666371",
-   "infeed": "",
+   "infeed": {
+    "slot": "9508625550",
+    "layout_key": "-5g+ca-r-8a+pd"
+   },
    "multiplex": "3677616083",
    "side-left": "4046557610",
    "side-right": "2699377421"
