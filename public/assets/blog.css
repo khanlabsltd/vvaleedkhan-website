@@ -262,3 +262,6 @@ body.blog.topic-food-and-drink h1,body.blog.topic-food-and-drink h2,body.blog.to
 .blog a.cta:hover{background:var(--accent);color:#fff}
 body.blog.topic-business a.cta{background:#0f766e}
 body.blog.topic-business a.cta:hover{background:#0b5a54}
+.head .eyebrow a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor}
+.head .eyebrow a:hover{background:none;opacity:.7}
+.head .eyebrow .sep{opacity:.5;margin:0 2px}

@@ -195,8 +195,8 @@ def main():
         if p.get('sponsored'): disc='<p class="note">This post is sponsored.</p>'
         elif p.get('affiliate'): disc='<p class="note">This post contains affiliate links.</p>'
         art=crumbs([('/blog/','Blog'),('/blog/%s/'%p['topic'],TOPICS[p['topic']][0]),p['title']])
-        art+='<div class="head"><p class="eyebrow">%s</p><h1>%s</h1><p class="byline"><span>Published <time datetime="%s">%s</time></span><span>Updated <time datetime="%s">%s</time></span><span>%d min read</span></p></div>'%(E_(TOPICS[p['topic']][0]),emph(p['title']) if p['topic']=='lifestyle' else E_(p['title']),p['date'],fd(p['date']),p['updated'],fd(p['updated']),mins)
-        art+='<article class="post">%s%s<p class="tags">%s</p></article>'%(disc,body,tg)
+        art+='<div class="head"><p class="eyebrow">%s%s</p><h1>%s</h1><p class="byline"><span>Published <time datetime="%s">%s</time></span><span>Updated <time datetime="%s">%s</time></span><span>%d min read</span></p></div>'%(E_(TOPICS[p['topic']][0]),''.join(' <span class="sep">&middot;</span> <a href="/blog/tags/%s/">%s</a>'%(t,E_(lbl(t))) for t in p['tags']),emph(p['title']) if p['topic']=='lifestyle' else E_(p['title']),p['date'],fd(p['date']),p['updated'],fd(p['updated']),mins)
+        art+='<article class="post">%s%s</article>'%(disc,body)
         if related: art+='<section class="more"><h2>More in %s</h2>%s</section>'%(E_(TOPICS[p['topic']][0]),listing(related))
         ld=json.dumps({"@context":"https://schema.org","@graph":[{"@type":"Article","headline":p['title'],"description":p['description'],"datePublished":p['date'],"dateModified":p['updated'],"author":{"@type":"Person","name":"Waleed Khan","url":BASE+"/about.html"},"mainEntityOfPage":BASE+p['url'],"image":absimg(p['image'])},
           {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i+1,"name":n,"item":BASE+u} for i,(u,n) in enumerate([('/blog/','Blog'),('/blog/%s/'%p['topic'],TOPICS[p['topic']][0]),(p['url'],p['title'])])]}]},ensure_ascii=False)
