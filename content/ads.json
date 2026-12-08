@@ -35,7 +35,10 @@
   "tech-and-gadgets": {
    "display": "",
    "inarticle": "6653689513",
-   "infeed": "",
+   "infeed": {
+    "slot": "3821184604",
+    "layout_key": "+3o+pl-3-8x+me"
+   },
    "multiplex": "3677616083",
    "side-left": "2099473208",
    "side-right": "6523728907"
