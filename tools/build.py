@@ -114,7 +114,7 @@ def adbox(top,kind,cls='',chan=''):
         fmt={'display':'data-ad-format="auto" data-full-width-responsive="true"','inarticle':'data-ad-layout="in-article" data-ad-format="fluid"','infeed':'data-ad-format="fluid" data-ad-layout-key="%s"'%u.get('layout_key',''),'multiplex':'data-ad-format="autorelaxed"'}[kind]
         guard="if(window.matchMedia('(min-width:1480px)').matches)" if chan.startswith('side-') else ''
         chanattr=(' data-ad-channel="%s"'%ADS['channels'][chan]) if chan and (ADS.get('channels') or {}).get(chan) else ''
-        return '<aside class="adslot %s" aria-label="Advertisement"><span class="adlab">Advertisement</span><ins class="adsbygoogle" style="display:block" data-ad-client="%s" data-ad-slot="%s" %s%s></ins><script>%s(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside>'%(cls,ADS['client'],u['slot'],fmt,chanattr,guard)
+        return '<aside class="adslot %s" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="%s" data-ad-slot="%s" %s%s></ins><script>%s(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside>'%(cls,ADS['client'],u['slot'],fmt,chanattr,guard)
     if not ADS.get('preview'): return ''
     return '<aside class="adslot adph %s" aria-label="Ad placeholder"><b>AD SPOT</b><span>%s &middot; %s%s</span></aside>'%(cls,KINDS[kind],E_(TOPICS[top][0]),(' &middot; '+chan) if chan else '')
 def place_ads(body,top):
