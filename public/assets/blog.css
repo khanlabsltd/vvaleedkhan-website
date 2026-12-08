@@ -321,3 +321,7 @@ body.blog.topic-business a.cta:hover{background:#0b5a54}
 
 /* Footer: same neutral font on every topic */
 .foot2,.foot2 .frow,.foot2 .fsoc a,.foot2 .fbar{--display:'Space Grotesk',Arial,sans-serif;font-family:'Space Grotesk',Arial,sans-serif}
+
+/* Food sub-topic row: simple */
+body.blog.topic-food-and-drink .subnav{background:var(--bg);border-top:0;border-image:none;border-bottom:1px solid var(--line)}
+body.blog.topic-food-and-drink .subnav a{text-decoration:none;border:0;background:none}
