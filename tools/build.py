@@ -13,7 +13,7 @@ TOPICS={'guides':('Guides','Visas, Emirates ID, UAE PASS, driving, passports and
 'culture':('Culture','People, places, traditions and ideas.'),
 'health-and-fitness':('Health and fitness','Fitness, wellbeing and healthy everyday habits.')}
 ACTIVE=set()
-MENU_ORDER=['food-and-drink','health-and-fitness','lifestyle','culture','travel','tech-and-gadgets','business']
+MENU_ORDER=['food-and-drink','travel','tech-and-gadgets','business','lifestyle','health-and-fitness','culture']
 def tl(): return [(k,v) for k,v in TOPICS.items() if k in ACTIVE]
 def mt(): return [(k,TOPICS[k]) for k in MENU_ORDER if k in ACTIVE]
 RESERVED={'archive','tags','page','reviews','videos','series','about','contact','work-with-me','feed.xml'}|set(TOPICS)
