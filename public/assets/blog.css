@@ -61,8 +61,6 @@ h2.sec:before,h2.sec:after{content:"";flex:1;height:1px;background:var(--line)}
 .pager{display:flex;justify-content:space-between;gap:16px;margin-top:40px;font-family:var(--display)}
 .soc{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}.soc .card h3{font-size:26px}
 .cb{padding:6px 0}.cb h3{margin:0 0 8px;display:block}.cb ul{margin:0;padding-left:18px}.cb li{font-size:15px;line-height:1.45;margin:0 0 4px}
-.blog .foot{text-align:center;padding:26px 20px 40px;border-top:1px solid var(--line);margin-top:20px;font-size:14px;color:var(--muted)}
-.blog .foot a{color:var(--muted)}
 @media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr)}.feature{grid-template-columns:1fr}}
 @media(max-width:560px){.cards{grid-template-columns:1fr}.sitehead .logo svg{height:60px}.tagline{letter-spacing:.2em;font-size:11px}.tagline i{width:30px}.menu>ul{gap:6px 16px}.blog .wrap{padding:24px 18px 50px}}
 
@@ -79,3 +77,13 @@ h2.sec:before,h2.sec:after{content:"";flex:1;height:1px;background:var(--line)}
 .subnav{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;gap:0 18px;scrollbar-width:none}.subnav::-webkit-scrollbar{display:none}.subnav>*{flex:none}
 }
 @media(max-width:900px){.feature{gap:6px}}
+.foot2{text-align:center;padding:48px 24px 0;margin-top:30px;border-top:1px solid var(--line);background:var(--bg)}
+.foot2 a{color:inherit;text-decoration:none}
+.foot2 .flogo{display:inline-block;color:var(--red);line-height:0}.foot2 .flogo:hover{background:none}.foot2 .flogo svg{height:56px;width:auto;max-width:80vw}
+.frow{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px;font:700 12px var(--display);letter-spacing:.18em;text-transform:uppercase;margin:26px 0}
+.fsoc{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin:6px 0 36px}
+.fsoc a{width:40px;height:40px;border:1px solid var(--ink);border-radius:50%;display:flex;align-items:center;justify-content:center;font:700 11px var(--display);letter-spacing:.04em}
+.fsoc a:hover{background:var(--hl)}
+.fbar{border-top:1px solid var(--line);padding:18px 0 28px;display:flex;flex-direction:column;gap:6px;align-items:center;font:500 13px var(--display);color:var(--muted)}
+.fbar a:hover{background:var(--hl);color:#000}
+@media(max-width:560px){.frow{gap:8px 18px;font-size:11px}}

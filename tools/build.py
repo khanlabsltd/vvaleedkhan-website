@@ -50,9 +50,15 @@ HEAD='''<!doctype html>
 <div class="wrap" id="main">
 '''
 FOOT='''</div>
-<footer class="foot"><a href="/blog/about/">About</a> &middot; <a href="/blog/work-with-me/">Work with me</a> &middot; <a href="/blog/contact/">Contact</a> &middot; <a href="/privacy.html">Privacy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/disclaimer/">Disclaimer</a> &middot; <a href="/blog/feed.xml">RSS</a> &middot; &copy; 2026 Waleed Khan</footer>
+%(footer)s
 <script src="/assets/site.js" defer></script></body></html>
 '''
+def footerhtml():
+    logo=open(os.path.join(ROOT,'content','brand','logo.svg'),encoding='utf-8').read()
+    topics=''.join('<a href="/blog/%s/">%s</a>'%(k,E_(v[0]).replace('Technology and gadgets','Tech &amp; gadgets').replace('Food and drink','Food &amp; drink')) for k,v in TOPICS.items())+'<a href="/blog/reviews/">Reviews</a>'
+    soc=''.join('<a href="%s" rel="noopener" aria-label="%s" title="%s">%s</a>'%(u,n,n,ab) for n,ab,u in [('Instagram','IG','https://www.instagram.com/vvaleedkhan/'),('Facebook','FB','https://www.facebook.com/Vvaleedkhan'),('X','X','https://x.com/VValeedkhan'),('Threads','TH','https://www.threads.com/@vvaleedkhan'),('TikTok','TT','https://www.tiktok.com/@vvaleedkhan_'),('YouTube','YT','https://www.youtube.com/@vvaleedkhan')])
+    return '<footer class="foot2"><a class="flogo" href="/blog/" aria-label="Waleed Khan, blog home">%s</a><nav class="frow" aria-label="Topics">%s</nav><div class="fsoc">%s</div><div class="fbar"><span>&copy; 2026 Waleed Khan</span><span><a href="/blog/about/">About</a> &middot; <a href="/blog/work-with-me/">Work with me</a> &middot; <a href="/blog/contact/">Contact</a> &middot; <a href="/blog/archive/">All posts</a> &middot; <a href="/privacy.html">Privacy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/disclaimer/">Disclaimer</a> &middot; <a href="/blog/feed.xml">RSS</a></span></div></footer>'%(logo,topics,soc)
+
 
 TOPIC_TAGS={}
 def navhtml(path):
@@ -83,7 +89,7 @@ def write(path,s):
     p=os.path.join(OUT,path.strip('/'),'index.html') if not path.endswith('.xml') else os.path.join(OUT,path.strip('/'))
     os.makedirs(os.path.dirname(p),exist_ok=True); open(p,'w',encoding='utf-8').write(s)
 def page(path,title,desc,body,robots='index, follow, max-image-preview:large',ogtype='website',image=BASE+'/assets/og/default.png',ld=''):
-    write(path,HEAD%dict(title=E_(title),desc=E_(desc),robots=robots,canon=BASE+path,ogtype=ogtype,image=E_(image),ld=ld,nav=navhtml(path),bc=bodyclass(path))+body+FOOT)
+    write(path,HEAD%dict(title=E_(title),desc=E_(desc),robots=robots,canon=BASE+path,ogtype=ogtype,image=E_(image),ld=ld,nav=navhtml(path),bc=bodyclass(path))+body+FOOT%dict(footer=footerhtml()))
 def crumbs(items):
     return '<nav class="crumbs" aria-label="Breadcrumb">'+'<span>/</span>'.join('<a href="%s">%s</a>'%i if isinstance(i,tuple) else E_(i) for i in items)+'</nav>'
 def media(p):
