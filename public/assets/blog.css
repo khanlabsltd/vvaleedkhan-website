@@ -198,3 +198,11 @@ body.blog.topic-lifestyle .card{box-shadow:0 6px 22px rgba(224,32,122,.08)}
 .ph.topic-business{background:linear-gradient(135deg,#2a3b63,#14213d);color:#f5c542}
 .ph.topic-culture{background:linear-gradient(135deg,#e6b99a,#a8431f)}
 .ph.topic-health-and-fitness{background:linear-gradient(135deg,#a9e3d8,#0d8a76)}
+
+/* Business v2: fresh green */
+body.blog.topic-business{--bg:#f6fbf9;--line:#d5e9e2;--hl:#c9f0e3;--accent:#0f766e}
+body.blog.topic-business .subnav{background:#e3f3ee;color:#1a1a1a}
+body.blog.topic-business .subnav a{color:#1a1a1a}
+body.blog.topic-business .subnav b{color:#0f766e}
+body.blog.topic-business .card{border-top:0;border-radius:14px;border:1px solid #d5e9e2;padding:10px}
+.ph.topic-business{background:linear-gradient(135deg,#bfe6db,#0f766e);color:#fff}
