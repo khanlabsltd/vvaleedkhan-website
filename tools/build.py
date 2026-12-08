@@ -41,7 +41,7 @@ HEAD='''<!doctype html>
 <meta property="og:type" content="%(ogtype)s"><meta property="og:site_name" content="Waleed Khan"><meta property="og:title" content="%(title)s"><meta property="og:description" content="%(desc)s"><meta property="og:url" content="%(canon)s"><meta property="og:image" content="%(image)s">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="%(image)s">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:wght@600;700;800&family=DM+Serif+Display&family=IBM+Plex+Sans:wght@500;700&family=IBM+Plex+Serif:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/blog.css">
 %(ld)s
 </head><body class="blog %(bc)s">
@@ -89,8 +89,19 @@ def lbl(t):
 def write(path,s):
     p=os.path.join(OUT,path.strip('/'),'index.html') if not path.endswith('.xml') else os.path.join(OUT,path.strip('/'))
     os.makedirs(os.path.dirname(p),exist_ok=True); open(p,'w',encoding='utf-8').write(s)
+SPON={'guides':('Official partner','Reach people who need a visa, Emirates ID or bank guide today.'),
+'travel':('Travel partner','Hotel, tour, airline or tourism board? Put your destination in front of readers planning their next trip.'),
+'food-and-drink':('Tasty partner','Restaurant or food brand? Get honest, hungry readers through the door.'),
+'tech-and-gadgets':('Tech partner','Apps, phones and gadgets. Sponsor a review or a spot in the next one.'),
+'lifestyle':('Lifestyle partner','Brands for everyday life, health and home. Tell readers your story here.')}
+def sponsorhtml(path):
+    parts=path.strip('/').split('/')
+    top=parts[1] if len(parts)>1 and parts[0]=='blog' else ''
+    if top not in TOPICS: return ''
+    k,t=SPON[top]
+    return '<aside class="sponsor" aria-label="Sponsor"><span class="sk">Ad &middot; %s</span><p>%s</p><a class="sbtn" href="/blog/work-with-me/">Advertise here</a></aside>'%(k,E_(t))
 def page(path,title,desc,body,robots='index, follow, max-image-preview:large',ogtype='website',image=BASE+'/assets/og/default.png',ld=''):
-    write(path,HEAD%dict(title=E_(title),desc=E_(desc),robots=robots,canon=BASE+path,ogtype=ogtype,image=E_(image),ld=ld,nav=navhtml(path),bc=bodyclass(path))+body+FOOT%dict(footer=footerhtml()))
+    write(path,HEAD%dict(title=E_(title),desc=E_(desc),robots=robots,canon=BASE+path,ogtype=ogtype,image=E_(image),ld=ld,nav=navhtml(path),bc=bodyclass(path))+body+FOOT%dict(footer=sponsorhtml(path)+footerhtml()))
 def crumbs(items):
     return '<nav class="crumbs" aria-label="Breadcrumb">'+'<span>/</span>'.join('<a href="%s">%s</a>'%i if isinstance(i,tuple) else E_(i) for i in items)+'</nav>'
 def media(p):

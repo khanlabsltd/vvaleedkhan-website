@@ -95,3 +95,59 @@ h2.sec:before,h2.sec:after{content:"";flex:1;height:1px;background:var(--line)}
 .subnav .grp>*{flex:none}
 @keyframes subscroll{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.subnav{overflow-x:auto}.subnav .track{animation:none}}
+
+/* ===== Topic themes: each section has its own fonts, colours, motifs and sponsor slot ===== */
+.sponsor{max-width:760px;margin:44px auto 0;border:1px dashed var(--accent);padding:20px 24px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;justify-content:space-between;background:rgba(255,255,255,.6)}
+.sponsor .sk{font:700 11px var(--display);letter-spacing:.2em;text-transform:uppercase;color:var(--accent);flex:0 0 100%}
+.sponsor p{margin:0;flex:1 1 300px;font-size:16px;line-height:1.5}
+.sbtn{font:700 12px var(--display);letter-spacing:.16em;text-transform:uppercase;border:2px solid var(--accent);padding:9px 16px;text-decoration:none;color:var(--accent)}
+.sbtn:hover{background:var(--accent);color:#fff}
+body.blog[class*=topic-] .wrap,body.blog[class*=topic-] .menu{background:transparent}
+
+/* Travel: passport and sky. Playfair serif headings, sea-green, dotted flight path */
+body.blog.topic-travel{--bg:#f7fbf8;--display:'Playfair Display',Georgia,serif;--line:#d9e8de;--hl:#ffe7a8;--accent:#1f7a5a}
+body.blog.topic-travel .menu a,body.blog.topic-travel .tagline,body.blog.topic-travel .subnav,body.blog.topic-travel .byline,body.blog.topic-travel .k,body.blog.topic-travel .date{font-family:'Space Grotesk',sans-serif}
+body.blog.topic-travel h1,body.blog.topic-travel h2,body.blog.topic-travel h3{font-family:'Playfair Display',Georgia,serif;font-weight:700;letter-spacing:-.01em}
+body.blog.topic-travel .subnav{background:#e4f2ea;border-bottom:2px dotted #1f7a5a}
+body.blog.topic-travel .card,body.blog.topic-travel .media{border-radius:2px}
+body.blog.topic-travel .card .media{outline:6px solid #fff;box-shadow:0 2px 10px rgba(31,122,90,.18)}
+body.blog.topic-travel .k::before{content:"\2708\FE0E  "}
+
+/* Food and drink: menu card. DM Serif, warm cream, awning stripes */
+body.blog.topic-food-and-drink{--bg:#fff9f1;--display:'DM Serif Display',Georgia,serif;--line:#f0ddc8;--hl:#ffd9b8;--accent:#c8502a}
+body.blog.topic-food-and-drink .menu a,body.blog.topic-food-and-drink .tagline,body.blog.topic-food-and-drink .subnav,body.blog.topic-food-and-drink .byline,body.blog.topic-food-and-drink .k,body.blog.topic-food-and-drink .date{font-family:'Nunito Sans',sans-serif;font-weight:800}
+body.blog.topic-food-and-drink h1,body.blog.topic-food-and-drink h2,body.blog.topic-food-and-drink h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;letter-spacing:0}
+body.blog.topic-food-and-drink .subnav{background:#fff1e0;border-top:10px solid transparent;border-image:repeating-linear-gradient(90deg,#c8502a 0 22px,#fff9f1 22px 44px) 10;border-bottom:1px solid #f0ddc8}
+body.blog.topic-food-and-drink .card{border:2px dashed #e7c9a8;padding:12px;background:#fffdf9}
+body.blog.topic-food-and-drink .k::before{content:"\2022  "}
+
+/* Tech and gadgets: spec sheet. Mono labels, cool white, blueprint grid */
+body.blog.topic-tech-and-gadgets{--bg:#f8faff;--display:'JetBrains Mono',monospace;--line:#dbe3fb;--hl:#d6e0ff;--accent:#3b5bdb}
+body.blog.topic-tech-and-gadgets h1,body.blog.topic-tech-and-gadgets h2,body.blog.topic-tech-and-gadgets h3{font-family:'Space Grotesk',sans-serif;font-weight:700;letter-spacing:-.03em}
+body.blog.topic-tech-and-gadgets .menu a,body.blog.topic-tech-and-gadgets .tagline,body.blog.topic-tech-and-gadgets .subnav,body.blog.topic-tech-and-gadgets .byline,body.blog.topic-tech-and-gadgets .k,body.blog.topic-tech-and-gadgets .date{font-family:'JetBrains Mono',monospace;letter-spacing:.06em}
+body.blog.topic-tech-and-gadgets .subnav{background:#eaf0ff;background-image:linear-gradient(#cdd8fb 1px,transparent 1px),linear-gradient(90deg,#cdd8fb 1px,transparent 1px);background-size:18px 18px}
+body.blog.topic-tech-and-gadgets .card{border:1px solid #c4d1fa;border-radius:10px;padding:12px;background:#fff}
+body.blog.topic-tech-and-gadgets .card .media{border-radius:6px}
+body.blog.topic-tech-and-gadgets .k::before{content:"> "}
+body.blog.topic-tech-and-gadgets .sponsor{border-style:solid;border-radius:10px}
+
+/* Guides: official paperwork. Plex, passport blue, ruled lines */
+body.blog.topic-guides{--bg:#f9fbfd;--display:'IBM Plex Sans',Arial,sans-serif;--body:'IBM Plex Serif',Georgia,serif;--line:#d7e3ec;--hl:#cfe6f3;--accent:#1d5f82}
+body.blog.topic-guides{font-family:'IBM Plex Serif',Georgia,serif}
+body.blog.topic-guides h1,body.blog.topic-guides h2,body.blog.topic-guides h3{font-family:'IBM Plex Sans',Arial,sans-serif;font-weight:700;letter-spacing:-.01em}
+body.blog.topic-guides .subnav{background:#e8f1f7;background-image:repeating-linear-gradient(#e8f1f7 0 15px,#c9dbe8 15px 16px)}
+body.blog.topic-guides .card{border-left:5px solid #1d5f82;padding-left:14px;background:#fff}
+body.blog.topic-guides .k::before{content:"\2713  "}
+
+/* Lifestyle: soft and warm. Cormorant italics, lilac and blush */
+body.blog.topic-lifestyle{--bg:#fdf9fc;--display:'Cormorant Garamond',Georgia,serif;--line:#eddbe9;--hl:#f3dcf2;--accent:#8a4fb0}
+body.blog.topic-lifestyle h1,body.blog.topic-lifestyle h2,body.blog.topic-lifestyle h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-style:italic;letter-spacing:0}
+body.blog.topic-lifestyle h1{font-size:clamp(38px,5vw,60px)}
+body.blog.topic-lifestyle .menu a,body.blog.topic-lifestyle .tagline,body.blog.topic-lifestyle .subnav,body.blog.topic-lifestyle .byline,body.blog.topic-lifestyle .k,body.blog.topic-lifestyle .date{font-family:'Nunito Sans',sans-serif}
+body.blog.topic-lifestyle .subnav{background:linear-gradient(90deg,#f7e6f5,#fbeee6,#f1e6fa)}
+body.blog.topic-lifestyle .card,body.blog.topic-lifestyle .card .media{border-radius:22px;overflow:hidden}
+body.blog.topic-lifestyle .card{background:#fff;padding:0 0 12px;box-shadow:0 6px 22px rgba(138,79,176,.10)}
+body.blog.topic-lifestyle .card>a>*:not(.media){margin-left:16px;margin-right:16px}
+body.blog.topic-lifestyle .k::before{content:"\2740  "}
+body.blog.topic-lifestyle .sponsor{border-radius:22px;border-style:solid;border-color:#e6d0ef}
+body.blog.topic-lifestyle .card h3{display:block}
