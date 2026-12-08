@@ -55,7 +55,7 @@ If you are an expat, your Emirates ID is tied to your residence visa. The new ca
 - Your residence visa or entry permit
 - Your old Emirates ID
 - A recent photo with a plain white background, in case the system asks for a new one
-- A [UAE PASS](https://uaepass.ae) account or an ICP login. If you have not set one up, follow my [UAE PASS setup guide](https://vvaleedkhan.blogspot.com/2026/11/how-to-setup-up-uae-pass-guide.html)
+- A [UAE PASS](https://uaepass.ae) account or an ICP login. If you have not set one up, follow my [UAE PASS setup guide](https://vvaleedkhan.com/blog/guides/uae-pass-guide/)
 - A debit or credit card for payment
 
 UAE citizens and GCC nationals need slightly different documents (for example, GCC nationals need a GCC ID and proof of UAE residency), so check the list for your category on the [ICP renewal service page](https://icp.gov.ae/en/service/renew-id-card).
@@ -112,7 +112,7 @@ The list can change, so read the current criteria on the exemption service page 
 
 - **The system rejects my photo.** Retake it against a plain white wall in good light, with no glare and no shadows.
 - **It will not let me renew.** Your residence visa may be expired or still in process. Complete the visa step first.
-- **I cannot log in.** Try UAE PASS instead of an ICP username. If UAE PASS itself is the problem, see [UAE PASS not working? Common problems and fixes](https://vvaleedkhan.blogspot.com/2026/11/how-to-fix-uae-pass-not-working.html), or read [Emirates ID vs UAE PASS](https://vvaleedkhan.blogspot.com/2026/11/emirates-id-vs-uae-pass.html) to see how the two connect.
+- **I cannot log in.** Try UAE PASS instead of an ICP username. If UAE PASS itself is the problem, see [UAE PASS not working? Common problems and fixes](https://vvaleedkhan.com/blog/guides/uae-pass-not-working/), or read [Emirates ID vs UAE PASS](https://vvaleedkhan.com/blog/guides/emirates-id-vs-uae-pass/) to see how the two connect.
 - **The courier cannot find me.** Update your address and mobile number in your ICP profile before you apply.
 - **I waited until the last week.** Start early. Renewal can begin six months ahead, and early renewal avoids the fine completely.
 
@@ -150,7 +150,7 @@ Which emirate do you live in, and how long did your renewal take? Leave a commen
 
 ## Related posts
 
-- [UAE PASS Guide: How to Set Up the App and What It's Used For](https://vvaleedkhan.blogspot.com/2026/11/how-to-setup-up-uae-pass-guide.html)
-- [Emirates ID vs UAE PASS: What's the Difference?](https://vvaleedkhan.blogspot.com/2026/11/emirates-id-vs-uae-pass.html)
-- [How to Pay Salik, Fines and Utility Bills Online in the UAE](https://vvaleedkhan.blogspot.com/2026/11/pay-salik-fines-utility-bills-online-uae.html)
-- [UAE Driving Licence Rules 2027: Suspension, Cancellation, Renewal](https://vvaleedkhan.blogspot.com/2026/11/uae-driving-licence-suspension.html)
+- [UAE PASS Guide: How to Set Up the App and What It's Used For](https://vvaleedkhan.com/blog/guides/uae-pass-guide/)
+- [Emirates ID vs UAE PASS: What's the Difference?](https://vvaleedkhan.com/blog/guides/emirates-id-vs-uae-pass/)
+- [How to Pay Salik, Fines and Utility Bills Online in the UAE](https://vvaleedkhan.com/blog/guides/pay-salik-fines-and-bills-online/)
+- [UAE Driving Licence Rules 2027: Suspension, Cancellation, Renewal](https://vvaleedkhan.com/blog/guides/uae-driving-licence-rules/)

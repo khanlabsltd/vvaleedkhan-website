@@ -122,6 +122,6 @@ Have you eaten at Chief Burgers in Peshawar? Tell me your favourite dish in the 
 
 ## Related posts
 
-- [A Travel Guide of Peshawar: An Old Historical City & My Hometown](https://vvaleedkhan.blogspot.com/2025/03/travel-guide-peshawar.html)
-- [My Favourite Chapli Kabab Restaurants in Khyber Pakhtunkhwa](https://vvaleedkhan.blogspot.com/2025/03/Chapli-Kabab-Restaurants-Khyber-Pakhtunkhwa.html)
-- [Nisar Charsi Tikka Review: A Taste of Tradition and the Best Lamb You'll Ever Have](https://vvaleedkhan.blogspot.com/2025/03/nisar-charsi-tikka-review.html)
+- [A Travel Guide of Peshawar: An Old Historical City & My Hometown](https://vvaleedkhan.com/blog/travel/peshawar-travel-guide/)
+- [My Favourite Chapli Kabab Restaurants in Khyber Pakhtunkhwa](https://vvaleedkhan.com/blog/food-and-drink/chapli-kabab-khyber-pakhtunkhwa/)
+- [Nisar Charsi Tikka Review: A Taste of Tradition and the Best Lamb You'll Ever Have](https://vvaleedkhan.com/blog/food-and-drink/nisar-charsi-tikka-review/)

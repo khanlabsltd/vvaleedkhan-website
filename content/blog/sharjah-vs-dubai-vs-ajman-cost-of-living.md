@@ -19,7 +19,7 @@ redirect_from:
 
 If you are moving to the northern emirates or planning to leave an expensive part of Dubai, the same question comes up: **Sharjah, Dubai or Ajman?** Rent is the biggest difference, but it isn't the only one. Commuting, utilities and lifestyle all change the real monthly cost.
 
-In my earlier post, [Is Life in Sharjah Still More Affordable in 2025?](https://vvaleedkhan.blogspot.com/2025/05/is-life-in-sharjah-still-more-affordable-in-2025.html), I looked at Sharjah on its own. For everyday spending there, see my [cost of living in Sharjah guide](https://vvaleedkhan.blogspot.com/2025/03/cost-of-living-in-sharjah.html). Here I put the three emirates side by side using published figures from 2026.
+In my earlier post, [Is Life in Sharjah Still More Affordable in 2025?](https://vvaleedkhan.com/blog/lifestyle/is-life-in-sharjah-affordable/), I looked at Sharjah on its own. For everyday spending there, see my [cost of living in Sharjah guide](https://vvaleedkhan.com/blog/lifestyle/cost-of-living-in-sharjah/). Here I put the three emirates side by side using published figures from 2026.
 
 **A note on the numbers:** rents vary a lot by area, building age and contract terms, and different sources give different averages. I've used ranges built from published 2026 data and, for Ajman, median asking rents. Treat them as a guide for planning, not a quote. Always check live listings before you decide.
 
@@ -64,17 +64,17 @@ I couldn't find a reliable published figure for Ajman's monthly costs, so I've l
 
 This is where cheaper rent can disappear. If you live in Sharjah or Ajman and work in Dubai, you pay for it in time and money.
 
-- **Salik:** each Dubai toll gate you cross costs AED 4.20 or AED 6.30 after VAT depending on the time, so a daily round trip through peak hours adds up. See my guide on [paying Salik, fines and utility bills online](https://vvaleedkhan.blogspot.com/2026/11/pay-salik-fines-utility-bills-online-uae.html).
+- **Salik:** each Dubai toll gate you cross costs AED 4.20 or AED 6.30 after VAT depending on the time, so a daily round trip through peak hours adds up. See my guide on [paying Salik, fines and utility bills online](https://vvaleedkhan.com/blog/guides/pay-salik-fines-and-bills-online/).
 - **Fuel and parking:** these come on top of Salik, and the comparison above puts a Sharjah-to-Dubai car commute at about AED 2,500 a month in total.
 - **Time:** traffic between Sharjah and Dubai can be heavy at rush hour, which is why many people choose a home close to the metro or their office.
-- **Bus option:** in my 2025 post I noted a Sharjah to Dubai bus fare of roughly AED 9 to 15 per trip. My guide on [how to get around Sharjah](https://vvaleedkhan.blogspot.com/2025/03/getting-around-sharjah.html) covers the local transport options.
+- **Bus option:** in my 2025 post I noted a Sharjah to Dubai bus fare of roughly AED 9 to 15 per trip. My guide on [how to get around Sharjah](https://vvaleedkhan.com/blog/travel/getting-around-sharjah/) covers the local transport options.
 
 **Rule of thumb:** if your commute costs more than the rent you save, living closer to work may be the better deal. Work out your own numbers before signing a contract.
 
 ## Lifestyle differences
 
 - **Dubai:** the most amenities, entertainment, public transport and job market, at the highest price. Good if you want everything close by.
-- **Sharjah:** a calmer, more family-oriented city with strong value, parks, culture and the waterfront (see [Al Layyah Canal](https://vvaleedkhan.blogspot.com/2025/04/Al-Layyah-Canal-Sharjahs-Stunning-New-Waterfront.html)). It is more conservative than Dubai, so check the local rules on things like alcohol and public conduct before you move.
+- **Sharjah:** a calmer, more family-oriented city with strong value, parks, culture and the waterfront (see [Al Layyah Canal](https://vvaleedkhan.com/blog/travel/al-layyah-canal-sharjah/)). It is more conservative than Dubai, so check the local rules on things like alcohol and public conduct before you move.
 - **Ajman:** the most budget-friendly and quieter. It suits people who work locally, work remotely or don't mind a longer commute for lower rent.
 
 ## Which one is right for you?
@@ -91,7 +91,7 @@ This is where cheaper rent can disappear. If you live in Sharjah or Ajman and wo
 - Make sure the contract is registered through the official system for your emirate.
 - Visit at the times you would commute to see the traffic yourself.
 
-After you move in, set up your electricity and water account, and see my guide on [paying DEWA and SEWA bills online](https://vvaleedkhan.blogspot.com/2026/11/pay-salik-fines-utility-bills-online-uae.html), and make sure your [Emirates ID is valid and up to date](https://vvaleedkhan.blogspot.com/2026/11/renew-emirates-id-step-by-step.html), and see my guide on [how to give your address in the UAE](https://vvaleedkhan.blogspot.com/2025/03/how-to-tell-your-address-in-the-united-arab-emirates-uae.html) for deliveries and mail.
+After you move in, set up your electricity and water account, and see my guide on [paying DEWA and SEWA bills online](https://vvaleedkhan.com/blog/guides/pay-salik-fines-and-bills-online/), and make sure your [Emirates ID is valid and up to date](https://vvaleedkhan.com/blog/guides/renew-emirates-id/), and see my guide on [how to give your address in the UAE](https://vvaleedkhan.com/blog/guides/tell-your-address-in-uae/) for deliveries and mail.
 
 ## Frequently asked questions
 
@@ -108,11 +108,11 @@ No. Utility estimates are separate, and some landlords include certain charges, 
 
 ## Related posts
 
-- [Is Life in Sharjah Still More Affordable in 2025? A Resident's Breakdown](https://vvaleedkhan.blogspot.com/2025/05/is-life-in-sharjah-still-more-affordable-in-2025.html)
-- [My Cost of Living in Sharjah: A Comprehensive Guide (2024 Updated)](https://vvaleedkhan.blogspot.com/2025/03/cost-of-living-in-sharjah.html)
-- [How to get around Sharjah: A Traveller's Guide](https://vvaleedkhan.blogspot.com/2025/03/getting-around-sharjah.html)
-- [How to Pay Salik, Fines and Utility Bills Online in the UAE](https://vvaleedkhan.blogspot.com/2026/11/pay-salik-fines-utility-bills-online-uae.html)
-- [How to Renew Your Emirates ID Step by Step](https://vvaleedkhan.blogspot.com/2026/11/renew-emirates-id-step-by-step.html)
-- [How to Tell Your Address in the UAE (With Examples)](https://vvaleedkhan.blogspot.com/2025/03/how-to-tell-your-address-in-the-united-arab-emirates-uae.html)
-- [Al Layyah Canal Sharjah: Timings, Parking & Visit Tips](https://vvaleedkhan.blogspot.com/2025/04/Al-Layyah-Canal-Sharjahs-Stunning-New-Waterfront.html)
-- [UAE PASS Guide: How to Set Up the App and What It's Used For](https://vvaleedkhan.blogspot.com/2026/11/how-to-setup-up-uae-pass-guide.html)
+- [Is Life in Sharjah Still More Affordable in 2025? A Resident's Breakdown](https://vvaleedkhan.com/blog/lifestyle/is-life-in-sharjah-affordable/)
+- [My Cost of Living in Sharjah: A Comprehensive Guide (2024 Updated)](https://vvaleedkhan.com/blog/lifestyle/cost-of-living-in-sharjah/)
+- [How to get around Sharjah: A Traveller's Guide](https://vvaleedkhan.com/blog/travel/getting-around-sharjah/)
+- [How to Pay Salik, Fines and Utility Bills Online in the UAE](https://vvaleedkhan.com/blog/guides/pay-salik-fines-and-bills-online/)
+- [How to Renew Your Emirates ID Step by Step](https://vvaleedkhan.com/blog/guides/renew-emirates-id/)
+- [How to Tell Your Address in the UAE (With Examples)](https://vvaleedkhan.com/blog/guides/tell-your-address-in-uae/)
+- [Al Layyah Canal Sharjah: Timings, Parking & Visit Tips](https://vvaleedkhan.com/blog/travel/al-layyah-canal-sharjah/)
+- [UAE PASS Guide: How to Set Up the App and What It's Used For](https://vvaleedkhan.com/blog/guides/uae-pass-guide/)

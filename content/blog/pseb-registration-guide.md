@@ -173,4 +173,4 @@ Are you applying as a freelancer or as a company, and which step confused you mo
 
 ## Related posts
 
-- [Police Clearance Certificate in Pakistan: How to Apply by Province](https://vvaleedkhan.blogspot.com/2026/11/police-clearance-certificate-pakistan.html)
+- [Police Clearance Certificate in Pakistan: How to Apply by Province](https://vvaleedkhan.com/blog/guides/police-clearance-certificate-pakistan/)

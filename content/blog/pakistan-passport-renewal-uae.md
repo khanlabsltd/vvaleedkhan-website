@@ -141,7 +141,7 @@ Plan for the longer end if you have a flight booked. Online applications are sen
 
 ## Do you need a police clearance to renew?
 
-No. A police clearance certificate is not on DGIP's list of documents for a passport renewal. A police report is only needed when the passport has been lost. A Pakistani police clearance certificate is a separate document that people need for other purposes; see my guide to the [Police Clearance Certificate in Pakistan](https://vvaleedkhan.blogspot.com/2026/11/police-clearance-certificate-pakistan.html).
+No. A police clearance certificate is not on DGIP's list of documents for a passport renewal. A police report is only needed when the passport has been lost. A Pakistani police clearance certificate is a separate document that people need for other purposes; see my guide to the [Police Clearance Certificate in Pakistan](https://vvaleedkhan.com/blog/guides/police-clearance-certificate-pakistan/).
 
 ## Mistakes to avoid
 
@@ -171,7 +171,7 @@ Yes. DGIP says there is no restriction on early renewal, but you may be asked fo
 
 ### Do I need my Emirates ID?
 
-It is not on the consulate's official list, but a copy of your Emirates ID and residence visa is often requested, so bring both. If your Emirates ID is close to expiry, see my guide on how to [renew your Emirates ID step by step](https://vvaleedkhan.blogspot.com/2026/11/renew-emirates-id-step-by-step.html).
+It is not on the consulate's official list, but a copy of your Emirates ID and residence visa is often requested, so bring both. If your Emirates ID is close to expiry, see my guide on how to [renew your Emirates ID step by step](https://vvaleedkhan.com/blog/guides/renew-emirates-id/).
 
 ### Can someone else collect my passport?
 
@@ -191,6 +191,6 @@ Which emirate do you live in, and did you renew online or at the mission? Leave 
 
 ## Related posts
 
-- [Police Clearance Certificate in Pakistan: How to Apply by Province](https://vvaleedkhan.blogspot.com/2026/11/police-clearance-certificate-pakistan.html)
-- [How to Renew Your Emirates ID Step by Step](https://vvaleedkhan.blogspot.com/2026/11/renew-emirates-id-step-by-step.html)
-- [Emirates ID vs UAE PASS: What's the Difference?](https://vvaleedkhan.blogspot.com/2026/11/emirates-id-vs-uae-pass.html)
+- [Police Clearance Certificate in Pakistan: How to Apply by Province](https://vvaleedkhan.com/blog/guides/police-clearance-certificate-pakistan/)
+- [How to Renew Your Emirates ID Step by Step](https://vvaleedkhan.com/blog/guides/renew-emirates-id/)
+- [Emirates ID vs UAE PASS: What's the Difference?](https://vvaleedkhan.com/blog/guides/emirates-id-vs-uae-pass/)

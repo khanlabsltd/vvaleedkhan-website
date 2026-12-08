@@ -133,7 +133,7 @@ Most Pakistanis cannot apply to immigration directly for a normal tourist visa. 
 6. **Download the e-visa.** It arrives by email. Check that your name, passport number, visa type and validity date match your passport exactly.
 7. **Print it and carry it.** Keep a printed copy with your return ticket and hotel booking for the airport.
 
-If you plan to live in the UAE later, it also helps to set up the national digital identity app early. My [UAE PASS guide](https://vvaleedkhan.blogspot.com/2026/11/how-to-setup-up-uae-pass-guide.html) explains how, and it is also used to log in to ICP services such as visa extensions.
+If you plan to live in the UAE later, it also helps to set up the national digital identity app early. My [UAE PASS guide](https://vvaleedkhan.com/blog/guides/uae-pass-guide/) explains how, and it is also used to log in to ICP services such as visa extensions.
 
 **Tip:** Apply well before your travel date. Your visa should be valid to enter within roughly 60 days of issue, but do not buy a ticket you cannot change until the visa is in your inbox.
 
@@ -285,8 +285,8 @@ Have you applied for a UAE visa from Pakistan recently? Tell me which visa you g
 
 ## Related posts
 
-- [UAE PASS Guide: How to Set Up the App and What It's Used For](https://vvaleedkhan.blogspot.com/2026/11/how-to-setup-up-uae-pass-guide.html)
-- [UAE Residents Can Now Apply for Golden Visas Across GCC Countries (2025 Update)](https://vvaleedkhan.blogspot.com/2025/10/uae-residents-golden-visa-gcc.html)
-- [How to Get an Azerbaijan Visa: A Step-by-Step Guide](https://vvaleedkhan.blogspot.com/2025/03/azerbaijan-visa-guide.html)
-- [Dubai Travel Guide: Beyond Sun, Sand, and Skyscrapers](https://vvaleedkhan.blogspot.com/2025/03/dubai-travel-guide.html)
-- [Fly Jinnah Airlines Review: Affordable Travel Across Pakistan and the Middle East](https://vvaleedkhan.blogspot.com/2024/10/fly-jinnah-airlines-review.html)
+- [UAE PASS Guide: How to Set Up the App and What It's Used For](https://vvaleedkhan.com/blog/guides/uae-pass-guide/)
+- [UAE Residents Can Now Apply for Golden Visas Across GCC Countries (2025 Update)](https://vvaleedkhan.com/blog/guides/golden-visa-across-gcc/)
+- [How to Get an Azerbaijan Visa: A Step-by-Step Guide](https://vvaleedkhan.com/blog/guides/azerbaijan-e-visa-guide/)
+- [Dubai Travel Guide: Beyond Sun, Sand, and Skyscrapers](https://vvaleedkhan.com/blog/travel/dubai-travel-guide/)
+- [Fly Jinnah Airlines Review: Affordable Travel Across Pakistan and the Middle East](https://vvaleedkhan.com/blog/travel/fly-jinnah-airlines-review/)

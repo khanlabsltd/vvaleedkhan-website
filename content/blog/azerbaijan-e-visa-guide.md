@@ -114,6 +114,6 @@ Have you applied for the Azerbaijan e-visa recently? Tell me which passport you 
 
 ## Related posts
 
-- [UAE Residents Can Now Apply for Golden Visas Across GCC Countries (2025 Update)](https://vvaleedkhan.blogspot.com/2025/10/uae-residents-golden-visa-gcc.html)
-- [Fly Jinnah Airlines Review 2024: Affordable Travel Across Pakistan and the Middle East](https://vvaleedkhan.blogspot.com/2024/10/fly-jinnah-airlines-review.html)
-- [How to Renew Your Emirates ID Step by Step](https://vvaleedkhan.blogspot.com/2026/11/renew-emirates-id-step-by-step.html)
+- [UAE Residents Can Now Apply for Golden Visas Across GCC Countries (2025 Update)](https://vvaleedkhan.com/blog/guides/golden-visa-across-gcc/)
+- [Fly Jinnah Airlines Review 2024: Affordable Travel Across Pakistan and the Middle East](https://vvaleedkhan.com/blog/travel/fly-jinnah-airlines-review/)
+- [How to Renew Your Emirates ID Step by Step](https://vvaleedkhan.com/blog/guides/renew-emirates-id/)

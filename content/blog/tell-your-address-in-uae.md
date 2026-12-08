@@ -96,7 +96,7 @@ If a form asks for a postal code, use the one on your Onwani address card if it 
 - **Ajman:** If you need an official record of your building's address data, Ajman offers a [**Comprehensive Addressing Request**](https://www.ajman.ae/en/servicecatalog/services/3349). It gives spatial addressing data, including the Makani number, house number, street name and coordinates. You sign in with UAE PASS, the application asks for a site plan image, the published fee is AED 100, and the stated processing time is 3 days.
 - **Ras Al Khaimah, Umm Al Quwain and Fujairah:** Ras Al Khaimah Municipality launched its own unified addressing system in 2021, and some guides also list Makani numbers for these emirates. Check the sign or plate at your entrance, and when in doubt give your building name, area, landmark and pin.
 
-If you live in Sharjah and are weighing it against its neighbours, see my guide on [Sharjah vs Dubai vs Ajman](https://vvaleedkhan.blogspot.com/2026/11/sharjah-vs-dubai-vs-ajman-cost-of-living.html).
+If you live in Sharjah and are weighing it against its neighbours, see my guide on [Sharjah vs Dubai vs Ajman](https://vvaleedkhan.com/blog/lifestyle/sharjah-vs-dubai-vs-ajman-cost-of-living/).
 
 ## How does a P.O. Box work in the UAE?
 
@@ -107,7 +107,7 @@ A P.O. Box is a numbered mailbox at an Emirates Post location. It is still the s
 - **MyBox or MyHome:** MyBox is a box at an Emirates Post location you choose. MyHome is the service for mail delivered to a villa or apartment.
 - **How to write it:** Emirates Post asks for the title and name, the P.O. Box number, the physical address (building name, street name, flat number), the emirate and a telephone number.
 
-Many couriers prefer a physical address and a phone number, so for parcels give your building details as well as, or instead of, a P.O. Box. If your Emirates ID has expired, renew it before you apply: see my guide on [renewing your Emirates ID](https://vvaleedkhan.blogspot.com/2026/11/renew-emirates-id-step-by-step.html).
+Many couriers prefer a physical address and a phone number, so for parcels give your building details as well as, or instead of, a P.O. Box. If your Emirates ID has expired, renew it before you apply: see my guide on [renewing your Emirates ID](https://vvaleedkhan.com/blog/guides/renew-emirates-id/).
 
 ## What do I enter in a ZIP code field?
 
@@ -296,7 +296,7 @@ Which emirate do you live in, and how do you give your address when someone asks
 
 ## Related posts
 
-- [How to Renew Your Emirates ID Step by Step](https://vvaleedkhan.blogspot.com/2026/11/renew-emirates-id-step-by-step.html)
-- [How to Pay Salik, Fines and Utility Bills Online in the UAE](https://vvaleedkhan.blogspot.com/2026/11/pay-salik-fines-utility-bills-online-uae.html)
-- [Sharjah vs Dubai vs Ajman: Where Should You Live? A Cost Breakdown](https://vvaleedkhan.blogspot.com/2026/11/sharjah-vs-dubai-vs-ajman-cost-of-living.html)
-- [UAE PASS Guide: How to Set Up the App and What It's Used For](https://vvaleedkhan.blogspot.com/2026/11/how-to-setup-up-uae-pass-guide.html)
+- [How to Renew Your Emirates ID Step by Step](https://vvaleedkhan.com/blog/guides/renew-emirates-id/)
+- [How to Pay Salik, Fines and Utility Bills Online in the UAE](https://vvaleedkhan.com/blog/guides/pay-salik-fines-and-bills-online/)
+- [Sharjah vs Dubai vs Ajman: Where Should You Live? A Cost Breakdown](https://vvaleedkhan.com/blog/lifestyle/sharjah-vs-dubai-vs-ajman-cost-of-living/)
+- [UAE PASS Guide: How to Set Up the App and What It's Used For](https://vvaleedkhan.com/blog/guides/uae-pass-guide/)

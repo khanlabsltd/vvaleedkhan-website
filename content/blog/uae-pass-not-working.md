@@ -92,7 +92,7 @@ Many wrong codes or repeated code requests can leave you stuck. UAE PASS does no
 
 - **Face scan fails.** Allow camera access in your phone settings, use bright even light, clean the lens and hold still.
 - **Emirates ID won't verify.** Check the card is valid and your mobile number is linked to it. ICP also says you can register at a service outlet with your Emirates ID card.
-- **Signing errors.** See my guide to [signing documents with UAE PASS](https://vvaleedkhan.blogspot.com/2026/11/sign-documents-with-uae-pass.html).
+- **Signing errors.** See my guide to [signing documents with UAE PASS](https://vvaleedkhan.com/blog/guides/sign-documents-with-uae-pass/).
 - **New or lost phone.** Install the app on the new phone and log in again. If you lost your phone, contact support straight away.
 
 ## How to contact UAE PASS support
@@ -132,6 +132,6 @@ Which step fixed your OTP problem, and which network are you on? Leave a comment
 
 ## Related posts
 
-- [UAE PASS Guide: How to Set Up the App and What It's Used For](https://vvaleedkhan.blogspot.com/2026/11/how-to-setup-up-uae-pass-guide.html)
-- [How to Sign Documents Digitally with UAE PASS](https://vvaleedkhan.blogspot.com/2026/11/sign-documents-with-uae-pass.html)
-- [Emirates ID vs UAE PASS: What's the Difference?](https://vvaleedkhan.blogspot.com/2026/11/emirates-id-vs-uae-pass.html)
+- [UAE PASS Guide: How to Set Up the App and What It's Used For](https://vvaleedkhan.com/blog/guides/uae-pass-guide/)
+- [How to Sign Documents Digitally with UAE PASS](https://vvaleedkhan.com/blog/guides/sign-documents-with-uae-pass/)
+- [Emirates ID vs UAE PASS: What's the Difference?](https://vvaleedkhan.com/blog/guides/emirates-id-vs-uae-pass/)

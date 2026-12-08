@@ -36,8 +36,8 @@ Salik top-ups, traffic fines, electricity and water bills: every UAE resident de
 
 ## Before you start: set up these basics
 
-- **UAE PASS.** Most government apps now log in with it. See my [UAE PASS setup guide](https://vvaleedkhan.blogspot.com/2026/11/how-to-setup-up-uae-pass-guide.html) if you haven't done this yet, or [UAE PASS not working? Common problems and fixes](https://vvaleedkhan.blogspot.com/2026/11/how-to-fix-uae-pass-not-working.html) if the login fails.
-- **A valid Emirates ID.** An expired card can cause login problems. If yours is due, read [how to renew your Emirates ID](https://vvaleedkhan.blogspot.com/2026/11/renew-emirates-id-step-by-step.html). Not sure how the card and the app differ? See [Emirates ID vs UAE PASS](https://vvaleedkhan.blogspot.com/2026/11/emirates-id-vs-uae-pass.html).
+- **UAE PASS.** Most government apps now log in with it. See my [UAE PASS setup guide](https://vvaleedkhan.com/blog/guides/uae-pass-guide/) if you haven't done this yet, or [UAE PASS not working? Common problems and fixes](https://vvaleedkhan.com/blog/guides/uae-pass-not-working/) if the login fails.
+- **A valid Emirates ID.** An expired card can cause login problems. If yours is due, read [how to renew your Emirates ID](https://vvaleedkhan.com/blog/guides/renew-emirates-id/). Not sure how the card and the app differ? See [Emirates ID vs UAE PASS](https://vvaleedkhan.com/blog/guides/emirates-id-vs-uae-pass/).
 - **A bank card** (debit or credit) that works for online payments.
 
 ## Part 1: Salik (Dubai road toll)
@@ -78,7 +78,7 @@ The tag itself rose from AED 50 to AED 52.50 with VAT, and new tags come with AE
 
 ## Part 2: Traffic fines
 
-You can check and pay fines without visiting a police station. The easiest way is the national app, and each emirate also has its own channels. If fines keep piling up, read my guide to [UAE driving licence rules: suspension, cancellation and renewal](https://vvaleedkhan.blogspot.com/2026/11/uae-driving-licence-suspension.html), because unpaid fines and black points can affect your licence.
+You can check and pay fines without visiting a police station. The easiest way is the national app, and each emirate also has its own channels. If fines keep piling up, read my guide to [UAE driving licence rules: suspension, cancellation and renewal](https://vvaleedkhan.com/blog/guides/uae-driving-licence-rules/), because unpaid fines and black points can affect your licence.
 
 ### Anywhere in the UAE: the MOI app
 
@@ -114,7 +114,7 @@ You can check and pay fines without visiting a police station. The easiest way i
 
 ## Part 3: Utility bills (DEWA and SEWA)
 
-Which provider you pay depends on where you live. Dubai uses DEWA and Sharjah uses SEWA. In both cases, find your account number on a previous bill or in your tenancy paperwork. For a full picture of monthly bills by emirate, see [Sharjah vs Dubai vs Ajman: where should you live?](https://vvaleedkhan.blogspot.com/2026/11/sharjah-vs-dubai-vs-ajman-cost-of-living.html) and [My Cost of Living in Sharjah](https://vvaleedkhan.blogspot.com/2025/03/cost-of-living-in-sharjah.html).
+Which provider you pay depends on where you live. Dubai uses DEWA and Sharjah uses SEWA. In both cases, find your account number on a previous bill or in your tenancy paperwork. For a full picture of monthly bills by emirate, see [Sharjah vs Dubai vs Ajman: where should you live?](https://vvaleedkhan.com/blog/lifestyle/sharjah-vs-dubai-vs-ajman-cost-of-living/) and [My Cost of Living in Sharjah](https://vvaleedkhan.com/blog/lifestyle/cost-of-living-in-sharjah/).
 
 ### Dubai: DEWA
 
@@ -178,8 +178,8 @@ Which emirate do you live in, and which app do you use most for payments? Leave 
 
 ## Related posts
 
-- [UAE Driving Licence Rules 2027: Suspension, Cancellation, Renewal](https://vvaleedkhan.blogspot.com/2026/11/uae-driving-licence-suspension.html)
-- [How to Renew Your Emirates ID Step by Step](https://vvaleedkhan.blogspot.com/2026/11/renew-emirates-id-step-by-step.html)
-- [UAE PASS Guide: How to Set Up the App and What It's Used For](https://vvaleedkhan.blogspot.com/2026/11/how-to-setup-up-uae-pass-guide.html)
-- [Sharjah vs Dubai vs Ajman: Where Should You Live? A Cost Breakdown](https://vvaleedkhan.blogspot.com/2026/11/sharjah-vs-dubai-vs-ajman-cost-of-living.html)
-- [Is Life in Sharjah Still More Affordable in 2025? A Resident's Breakdown](https://vvaleedkhan.blogspot.com/2025/05/is-life-in-sharjah-still-more-affordable-in-2025.html)
+- [UAE Driving Licence Rules 2027: Suspension, Cancellation, Renewal](https://vvaleedkhan.com/blog/guides/uae-driving-licence-rules/)
+- [How to Renew Your Emirates ID Step by Step](https://vvaleedkhan.com/blog/guides/renew-emirates-id/)
+- [UAE PASS Guide: How to Set Up the App and What It's Used For](https://vvaleedkhan.com/blog/guides/uae-pass-guide/)
+- [Sharjah vs Dubai vs Ajman: Where Should You Live? A Cost Breakdown](https://vvaleedkhan.com/blog/lifestyle/sharjah-vs-dubai-vs-ajman-cost-of-living/)
+- [Is Life in Sharjah Still More Affordable in 2025? A Resident's Breakdown](https://vvaleedkhan.com/blog/lifestyle/is-life-in-sharjah-affordable/)

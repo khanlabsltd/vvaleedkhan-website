@@ -127,6 +127,6 @@ For the latest requirements and service list, visit the official UAE PASS websit
 
 ## Related posts
 
-- [How to Sign Documents Digitally with UAE PASS](https://vvaleedkhan.blogspot.com/2026/11/sign-documents-with-uae-pass.html)
-- [UAE PASS Not Working? Common Problems and Fixes](https://vvaleedkhan.blogspot.com/2026/11/how-to-fix-uae-pass-not-working.html)
-- [Emirates ID vs UAE PASS: What's the Difference?](https://vvaleedkhan.blogspot.com/2026/11/emirates-id-vs-uae-pass.html)
+- [How to Sign Documents Digitally with UAE PASS](https://vvaleedkhan.com/blog/guides/sign-documents-with-uae-pass/)
+- [UAE PASS Not Working? Common Problems and Fixes](https://vvaleedkhan.com/blog/guides/uae-pass-not-working/)
+- [Emirates ID vs UAE PASS: What's the Difference?](https://vvaleedkhan.com/blog/guides/emirates-id-vs-uae-pass/)

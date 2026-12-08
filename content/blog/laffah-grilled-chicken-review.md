@@ -128,7 +128,7 @@ Have you tried Laffah's grilled chicken? Tell me what you thought in the comment
 
 ## Related posts
 
-- [My Favourite Shawarma Restaurants in Sharjah](https://vvaleedkhan.blogspot.com/2025/03/shawarma-restaurants-ajman.html)
-- [My Favourite Chapli Kabab Restaurants in UAE](https://vvaleedkhan.blogspot.com/2025/03/blog-post_620.html)
-- [Nisar Charsi Tikka Review: A Taste of Tradition and the Best Lamb You'll Ever Have](https://vvaleedkhan.blogspot.com/2025/03/nisar-charsi-tikka-review.html)
-- [My Favourite Sugarcane Juice Spots in Sharjah: Golden Sugar Cane Juices, Qasabsab & More…](https://vvaleedkhan.blogspot.com/2025/03/sugarcane-juice-sharjah.html)
+- [My Favourite Shawarma Restaurants in Sharjah](https://vvaleedkhan.com/blog/food-and-drink/shawarma-restaurants-sharjah/)
+- [My Favourite Chapli Kabab Restaurants in UAE](https://vvaleedkhan.com/blog/food-and-drink/chapli-kabab-restaurants-uae/)
+- [Nisar Charsi Tikka Review: A Taste of Tradition and the Best Lamb You'll Ever Have](https://vvaleedkhan.com/blog/food-and-drink/nisar-charsi-tikka-review/)
+- [My Favourite Sugarcane Juice Spots in Sharjah: Golden Sugar Cane Juices, Qasabsab & More…](https://vvaleedkhan.com/blog/food-and-drink/sugarcane-juice-spots-sharjah/)

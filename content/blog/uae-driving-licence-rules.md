@@ -97,10 +97,10 @@ The minimum age for a light vehicle licence is 18 (Article 54).
 
 ## How to protect your licence
 
-1. **Clear your fines.** Outstanding violations are a listed ground for refusing renewal. Our guide shows how: [How to Pay Salik, Fines and Utility Bills Online in the UAE](https://vvaleedkhan.blogspot.com/2026/11/pay-salik-fines-utility-bills-online-uae.html).
+1. **Clear your fines.** Outstanding violations are a listed ground for refusing renewal. Our guide shows how: [How to Pay Salik, Fines and Utility Bills Online in the UAE](https://vvaleedkhan.com/blog/guides/pay-salik-fines-and-bills-online/).
 2. **Check your expiry date now.** Set a reminder at least a month before, because the reported grace period is only 30 days after expiry.
-3. **Keep your Emirates ID current.** If yours is due, see [How to Renew Your Emirates ID Step by Step](https://vvaleedkhan.blogspot.com/2026/11/renew-emirates-id-step-by-step.html).
-4. **Set up UAE PASS.** It is covered in [UAE PASS Guide: How to Set Up the App and What It's Used For](https://vvaleedkhan.blogspot.com/2026/11/how-to-setup-up-uae-pass-guide.html).
+3. **Keep your Emirates ID current.** If yours is due, see [How to Renew Your Emirates ID Step by Step](https://vvaleedkhan.com/blog/guides/renew-emirates-id/).
+4. **Set up UAE PASS.** It is covered in [UAE PASS Guide: How to Set Up the App and What It's Used For](https://vvaleedkhan.com/blog/guides/uae-pass-guide/).
 5. **Tell your licensing authority about medical changes.** Fitness to drive is a ground for suspension or refusal, so ask what the authority requires if your health or eyesight changes.
 
 ## Frequently asked questions
@@ -141,7 +141,7 @@ Has your licence been through a renewal or a medical check recently? Tell me wha
 
 ## Related posts
 
-- [How to Pay Salik, Fines and Utility Bills Online in the UAE](https://vvaleedkhan.blogspot.com/2026/11/pay-salik-fines-utility-bills-online-uae.html)
-- [How to Renew Your Emirates ID Step by Step](https://vvaleedkhan.blogspot.com/2026/11/renew-emirates-id-step-by-step.html)
-- [UAE PASS Guide: How to Set Up the App and What It's Used For](https://vvaleedkhan.blogspot.com/2026/11/how-to-setup-up-uae-pass-guide.html)
-- [Invygo Review: My Experience with UAE car rental subscription](https://vvaleedkhan.blogspot.com/2025/03/Invygo-review-uae.html)
+- [How to Pay Salik, Fines and Utility Bills Online in the UAE](https://vvaleedkhan.com/blog/guides/pay-salik-fines-and-bills-online/)
+- [How to Renew Your Emirates ID Step by Step](https://vvaleedkhan.com/blog/guides/renew-emirates-id/)
+- [UAE PASS Guide: How to Set Up the App and What It's Used For](https://vvaleedkhan.com/blog/guides/uae-pass-guide/)
+- [Invygo Review: My Experience with UAE car rental subscription](https://vvaleedkhan.com/blog/lifestyle/invygo-review/)

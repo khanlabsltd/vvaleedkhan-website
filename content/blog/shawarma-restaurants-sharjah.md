@@ -66,7 +66,7 @@ Opening hours vary, so check before you make the trip.
 
 Laffah started in Sharjah and now has branches in Dubai too. The Al Majaz 3 branch on Entifadah Road is open from 11am to 3am, which makes it a good late-night stop. It is best known for its spicy chicken shawarma, and diners rate it around 4 out of 5 online, at budget prices.
 
-I have also written about a meal there. See [Laffah Grilled Chicken Review: Is 53 AED Worth It?](https://vvaleedkhan.blogspot.com/2025/04/Laffah-grilled-chicken-review.html)
+I have also written about a meal there. See [Laffah Grilled Chicken Review: Is 53 AED Worth It?](https://vvaleedkhan.com/blog/food-and-drink/laffah-grilled-chicken-review/)
 
 ## Aroos Damascus
 
@@ -87,7 +87,7 @@ Al Arz is in Al Nahda, in the Damas Building on Al Ittihad Road. It is known for
 - **Want a quick, budget stop late at night:** Laffah or Al Mallah.
 - **Staying in Al Nahda:** Al Arz Automatic Bakery.
 
-If you are not sure how to reach Al Majaz or Al Nahda, see [How to get around Sharjah: A Traveller's Guide](https://vvaleedkhan.blogspot.com/2025/03/getting-around-sharjah.html). For something cold to go with your meal, try [My Favourite Sugarcane Juice Spots in Sharjah: Golden Sugar Cane Juices, Qasabsab & More…](https://vvaleedkhan.blogspot.com/2025/03/sugarcane-juice-sharjah.html)
+If you are not sure how to reach Al Majaz or Al Nahda, see [How to get around Sharjah: A Traveller's Guide](https://vvaleedkhan.com/blog/travel/getting-around-sharjah/). For something cold to go with your meal, try [My Favourite Sugarcane Juice Spots in Sharjah: Golden Sugar Cane Juices, Qasabsab & More…](https://vvaleedkhan.com/blog/food-and-drink/sugarcane-juice-spots-sharjah/)
 
 ## Mistakes to avoid
 
@@ -122,7 +122,7 @@ Which shawarma place in Sharjah is your favourite, and what do you order? Leave 
 
 ## Related posts
 
-- [Laffah Grilled Chicken Review: Is 53 AED Worth It?](https://vvaleedkhan.blogspot.com/2025/04/Laffah-grilled-chicken-review.html)
-- [My Favourite Sugarcane Juice Spots in Sharjah: Golden Sugar Cane Juices, Qasabsab & More…](https://vvaleedkhan.blogspot.com/2025/03/sugarcane-juice-sharjah.html)
-- [How to get around Sharjah: A Traveller's Guide](https://vvaleedkhan.blogspot.com/2025/03/getting-around-sharjah.html)
-- [Best Winter Things to Do in Sharjah (2026-27)](https://vvaleedkhan.blogspot.com/2026/11/best-winter-things-to-do-in-sharjah.html)
+- [Laffah Grilled Chicken Review: Is 53 AED Worth It?](https://vvaleedkhan.com/blog/food-and-drink/laffah-grilled-chicken-review/)
+- [My Favourite Sugarcane Juice Spots in Sharjah: Golden Sugar Cane Juices, Qasabsab & More…](https://vvaleedkhan.com/blog/food-and-drink/sugarcane-juice-spots-sharjah/)
+- [How to get around Sharjah: A Traveller's Guide](https://vvaleedkhan.com/blog/travel/getting-around-sharjah/)
+- [Best Winter Things to Do in Sharjah (2026-27)](https://vvaleedkhan.com/blog/travel/winter-things-to-do-in-sharjah/)

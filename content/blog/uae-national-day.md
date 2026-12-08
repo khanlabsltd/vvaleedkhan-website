@@ -41,7 +41,7 @@ National Day is on 2 December. For 2026 the published public holiday is Wednesda
 
 Because the holiday ends on Thursday, only Friday separates it from the weekend. If your weekend is Saturday and Sunday, taking Friday 4 December as annual leave gives you a five-day break (Wednesday to Sunday). Leave stays subject to your employer's approval.
 
-Planning the whole long weekend? [Best Winter Things to Do in Sharjah (2026-27)](https://vvaleedkhan.blogspot.com/2026/11/best-winter-things-to-do-in-sharjah.html) lists festivals and outdoor places for the cooler months.
+Planning the whole long weekend? [Best Winter Things to Do in Sharjah (2026-27)](https://vvaleedkhan.com/blog/travel/winter-things-to-do-in-sharjah/) lists festivals and outdoor places for the cooler months.
 
 The UAE Cabinet can move some public holidays to the start or end of a week, and it did this for National Day in 2025. No change to the 2026 dates had been announced at the time of writing, so plan with 2 and 3 December and watch for an official announcement.
 
@@ -63,20 +63,20 @@ The venues below were free or open to the public in 2025. Organisers often repea
 ### Sharjah
 
 - **Official ceremony screening.** In 2025 the public could watch the official ceremony at Al Suyoh Park and Kshisha Park.
-- **Al Layyah Canal and museum venues.** In 2025, celebrations were listed at Al Layyah Canal, Kalba Kayak and Adventure Cafe, and venues under Sharjah Museums Authority in Sharjah, Kalba and Khor Fakkan. Before you go, read [Al Layyah Canal Sharjah: Timings, Parking & Visit Tips](https://vvaleedkhan.blogspot.com/2025/04/Al-Layyah-Canal-Sharjahs-Stunning-New-Waterfront.html).
+- **Al Layyah Canal and museum venues.** In 2025, celebrations were listed at Al Layyah Canal, Kalba Kayak and Adventure Cafe, and venues under Sharjah Museums Authority in Sharjah, Kalba and Khor Fakkan. Before you go, read [Al Layyah Canal Sharjah: Timings, Parking & Visit Tips](https://vvaleedkhan.com/blog/travel/al-layyah-canal-sharjah/).
 
 ### Dubai
 
 - **Official ceremony screening.** In 2025 you could watch it at Al Khawaneej, Global Village and Dubai Festival City Mall.
 - **Waterfront fireworks.** In 2025, fireworks were reported at places such as Dubai Festival City Mall, Souk Al Seef, Bluewaters, The Beach JBR and Hatta, and a parade at City Walk on 1 December.
 
-For free places in Dubai beyond the holiday programme, see [10 Free Places in Dubai To Make You Feel Like You're in Europe](https://vvaleedkhan.blogspot.com/2025/03/10-free-places-in-dubai-to-make-you.html).
+For free places in Dubai beyond the holiday programme, see [10 Free Places in Dubai To Make You Feel Like You're in Europe](https://vvaleedkhan.com/blog/travel/free-places-in-dubai/).
 
 ### Abu Dhabi and Al Ain
 
 - **Al Qana.** Free heritage activities in 2025, including Ayala dance, henna and pottery.
 - **Hudayriyat Island (Marsana).** Free family performances in 2025.
-- **Al Ain.** A free fireworks show was listed for 2 December in 2025. If you go, [Top Places to Visit in Al Ain — The Garden City of the UAE](https://vvaleedkhan.blogspot.com/2025/10/Places-to-Visit-in-Al-Ain.html) covers what to see.
+- **Al Ain.** A free fireworks show was listed for 2 December in 2025. If you go, [Top Places to Visit in Al Ain — The Garden City of the UAE](https://vvaleedkhan.com/blog/travel/places-to-visit-in-al-ain/) covers what to see.
 - **Official ceremony screening.** In 2025 it was shown at community sites and majlis venues in Abu Dhabi, including Khalifa City, Al Falah and Al Shamkha.
 
 ### Northern emirates
@@ -95,7 +95,7 @@ For free places in Dubai beyond the holiday programme, see [10 Free Places in Du
 ## Practical tips
 
 1. **Check the official site first.** Dubai, Abu Dhabi and Sharjah publish their programmes close to the date, usually in the final two weeks of November.
-2. **Arrive early.** Fireworks sites fill up and nearby roads get busy. Use public transport or taxis where you can. In Sharjah, [How to get around Sharjah: A Traveller's Guide](https://vvaleedkhan.blogspot.com/2025/03/getting-around-sharjah.html) explains the options.
+2. **Arrive early.** Fireworks sites fill up and nearby roads get busy. Use public transport or taxis where you can. In Sharjah, [How to get around Sharjah: A Traveller's Guide](https://vvaleedkhan.com/blog/travel/getting-around-sharjah/) explains the options.
 3. **Check road rules.** In 2025, trucks and heavy vehicles were barred from the main cities of Abu Dhabi, Al Ain and Zayed City on 2 and 3 December. Look for a similar notice this year.
 4. **Plan a quieter day too.** Spread the holiday across two or three places instead of chasing fireworks every night.
 
@@ -136,8 +136,8 @@ Which emirate are you celebrating in, and which event are you planning to visit?
 
 ## Related posts
 
-- [Best Winter Things to Do in Sharjah (2026-27)](https://vvaleedkhan.blogspot.com/2026/11/best-winter-things-to-do-in-sharjah.html)
-- [Al Layyah Canal Sharjah: Timings, Parking & Visit Tips](https://vvaleedkhan.blogspot.com/2025/04/Al-Layyah-Canal-Sharjahs-Stunning-New-Waterfront.html)
-- [How to get around Sharjah: A Traveller's Guide](https://vvaleedkhan.blogspot.com/2025/03/getting-around-sharjah.html)
-- [Top Places to Visit in Al Ain — The Garden City of the UAE](https://vvaleedkhan.blogspot.com/2025/10/Places-to-Visit-in-Al-Ain.html)
-- [10 Free Places in Dubai To Make You Feel Like You're in Europe](https://vvaleedkhan.blogspot.com/2025/03/10-free-places-in-dubai-to-make-you.html)
+- [Best Winter Things to Do in Sharjah (2026-27)](https://vvaleedkhan.com/blog/travel/winter-things-to-do-in-sharjah/)
+- [Al Layyah Canal Sharjah: Timings, Parking & Visit Tips](https://vvaleedkhan.com/blog/travel/al-layyah-canal-sharjah/)
+- [How to get around Sharjah: A Traveller's Guide](https://vvaleedkhan.com/blog/travel/getting-around-sharjah/)
+- [Top Places to Visit in Al Ain — The Garden City of the UAE](https://vvaleedkhan.com/blog/travel/places-to-visit-in-al-ain/)
+- [10 Free Places in Dubai To Make You Feel Like You're in Europe](https://vvaleedkhan.com/blog/travel/free-places-in-dubai/)

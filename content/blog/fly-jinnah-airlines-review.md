@@ -239,6 +239,6 @@ Copy template Copied. Paste it in the comments below.
 
 ## Related posts
 
-- [How to get around Sharjah: A Traveller's Guide](https://vvaleedkhan.blogspot.com/2025/03/getting-around-sharjah.html)
-- [Sharjah vs Dubai vs Ajman: Where Should You Live? A Cost Breakdown](https://vvaleedkhan.blogspot.com/2026/11/sharjah-vs-dubai-vs-ajman-cost-of-living.html)
-- [A Travel Guide of Peshawar: An Old Historical City & My Hometown](https://vvaleedkhan.blogspot.com/2025/03/travel-guide-peshawar.html)
+- [How to get around Sharjah: A Traveller's Guide](https://vvaleedkhan.com/blog/travel/getting-around-sharjah/)
+- [Sharjah vs Dubai vs Ajman: Where Should You Live? A Cost Breakdown](https://vvaleedkhan.com/blog/lifestyle/sharjah-vs-dubai-vs-ajman-cost-of-living/)
+- [A Travel Guide of Peshawar: An Old Historical City & My Hometown](https://vvaleedkhan.com/blog/travel/peshawar-travel-guide/)

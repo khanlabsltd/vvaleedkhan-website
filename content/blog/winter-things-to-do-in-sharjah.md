@@ -47,7 +47,7 @@ This guide is for residents and visitors planning weekends from November to Marc
 | Sharjah Light Festival | 3 to 15 February in 2026. 2027 dates not announced. | Sharjah Mosque, University City Hall, Al Majaz Waterfront, plus Dibba, Kalba and Khor Fakkan | Free to attend in 2026. The Light Village pop-up needed tickets. |
 | Sharjah Heritage Days (23rd edition) | Ran until 15 February in 2026. 2027 dates not announced. | Heart of Sharjah, plus Khor Fakkan, Kalba, Dibba Al Hisn, Al Dhaid and Al Hamriyah | Not confirmed |
 
-Also on the winter calendar: [UAE National Day 2026: Plans and Free Events](https://vvaleedkhan.blogspot.com/2026/11/uae-national-day-2026-plans-free-events.html) covers plans and free events for the national holiday.
+Also on the winter calendar: [UAE National Day 2026: Plans and Free Events](https://vvaleedkhan.com/blog/travel/uae-national-day/) covers plans and free events for the national holiday.
 
 ## Sharjah International Book Fair
 
@@ -77,7 +77,7 @@ Festival dates move from year to year. Treat the 2026 dates above as a guide and
 
 ### Al Layyah Canal
 
-An easy waterfront stop for a walk, especially in the evening. I have a separate guide: [Al Layyah Canal Sharjah: Timings, Parking & Visit Tips](https://vvaleedkhan.blogspot.com/2025/04/Al-Layyah-Canal-Sharjahs-Stunning-New-Waterfront.html).
+An easy waterfront stop for a walk, especially in the evening. I have a separate guide: [Al Layyah Canal Sharjah: Timings, Parking & Visit Tips](https://vvaleedkhan.com/blog/travel/al-layyah-canal-sharjah/).
 
 ### Al Noor Island
 
@@ -85,11 +85,11 @@ The island has a Butterfly House with more than 500 butterflies from 20 species,
 
 ### Kalba and the east coast
 
-Winter is a good time for a drive to the east coast. Kalba is home to [Sharjah's Hanging Gardens in Kalba](https://vvaleedkhan.blogspot.com/2025/03/hanging-gardens-kalba-sharjah.html). Khor Fakkan and Dibba are also part of the festival programme in February. Heritage and light events there are a good reason to go, and the extra drive time is worth planning for.
+Winter is a good time for a drive to the east coast. Kalba is home to [Sharjah's Hanging Gardens in Kalba](https://vvaleedkhan.com/blog/travel/hanging-gardens-kalba/). Khor Fakkan and Dibba are also part of the festival programme in February. Heritage and light events there are a good reason to go, and the extra drive time is worth planning for.
 
 ### Najd Al Maqsar
 
-For history on a hilltop, read [Sharjah: Najd Al Maqsar Village – History on Top of a Mountain](https://vvaleedkhan.blogspot.com/2025/03/sharjah-najd-al-maqsar-village-history.html).
+For history on a hilltop, read [Sharjah: Najd Al Maqsar Village – History on Top of a Mountain](https://vvaleedkhan.com/blog/travel/najd-al-maqsar-village-sharjah/).
 
 ### Mleiha National Park
 
@@ -97,16 +97,16 @@ Mleiha announced a new season of glamping, overnight camping and stargazing in D
 
 ## Food and drink stops
 
-Cooler evenings suit street food and long dinners. Two of my own lists to start with: [My Favourite Sugarcane Juice Spots in Sharjah: Golden Sugar Cane Juices, Qasabsab & More…](https://vvaleedkhan.blogspot.com/2025/03/sugarcane-juice-sharjah.html) and [My Favourite Shawarma Restaurants in Sharjah](https://vvaleedkhan.blogspot.com/2025/03/shawarma-restaurants-ajman.html). For more food ideas, see [My Favourite Chapli Kabab Restaurants in UAE](https://vvaleedkhan.blogspot.com/2025/03/blog-post_620.html).
+Cooler evenings suit street food and long dinners. Two of my own lists to start with: [My Favourite Sugarcane Juice Spots in Sharjah: Golden Sugar Cane Juices, Qasabsab & More…](https://vvaleedkhan.com/blog/food-and-drink/sugarcane-juice-spots-sharjah/) and [My Favourite Shawarma Restaurants in Sharjah](https://vvaleedkhan.com/blog/food-and-drink/shawarma-restaurants-sharjah/). For more food ideas, see [My Favourite Chapli Kabab Restaurants in UAE](https://vvaleedkhan.com/blog/food-and-drink/chapli-kabab-restaurants-uae/).
 
 ## How to plan your days
 
 1. **Pick your anchor event.** Choose one festival and build the day around it.
 2. **Go in the late afternoon.** Light shows start in the afternoon and evening, and the canal and island are at their best near sunset.
 3. **Group by area.** Keep city stops (Book Fair, Al Layyah, Al Noor Island) on one day and east coast trips on another.
-4. **Check how you will get around.** See [How to get around Sharjah: A Traveller's Guide](https://vvaleedkhan.blogspot.com/2025/03/getting-around-sharjah.html).
+4. **Check how you will get around.** See [How to get around Sharjah: A Traveller's Guide](https://vvaleedkhan.com/blog/travel/getting-around-sharjah/).
 
-Want a longer winter day trip outside Sharjah? My guide [Top Places to Visit in Al Ain — The Garden City of the UAE](https://vvaleedkhan.blogspot.com/2025/10/Places-to-Visit-in-Al-Ain.html) is a good place to start.
+Want a longer winter day trip outside Sharjah? My guide [Top Places to Visit in Al Ain — The Garden City of the UAE](https://vvaleedkhan.com/blog/travel/places-to-visit-in-al-ain/) is a good place to start.
 
 ## Mistakes to avoid
 
@@ -145,12 +145,12 @@ What is your favourite winter spot in Sharjah? Leave a comment and I will add th
 
 ## Related posts
 
-- [Al Layyah Canal Sharjah: Timings, Parking & Visit Tips](https://vvaleedkhan.blogspot.com/2025/04/Al-Layyah-Canal-Sharjahs-Stunning-New-Waterfront.html)
-- [Sharjah's Hanging Gardens in Kalba](https://vvaleedkhan.blogspot.com/2025/03/hanging-gardens-kalba-sharjah.html)
-- [How to get around Sharjah: A Traveller's Guide](https://vvaleedkhan.blogspot.com/2025/03/getting-around-sharjah.html)
-- [Sharjah: Najd Al Maqsar Village – History on Top of a Mountain](https://vvaleedkhan.blogspot.com/2025/03/sharjah-najd-al-maqsar-village-history.html)
-- [UAE National Day 2026: Plans and Free Events](https://vvaleedkhan.blogspot.com/2026/11/uae-national-day-2026-plans-free-events.html)
-- [Top Places to Visit in Al Ain — The Garden City of the UAE](https://vvaleedkhan.blogspot.com/2025/10/Places-to-Visit-in-Al-Ain.html)
-- [My Favourite Chapli Kabab Restaurants in UAE](https://vvaleedkhan.blogspot.com/2025/03/blog-post_620.html)
+- [Al Layyah Canal Sharjah: Timings, Parking & Visit Tips](https://vvaleedkhan.com/blog/travel/al-layyah-canal-sharjah/)
+- [Sharjah's Hanging Gardens in Kalba](https://vvaleedkhan.com/blog/travel/hanging-gardens-kalba/)
+- [How to get around Sharjah: A Traveller's Guide](https://vvaleedkhan.com/blog/travel/getting-around-sharjah/)
+- [Sharjah: Najd Al Maqsar Village – History on Top of a Mountain](https://vvaleedkhan.com/blog/travel/najd-al-maqsar-village-sharjah/)
+- [UAE National Day 2026: Plans and Free Events](https://vvaleedkhan.com/blog/travel/uae-national-day/)
+- [Top Places to Visit in Al Ain — The Garden City of the UAE](https://vvaleedkhan.com/blog/travel/places-to-visit-in-al-ain/)
+- [My Favourite Chapli Kabab Restaurants in UAE](https://vvaleedkhan.com/blog/food-and-drink/chapli-kabab-restaurants-uae/)
 
 ![Shees Park - Sharjah](/assets/blog/winter-things-to-do-in-sharjah/shees-park-sharjah.webp)

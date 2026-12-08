@@ -19,7 +19,7 @@ redirect_from:
 
 Printing a contract, signing it, scanning it and emailing it back is a hassle most of us would happily skip. If you live in the UAE, you may not have to. **UAE PASS** lets you sign documents digitally from your phone, and the signature carries legal validity in the UAE.
 
-This guide covers what you need before you sign, how the process works, how to check a signed document, and the limits to know about. If you haven't set up the app yet, start with my [UAE PASS setup guide](https://vvaleedkhan.blogspot.com/2026/11/how-to-setup-up-uae-pass-guide.html) first.
+This guide covers what you need before you sign, how the process works, how to check a signed document, and the limits to know about. If you haven't set up the app yet, start with my [UAE PASS setup guide](https://vvaleedkhan.com/blog/guides/uae-pass-guide/) first.
 
 ## Is a UAE PASS signature legally valid?
 
@@ -68,15 +68,15 @@ No. You need a verified account to sign.
 You can use the app or the online self-care portal.
 
 **What if signing fails?**  
-Update the app, check your account level and signature expiry, then retry. If it still fails, see my guide on [fixing UAE PASS when it is not working](https://vvaleedkhan.blogspot.com/2026/11/how-to-fix-uae-pass-not-working.html).
+Update the app, check your account level and signature expiry, then retry. If it still fails, see my guide on [fixing UAE PASS when it is not working](https://vvaleedkhan.com/blog/guides/uae-pass-not-working/).
 
 **Is UAE PASS the same as my Emirates ID?**  
-No, they work together. Read [Emirates ID vs UAE PASS](https://vvaleedkhan.blogspot.com/2026/11/emirates-id-vs-uae-pass.html) for the difference.
+No, they work together. Read [Emirates ID vs UAE PASS](https://vvaleedkhan.com/blog/guides/emirates-id-vs-uae-pass/) for the difference.
 
 *Details can change as the UAE PASS app and its policies are updated. For the latest rules, check the official site at [uaepass.ae](https://uaepass.ae).*
 
 ## Related posts
 
-- [UAE PASS Guide: How to Set Up the App and What It’s Used For](https://vvaleedkhan.blogspot.com/2026/11/how-to-setup-up-uae-pass-guide.html)
-- [UAE PASS Not Working? Common Problems and Fixes](https://vvaleedkhan.blogspot.com/2026/11/how-to-fix-uae-pass-not-working.html)
-- [Emirates ID vs UAE PASS: What's the Difference?](https://vvaleedkhan.blogspot.com/2026/11/emirates-id-vs-uae-pass.html)
+- [UAE PASS Guide: How to Set Up the App and What It’s Used For](https://vvaleedkhan.com/blog/guides/uae-pass-guide/)
+- [UAE PASS Not Working? Common Problems and Fixes](https://vvaleedkhan.com/blog/guides/uae-pass-not-working/)
+- [Emirates ID vs UAE PASS: What's the Difference?](https://vvaleedkhan.com/blog/guides/emirates-id-vs-uae-pass/)

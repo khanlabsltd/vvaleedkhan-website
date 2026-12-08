@@ -40,11 +40,11 @@ New to the UAE, or just trying to log in to a government service? You have proba
 
 The Emirates ID is the government-issued identity card that every UAE citizen and resident must have and carry. It is issued by the Federal Authority for Identity, Citizenship, Customs and Port Security (ICP), carries a unique 15-digit number and a chip, and is what you show when you need physical proof of identity: at banks, hospitals, telecom shops and government offices.
 
-The card is valid for as long as your residence visa. UAE citizens get 5 or 10 years. When it expires you must renew it, and my guide on how to [renew your Emirates ID step by step](https://vvaleedkhan.blogspot.com/2026/11/renew-emirates-id-step-by-step.html) shows how.
+The card is valid for as long as your residence visa. UAE citizens get 5 or 10 years. When it expires you must renew it, and my guide on how to [renew your Emirates ID step by step](https://vvaleedkhan.com/blog/guides/renew-emirates-id/) shows how.
 
 ## What is UAE PASS?
 
-UAE PASS is the national digital identity platform. Once your account is set up, you can log in to thousands of government and private services, confirm your identity and [sign documents digitally](https://vvaleedkhan.blogspot.com/2026/11/sign-documents-with-uae-pass.html) from your phone, without visiting an office. The app is free for individuals. See my [UAE PASS setup guide](https://vvaleedkhan.blogspot.com/2026/11/how-to-setup-up-uae-pass-guide.html) for the full walkthrough.
+UAE PASS is the national digital identity platform. Once your account is set up, you can log in to thousands of government and private services, confirm your identity and [sign documents digitally](https://vvaleedkhan.com/blog/guides/sign-documents-with-uae-pass/) from your phone, without visiting an office. The app is free for individuals. See my [UAE PASS setup guide](https://vvaleedkhan.com/blog/guides/uae-pass-guide/) for the full walkthrough.
 
 ## Side-by-side comparison
 
@@ -71,7 +71,7 @@ So the order is simple: get your visa and Emirates ID first, then download UAE P
 
 ## Do I need both?
 
-Yes, in practice. The Emirates ID is required by law, and UAE PASS saves you time on everyday services once you have it. Keep the card valid, because an expired Emirates ID can cause verification problems in UAE PASS. If that happens, see my guide on [fixing UAE PASS problems](https://vvaleedkhan.blogspot.com/2026/11/how-to-fix-uae-pass-not-working.html).
+Yes, in practice. The Emirates ID is required by law, and UAE PASS saves you time on everyday services once you have it. Keep the card valid, because an expired Emirates ID can cause verification problems in UAE PASS. If that happens, see my guide on [fixing UAE PASS problems](https://vvaleedkhan.com/blog/guides/uae-pass-not-working/).
 
 ## Mistakes to avoid
 
@@ -109,7 +109,7 @@ Which one do you use more, the card or the app? Tell me in the comments if UAE P
 
 ## Related posts
 
-- [UAE PASS Guide: How to Set Up the App and What It's Used For](https://vvaleedkhan.blogspot.com/2026/11/how-to-setup-up-uae-pass-guide.html)
-- [How to Sign Documents Digitally with UAE PASS](https://vvaleedkhan.blogspot.com/2026/11/sign-documents-with-uae-pass.html)
-- [UAE PASS Not Working? Common Problems and Fixes](https://vvaleedkhan.blogspot.com/2026/11/how-to-fix-uae-pass-not-working.html)
-- [How to Renew Your Emirates ID Step by Step](https://vvaleedkhan.blogspot.com/2026/11/renew-emirates-id-step-by-step.html)
+- [UAE PASS Guide: How to Set Up the App and What It's Used For](https://vvaleedkhan.com/blog/guides/uae-pass-guide/)
+- [How to Sign Documents Digitally with UAE PASS](https://vvaleedkhan.com/blog/guides/sign-documents-with-uae-pass/)
+- [UAE PASS Not Working? Common Problems and Fixes](https://vvaleedkhan.com/blog/guides/uae-pass-not-working/)
+- [How to Renew Your Emirates ID Step by Step](https://vvaleedkhan.com/blog/guides/renew-emirates-id/)

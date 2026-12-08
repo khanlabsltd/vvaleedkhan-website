@@ -160,4 +160,4 @@ Have you visited Al Layyah Canal? Tell me what time you went and how busy it was
 
 ## Related posts
 
-- [Is Life in Sharjah Still More Affordable in 2025? A Resident’s Breakdown](https://vvaleedkhan.blogspot.com/2025/05/is-life-in-sharjah-still-more-affordable-in-2025.html)
+- [Is Life in Sharjah Still More Affordable in 2025? A Resident’s Breakdown](https://vvaleedkhan.com/blog/lifestyle/is-life-in-sharjah-affordable/)
