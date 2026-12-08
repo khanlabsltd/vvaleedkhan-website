@@ -5,7 +5,10 @@
   "guides": {
    "display": "",
    "inarticle": "6897619138",
-   "infeed": "",
+   "infeed": {
+    "slot": "5695831061",
+    "layout_key": "-5t+cd-u-82+oh"
+   },
    "multiplex": "3677616083",
    "side-left": "7560901068",
    "side-right": "3471537300"
