@@ -195,3 +195,6 @@ body.blog.topic-lifestyle .subnav b,body.blog.topic-lifestyle .k::before{color:v
 body.blog.topic-lifestyle .k::before{content:""}
 body.blog.topic-lifestyle .sponsor{border-color:#f3c3d9}
 body.blog.topic-lifestyle .card{box-shadow:0 6px 22px rgba(224,32,122,.08)}
+.ph.topic-business{background:linear-gradient(135deg,#2a3b63,#14213d);color:#f5c542}
+.ph.topic-culture{background:linear-gradient(135deg,#e6b99a,#a8431f)}
+.ph.topic-health-and-fitness{background:linear-gradient(135deg,#a9e3d8,#0d8a76)}

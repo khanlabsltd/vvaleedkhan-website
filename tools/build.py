@@ -119,7 +119,7 @@ def page(path,title,desc,body,robots='index, follow, max-image-preview:large',og
 def crumbs(items):
     return '<nav class="crumbs" aria-label="Breadcrumb">'+'<span>/</span>'.join('<a href="%s">%s</a>'%i if isinstance(i,tuple) else E_(i) for i in items)+'</nav>'
 def media(p):
-    if p.get('image'): return '<span class="media"><img src="%s" alt="%s" loading="lazy"></span>'%(E_(p['image']),E_(p.get('image_alt') or ''))
+    if p.get('image') and not p.get('image','').startswith('/assets/og/'): return '<span class="media"><img src="%s" alt="%s" loading="lazy"></span>'%(E_(p['image']),E_(p.get('image_alt') or ''))
     return '<span class="media ph topic-%s"><b>%s</b></span>'%(p['topic'],E_(TOPICS[p['topic']][0]))
 def card(p):
     return '<li class="card topic-%s"><a href="%s">%s<span class="k">%s</span><h3>%s</h3><p>%s</p><span class="date">%s</span></a></li>'%(p['topic'],p['url'],media(p),E_(TOPICS[p['topic']][0]),E_(p['title']),E_(p['description']),fd(p['date']))
