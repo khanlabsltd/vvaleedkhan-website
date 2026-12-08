@@ -101,13 +101,32 @@ def write(path,s):
     p=os.path.join(OUT,path.strip('/'),'index.html') if not path.endswith('.xml') else os.path.join(OUT,path.strip('/'))
     os.makedirs(os.path.dirname(p),exist_ok=True); open(p,'w',encoding='utf-8').write(s)
 ADS=json.load(open(os.path.join(ROOT,'content','ads.json'),encoding='utf-8'))
-def sponsorhtml(path):
+KINDS={'display':'Display','inarticle':'In-article','infeed':'In-feed','multiplex':'Multiplex'}
+def topic_of(path):
     parts=path.strip('/').split('/')
-    top=parts[1] if len(parts)>1 and parts[0]=='blog' else ''
-    slot=(ADS.get('slots') or {}).get(top,'')
-    if top not in TOPICS or not slot: return ''
-    return '<aside class="adslot" aria-label="Advertisement"><ins class="adsbygoogle" style="display:block" data-ad-client="%s" data-ad-slot="%s" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside>'%(ADS['client'],slot)
-ADS_HEAD='<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=%s" crossorigin="anonymous"></script>'%ADS['client'] if any((ADS.get('slots') or {}).values()) else ''
+    return parts[1] if len(parts)>1 and parts[0]=='blog' and parts[1] in TOPICS else ''
+def adbox(top,kind,cls=''):
+    """Real AdSense unit if configured in content/ads.json, else a labelled placeholder (preview)."""
+    u=((ADS.get('slots') or {}).get(top) or {}).get(kind) or {}
+    if isinstance(u,str): u={'slot':u}
+    if u.get('slot'):
+        fmt={'display':'data-ad-format="auto" data-full-width-responsive="true"','inarticle':'data-ad-layout="in-article" data-ad-format="fluid"','infeed':'data-ad-format="fluid" data-ad-layout-key="%s"'%u.get('layout_key',''),'multiplex':'data-ad-format="autorelaxed"'}[kind]
+        return '<aside class="adslot %s" aria-label="Advertisement"><span class="adlab">Advertisement</span><ins class="adsbygoogle" style="display:block%s" data-ad-client="%s" data-ad-slot="%s" %s></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside>'%(cls,';text-align:center' if kind=='inarticle' else '',ADS['client'],u['slot'],fmt)
+    if not ADS.get('preview'): return ''
+    return '<aside class="adslot adph %s" aria-label="Ad placeholder"><b>AD SPOT</b><span>%s &middot; %s</span></aside>'%(cls,KINDS[kind],E_(TOPICS[top][0]))
+def place_ads(body,top):
+    hs=[m.start() for m in re.finditer(r'<h2 id=',body)]
+    if not hs: return body
+    pos=[(hs[0],adbox(top,'inarticle','ad-in'))]
+    if len(hs)>=4: pos.append((hs[int(len(hs)*0.6)],adbox(top,'inarticle','ad-in')))
+    for at,h in sorted(pos,reverse=True): body=body[:at]+h+body[at:]
+    return body
+def sponsorhtml(path):
+    top=topic_of(path)
+    return adbox(top,'display','ad-bottom') if top else ''
+def has_ads():
+    return any(((v if isinstance(v,dict) else {'display':v}).get(k)) for v in (ADS.get('slots') or {}).values() for k in KINDS)
+ADS_HEAD='<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=%s" crossorigin="anonymous"></script>'%ADS['client'] if has_ads() else ''
 def page(path,title,desc,body,robots='index, follow, max-image-preview:large',ogtype='website',image=BASE+'/assets/og/default.png',ld=''):
     write(path,HEAD%dict(title=E_(title),desc=E_(desc),robots=robots,canon=BASE+path,ogtype=ogtype,image=E_(image),ld=ld,ads=ADS_HEAD,nav=navhtml(path),bc=bodyclass(path))+body+FOOT%dict(footer=sponsorhtml(path)+footerhtml()))
 def crumbs(items):
@@ -117,7 +136,11 @@ def media(p):
     return '<span class="media ph topic-%s"><b>%s</b></span>'%(p['topic'],E_(TOPICS[p['topic']][0]))
 def card(p):
     return '<li class="card topic-%s"><a href="%s">%s<span class="k">%s</span><h3>%s</h3><p>%s</p><span class="date">%s</span></a></li>'%(p['topic'],p['url'],media(p),E_(TOPICS[p['topic']][0]),E_(p['title']),E_(p['description']),fd(p['date']))
-def listing(ps): return '<ul class="cards">'+''.join(card(p) for p in ps)+'</ul>'
+def listing(ps,top=''):
+    out=[card(p) for p in ps]
+    if top and len(out)>=4: out.insert(3,'<li class="adli">%s</li>'%adbox(top,'infeed'))
+    if top and len(out)>=11: out.insert(10,'<li class="adli">%s</li>'%adbox(top,'infeed'))
+    return '<ul class="cards">'+''.join(out)+'</ul>'
 def featured(p):
     return '<section class="feature topic-%s"><a class="fmedia" href="%s">%s</a><div class="ftext"><span class="k">Latest &middot; %s</span><h2><a href="%s">%s</a></h2><p>%s</p><a class="more" href="%s">Read the post</a></div></section>'%(p['topic'],p['url'],media(p),E_(TOPICS[p['topic']][0]),p['url'],E_(p['title']),E_(p['description']),p['url'])
 def paginate(base,title,desc,intro,ps,trail,per=12):
@@ -142,7 +165,7 @@ def paginate(base,title,desc,intro,ps,trail,per=12):
             mix.sort(key=lambda p:p['date'],reverse=True)
             body='<div class="homeintro">%s</div>'%intro+featured(feat)+'<h2 class="sec">Fresh from every topic</h2>'+listing(mix)+'<p class="allposts"><a class="more" href="/blog/archive/">All posts</a></p>'
         else:
-            body=crumbs(trail)+'<div class="head">%s</div>'%intro+listing(chunk)+nav
+            body=crumbs(trail)+'<div class="head">%s</div>'%intro+listing(chunk,base.strip('/').split('/')[1] if base.count('/')==3 and base.split('/')[2] in TOPICS else '')+nav
         page(path,t,desc,body,robots='index, follow' if i==0 else 'noindex, follow')
 
 import re as _re
@@ -190,7 +213,9 @@ def main():
         elif p.get('affiliate'): disc='<p class="note">This post contains affiliate links.</p>'
         art=crumbs([('/blog/','Blog'),('/blog/%s/'%p['topic'],TOPICS[p['topic']][0]),p['title']])
         art+='<div class="head"><p class="eyebrow">%s%s</p><h1>%s</h1><p class="byline"><span>Published <time datetime="%s">%s</time></span><span>Updated <time datetime="%s">%s</time></span><span>%d min read</span></p></div>'%(E_(TOPICS[p['topic']][0]),''.join(' <span class="sep">&middot;</span> <a href="/blog/tags/%s/">%s</a>'%(t,E_(lbl(t))) for t in p['tags']),emph(p['title']) if p['topic']=='lifestyle' else E_(p['title']),p['date'],fd(p['date']),p['updated'],fd(p['updated']),mins)
-        art+='<article class="post">%s%s</article>'%(disc,body)
+        body=place_ads(body,p['topic'])
+        art+='<div class="postwrap"><aside class="sideads"><div class="sideinner">%s</div></aside><article class="post">%s%s</article></div>'%(adbox(p['topic'],'display','ad-side'),disc,body)
+        art+=adbox(p['topic'],'multiplex','ad-multi')
         if related: art+='<section class="more"><h2>More in %s</h2>%s</section>'%(E_(TOPICS[p['topic']][0]),listing(related))
         ld=json.dumps({"@context":"https://schema.org","@graph":[{"@type":"Article","headline":p['title'],"description":p['description'],"datePublished":p['date'],"dateModified":p['updated'],"author":{"@type":"Person","name":"Waleed Khan","url":BASE+"/about.html"},"mainEntityOfPage":BASE+p['url'],"image":absimg(p['image'])},
           {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i+1,"name":n,"item":BASE+u} for i,(u,n) in enumerate([('/blog/','Blog'),('/blog/%s/'%p['topic'],TOPICS[p['topic']][0]),(p['url'],p['title'])])]}]},ensure_ascii=False)

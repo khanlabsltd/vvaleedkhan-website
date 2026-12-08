@@ -1,13 +1,54 @@
 {
  "client": "ca-pub-1356293872894760",
+ "preview": true,
  "slots": {
-  "guides": "",
-  "travel": "",
-  "food-and-drink": "",
-  "tech-and-gadgets": "",
-  "lifestyle": "",
-  "business": "",
-  "culture": "",
-  "health-and-fitness": ""
+  "guides": {
+   "display": "",
+   "inarticle": "",
+   "infeed": "",
+   "multiplex": ""
+  },
+  "travel": {
+   "display": "",
+   "inarticle": "",
+   "infeed": "",
+   "multiplex": ""
+  },
+  "food-and-drink": {
+   "display": "",
+   "inarticle": "",
+   "infeed": "",
+   "multiplex": ""
+  },
+  "tech-and-gadgets": {
+   "display": "",
+   "inarticle": "",
+   "infeed": "",
+   "multiplex": ""
+  },
+  "lifestyle": {
+   "display": "",
+   "inarticle": "",
+   "infeed": "",
+   "multiplex": ""
+  },
+  "business": {
+   "display": "",
+   "inarticle": "",
+   "infeed": "",
+   "multiplex": ""
+  },
+  "culture": {
+   "display": "",
+   "inarticle": "",
+   "infeed": "",
+   "multiplex": ""
+  },
+  "health-and-fitness": {
+   "display": "",
+   "inarticle": "",
+   "infeed": "",
+   "multiplex": ""
+  }
  }
 }
