@@ -105,25 +105,25 @@ KINDS={'display':'Display','inarticle':'In-article','infeed':'In-feed','multiple
 def topic_of(path):
     parts=path.strip('/').split('/')
     return parts[1] if len(parts)>1 and parts[0]=='blog' and parts[1] in TOPICS else ''
-def adbox(top,kind,cls=''):
+def adbox(top,kind,cls='',chan=''):
     """Real AdSense unit if configured in content/ads.json, else a labelled placeholder (preview)."""
     u=((ADS.get('slots') or {}).get(top) or {}).get(kind) or {}
     if isinstance(u,str): u={'slot':u}
     if u.get('slot'):
         fmt={'display':'data-ad-format="auto" data-full-width-responsive="true"','inarticle':'data-ad-layout="in-article" data-ad-format="fluid"','infeed':'data-ad-format="fluid" data-ad-layout-key="%s"'%u.get('layout_key',''),'multiplex':'data-ad-format="autorelaxed"'}[kind]
-        return '<aside class="adslot %s" aria-label="Advertisement"><span class="adlab">Advertisement</span><ins class="adsbygoogle" style="display:block%s" data-ad-client="%s" data-ad-slot="%s" %s></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside>'%(cls,';text-align:center' if kind=='inarticle' else '',ADS['client'],u['slot'],fmt)
+        return '<aside class="adslot %s" aria-label="Advertisement"><span class="adlab">Advertisement</span><ins class="adsbygoogle" style="display:block%s" data-ad-client="%s" data-ad-slot="%s" %s%s></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside>'%(cls,';text-align:center' if kind=='inarticle' else '',ADS['client'],u['slot'],fmt,(' data-ad-channel="%s"'%ADS['channels'][chan]) if chan and (ADS.get('channels') or {}).get(chan) else '')
     if not ADS.get('preview'): return ''
-    return '<aside class="adslot adph %s" aria-label="Ad placeholder"><b>AD SPOT</b><span>%s &middot; %s</span></aside>'%(cls,KINDS[kind],E_(TOPICS[top][0]))
+    return '<aside class="adslot adph %s" aria-label="Ad placeholder"><b>AD SPOT</b><span>%s &middot; %s%s</span></aside>'%(cls,KINDS[kind],E_(TOPICS[top][0]),(' &middot; '+chan) if chan else '')
 def place_ads(body,top):
     hs=[m.start() for m in re.finditer(r'<h2 id=',body)]
     if not hs: return body
-    pos=[(hs[0],adbox(top,'inarticle','ad-in'))]
-    if len(hs)>=4: pos.append((hs[int(len(hs)*0.6)],adbox(top,'inarticle','ad-in')))
+    pos=[(hs[0],adbox(top,'inarticle','ad-in','in-article'))]
+    if len(hs)>=4: pos.append((hs[int(len(hs)*0.6)],adbox(top,'inarticle','ad-in','in-article')))
     for at,h in sorted(pos,reverse=True): body=body[:at]+h+body[at:]
     return body
 def sponsorhtml(path):
     top=topic_of(path)
-    return adbox(top,'display','ad-bottom') if top else ''
+    return adbox(top,'display','ad-bottom','bottom') if top else ''
 def has_ads():
     return any(((v if isinstance(v,dict) else {'display':v}).get(k)) for v in (ADS.get('slots') or {}).values() for k in KINDS)
 ADS_HEAD='<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=%s" crossorigin="anonymous"></script>'%ADS['client'] if has_ads() else ''
@@ -138,8 +138,8 @@ def card(p):
     return '<li class="card topic-%s"><a href="%s">%s<span class="k">%s</span><h3>%s</h3><p>%s</p><span class="date">%s</span></a></li>'%(p['topic'],p['url'],media(p),E_(TOPICS[p['topic']][0]),E_(p['title']),E_(p['description']),fd(p['date']))
 def listing(ps,top=''):
     out=[card(p) for p in ps]
-    if top and len(out)>=4: out.insert(3,'<li class="adli">%s</li>'%adbox(top,'infeed'))
-    if top and len(out)>=11: out.insert(10,'<li class="adli">%s</li>'%adbox(top,'infeed'))
+    if top and len(out)>=4: out.insert(3,'<li class="adli">%s</li>'%adbox(top,'infeed','','in-feed'))
+    if top and len(out)>=11: out.insert(10,'<li class="adli">%s</li>'%adbox(top,'infeed','','in-feed'))
     return '<ul class="cards">'+''.join(out)+'</ul>'
 def featured(p):
     return '<section class="feature topic-%s"><a class="fmedia" href="%s">%s</a><div class="ftext"><span class="k">Latest &middot; %s</span><h2><a href="%s">%s</a></h2><p>%s</p><a class="more" href="%s">Read the post</a></div></section>'%(p['topic'],p['url'],media(p),E_(TOPICS[p['topic']][0]),p['url'],E_(p['title']),E_(p['description']),p['url'])
@@ -214,8 +214,8 @@ def main():
         art=crumbs([('/blog/','Blog'),('/blog/%s/'%p['topic'],TOPICS[p['topic']][0]),p['title']])
         art+='<div class="head"><p class="eyebrow">%s%s</p><h1>%s</h1><p class="byline"><span>Published <time datetime="%s">%s</time></span><span>Updated <time datetime="%s">%s</time></span><span>%d min read</span></p></div>'%(E_(TOPICS[p['topic']][0]),''.join(' <span class="sep">&middot;</span> <a href="/blog/tags/%s/">%s</a>'%(t,E_(lbl(t))) for t in p['tags']),emph(p['title']) if p['topic']=='lifestyle' else E_(p['title']),p['date'],fd(p['date']),p['updated'],fd(p['updated']),mins)
         body=place_ads(body,p['topic'])
-        art+='<div class="postwrap"><aside class="sideads"><div class="sideinner">%s</div></aside><article class="post">%s%s</article></div>'%(adbox(p['topic'],'display','ad-side'),disc,body)
-        art+=adbox(p['topic'],'multiplex','ad-multi')
+        art+='<div class="postwrap"><aside class="sideads left"><div class="sideinner">%s</div></aside><aside class="sideads"><div class="sideinner">%s</div></aside><article class="post">%s%s</article></div>'%(adbox(p['topic'],'display','ad-side','side-left'),adbox(p['topic'],'display','ad-side','side-right'),disc,body)
+        art+=adbox(p['topic'],'multiplex','ad-multi','multiplex')
         if related: art+='<section class="more"><h2>More in %s</h2>%s</section>'%(E_(TOPICS[p['topic']][0]),listing(related))
         ld=json.dumps({"@context":"https://schema.org","@graph":[{"@type":"Article","headline":p['title'],"description":p['description'],"datePublished":p['date'],"dateModified":p['updated'],"author":{"@type":"Person","name":"Waleed Khan","url":BASE+"/about.html"},"mainEntityOfPage":BASE+p['url'],"image":absimg(p['image'])},
           {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i+1,"name":n,"item":BASE+u} for i,(u,n) in enumerate([('/blog/','Blog'),('/blog/%s/'%p['topic'],TOPICS[p['topic']][0]),(p['url'],p['title'])])]}]},ensure_ascii=False)

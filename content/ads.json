@@ -50,5 +50,13 @@
    "infeed": "",
    "multiplex": ""
   }
+ },
+ "channels": {
+  "side-right": "",
+  "side-left": "",
+  "in-article": "",
+  "bottom": "",
+  "in-feed": "",
+  "multiplex": ""
  }
 }

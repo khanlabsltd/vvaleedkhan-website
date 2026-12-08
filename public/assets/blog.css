@@ -287,3 +287,4 @@ body.blog.topic-business a.cta:hover{background:#0b5a54}
  .sideads .adslot{margin:0}
  .sideads .adph{min-height:600px;justify-content:center}
 }
+@media(min-width:1480px){.sideads.left{left:auto;right:calc(50% + 390px)}}
