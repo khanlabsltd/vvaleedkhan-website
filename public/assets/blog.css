@@ -293,3 +293,6 @@ body.blog.topic-business a.cta:hover{background:#0b5a54}
  .sideads{left:auto;right:calc(50% - 50vw + 24px)}
  .sideads.left{right:auto;left:calc(50% - 50vw + 24px)}
 }
+
+/* Footer: same neutral font on every topic */
+.foot2,.foot2 .frow,.foot2 .fsoc a,.foot2 .fbar{--display:'Space Grotesk',Arial,sans-serif;font-family:'Space Grotesk',Arial,sans-serif}
