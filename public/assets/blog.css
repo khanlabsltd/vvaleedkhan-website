@@ -254,3 +254,6 @@ body.blog.topic-lifestyle #progress{background:#9a7b4f}
 @media(max-width:900px){.cards{column-count:2;grid-template-columns:none}}
 @media(max-width:560px){.cards{column-count:1}}
 .blog section.more{font:inherit;letter-spacing:normal;text-transform:none;border-bottom:0;padding-bottom:0}
+
+/* Food: Fraunces soft bold titles */
+body.blog.topic-food-and-drink h1,body.blog.topic-food-and-drink h2,body.blog.topic-food-and-drink h3{font-family:'Fraunces',Georgia,serif;font-weight:800;font-variation-settings:'SOFT' 100;letter-spacing:-.01em}
