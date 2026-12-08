@@ -217,3 +217,27 @@ body.blog.topic-lifestyle .sitehead .logo,body.blog.topic-lifestyle .flogo{color
 .ph.topic-lifestyle{background:linear-gradient(135deg,#ffd3e6,#e0207a);color:#fff}
 body.blog.topic-lifestyle .post th{background:#fde7f1;color:#1a1a1a;font-family:'Lora',Georgia,serif}
 body.blog.topic-lifestyle .post a{text-decoration-color:#e0207a}
+
+/* Lifestyle v3: elegant luxury minimal. Ivory, ink, champagne gold, hairlines, airy type */
+body.blog.topic-lifestyle{--bg:#fdfcfa;--accent:#9a7b4f;--hl:#f3ece0;--line:#e8e2d8;--red:#9a7b4f;--ink:#1c1b19}
+body.blog.topic-lifestyle h1{font-weight:400;letter-spacing:.01em;line-height:1.15}
+body.blog.topic-lifestyle h1 em{font-weight:400;font-style:italic;color:#9a7b4f}
+body.blog.topic-lifestyle h2,body.blog.topic-lifestyle h3{font-weight:400}
+body.blog.topic-lifestyle .head .eyebrow,body.blog.topic-lifestyle .k{color:#9a7b4f;letter-spacing:.28em;font-size:11px}
+body.blog.topic-lifestyle .byline b{color:#1c1b19;font-weight:600}
+body.blog.topic-lifestyle .post>p:first-of-type{font:400 clamp(20px,2.2vw,24px)/1.6 'Playfair Display',Georgia,serif;font-style:italic;color:#3a3732}
+body.blog.topic-lifestyle .subnav{background:transparent;border-top:1px solid #e8e2d8;border-bottom:1px solid #e8e2d8}
+body.blog.topic-lifestyle .subnav b{color:#9a7b4f}
+body.blog.topic-lifestyle .menu a[aria-current]{background:none;border-bottom:1px solid #9a7b4f;padding-bottom:3px}
+body.blog.topic-lifestyle .card,body.blog.topic-lifestyle .card .media{border-radius:0}
+body.blog.topic-lifestyle .card{background:transparent;box-shadow:none;border:0;border-top:1px solid #1c1b19;padding:14px 0 10px}
+body.blog.topic-lifestyle .card>a>*:not(.media){margin-left:0;margin-right:0}
+body.blog.topic-lifestyle .card h3{font-weight:400;font-size:24px}
+.ph.topic-lifestyle{background:linear-gradient(135deg,#efe9df,#d9cdb9);color:#6b5a3c}
+body.blog.topic-lifestyle .sponsor{border:1px solid #e8e2d8;background:transparent;border-radius:0}
+body.blog.topic-lifestyle .sponsor .sk{color:#9a7b4f}
+body.blog.topic-lifestyle .sbtn{border:1px solid #1c1b19;color:#1c1b19;border-radius:0}
+body.blog.topic-lifestyle .sbtn:hover{background:#1c1b19;color:#fff}
+body.blog.topic-lifestyle .post th{background:#f3ece0;border-color:#e8e2d8}
+body.blog.topic-lifestyle .post a{text-decoration-color:#9a7b4f}
+body.blog.topic-lifestyle #progress{background:#9a7b4f}
