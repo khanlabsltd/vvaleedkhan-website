@@ -1,0 +1,56 @@
+backend:
+  name: github
+  repo: khanlabsltd/vvaleedkhan-website
+  branch: main
+  commit_messages:
+    create: "Add blog post: {{slug}}"
+    update: "Edit blog post: {{slug}}"
+    delete: "Delete blog post: {{slug}}"
+    uploadMedia: "Add image: {{path}}"
+site_url: https://vvaleedkhan.com
+display_url: https://vvaleedkhan.com/blog/
+media_folder: public/assets/blog
+public_folder: /assets/blog
+locale: en
+collections:
+  - name: posts
+    label: Blog posts
+    label_singular: Blog post
+    folder: content/blog
+    extension: md
+    format: yaml-frontmatter
+    create: true
+    slug: "{{slug}}"
+    identifier_field: slug
+    summary: "{{title}} ({{topic}})"
+    sortable_fields: [date, updated, title]
+    view_filters:
+      - {label: Drafts, field: draft, pattern: true}
+    fields:
+      - {label: Title, name: title, widget: string, hint: "Clear and specific. This is the page heading and the Google title."}
+      - {label: Description, name: description, widget: text, pattern: ['^.{90,160}$', "Write 90 to 160 characters: one sentence that says what the post gives the reader."], hint: "Shown in Google and on social. Lead with the main topic."}
+      - {label: Address name (slug), name: slug, widget: string, pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', "Lowercase letters, numbers and hyphens only"], hint: "Becomes /blog/<topic>/<this>/. Never change it after publishing."}
+      - label: Topic
+        name: topic
+        widget: select
+        options:
+          - {label: Guides, value: guides}
+          - {label: Travel, value: travel}
+          - {label: Food and drink, value: food-and-drink}
+          - {label: Technology and gadgets, value: tech-and-gadgets}
+          - {label: Lifestyle, value: lifestyle}
+      - label: Type
+        name: type
+        widget: select
+        options: [post, guide, review, roundup, place, video]
+      - {label: Tags, name: tags, widget: list, required: false, hint: "Lowercase, hyphens, e.g. sharjah, uae-pass. Reuse existing tags."}
+      - {label: Published, name: date, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD"}
+      - {label: Last updated, name: updated, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD"}
+      - {label: Author, name: author, widget: hidden, default: waleed-khan}
+      - {label: Cover image, name: image, widget: image, required: false, choose_url: false}
+      - {label: Cover image description (alt text), name: image_alt, widget: string, required: false}
+      - {label: Draft (not published), name: draft, widget: boolean, default: false, hint: "On = saved but not shown on the site."}
+      - {label: Sponsored, name: sponsored, widget: boolean, default: false}
+      - {label: Affiliate links, name: affiliate, widget: boolean, default: false}
+      - {label: Old Blogger address, name: redirect_from, widget: list, required: false}
+      - {label: Body, name: body, widget: markdown}

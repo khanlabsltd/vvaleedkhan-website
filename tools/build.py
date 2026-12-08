@@ -1,0 +1,175 @@
+import os,re,sys,shutil,json,html,datetime,yaml,markdown
+ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SRC=os.path.join(ROOT,'content','blog')
+SITE=os.path.join(ROOT,'public')
+OUT=SITE
+BASE='https://vvaleedkhan.com'
+TOPICS={'guides':('Guides','Visas, Emirates ID, UAE PASS, driving, passports and bills.'),
+'travel':('Travel','Trips, places, things to do and getting around.'),
+'food-and-drink':('Food and drink','Restaurants, street food, juices and what to order.'),
+'tech-and-gadgets':('Technology and gadgets','Apps, phones, gadgets and digital services.'),
+'lifestyle':('Lifestyle','Cost of living, where to live, health and everyday life.')}
+RESERVED={'tags','page','reviews','videos','series','about','contact','work-with-me','feed.xml'}|set(TOPICS)
+E_=html.escape
+def load():
+    posts=[];slugs=set()
+    for f in sorted(os.listdir(SRC)):
+        t=open(os.path.join(SRC,f),encoding='utf-8').read()
+        _,fm,body=t.split('---',2); m=yaml.safe_load(fm)
+        if m.get('draft'): continue
+        assert re.fullmatch(r'[a-z0-9]+(-[a-z0-9]+)*',str(m['slug'])),('bad slug',f)
+        m['date']=str(m['date']);m['updated']=str(m['updated']);m['body']=body.strip()
+        assert m['topic'] in TOPICS,(f,m['topic'])
+        assert m['slug'] not in slugs and m['slug'] not in RESERVED,m['slug']; slugs.add(m['slug'])
+        assert m.get('title') and m.get('description'),f
+        m['url']='/blog/%s/%s/'%(m['topic'],m['slug']); m['tags']=m.get('tags') or []
+        posts.append(m)
+    posts.sort(key=lambda p:p['date'],reverse=True); return posts
+def fd(s): d=datetime.date.fromisoformat(s); return d.strftime('%-d %B %Y')
+HEAD='''<!doctype html>
+<html lang="en"><head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7MNKH51Q38"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-7MNKH51Q38');</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>%(title)s</title>
+<meta name="description" content="%(desc)s">
+<meta name="author" content="Waleed Khan">
+<meta name="robots" content="%(robots)s">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="%(canon)s">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Waleed Khan: Blog" href="/blog/feed.xml">
+<meta property="og:type" content="%(ogtype)s"><meta property="og:site_name" content="Waleed Khan"><meta property="og:title" content="%(title)s"><meta property="og:description" content="%(desc)s"><meta property="og:url" content="%(canon)s"><meta property="og:image" content="%(image)s">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="%(image)s">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/blog.css">
+%(ld)s
+</head><body class="blog">
+<a class="skip" href="#main">Skip to content</a><div id="progress" aria-hidden="true"></div>
+%(nav)s
+<div class="wrap" id="main">
+'''
+FOOT='''</div>
+<footer class="foot"><a href="/blog/about/">About</a> &middot; <a href="/blog/work-with-me/">Work with me</a> &middot; <a href="/blog/contact/">Contact</a> &middot; <a href="/privacy.html">Privacy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/disclaimer/">Disclaimer</a> &middot; <a href="/blog/feed.xml">RSS</a> &middot; &copy; 2026 Waleed Khan</footer>
+<script src="/assets/site.js" defer></script></body></html>
+'''
+
+TOPIC_TAGS={}
+def navhtml(path):
+    parts=[x for x in path.strip('/').split('/')]
+    top=parts[1] if len(parts)>1 and parts[0]=='blog' else ''
+    legal=parts[0] in ('terms','disclaimer')
+    def a(h,t,on): return '<li><a href="%s"%s>%s</a></li>'%(h,' aria-current="page"' if on else '',t)
+    items=''.join(a('/blog/%s/'%k,v[0].replace('Technology and gadgets','Tech &amp; gadgets').replace('Food and drink','Food &amp; drink'),top==k) for k,v in TOPICS.items())
+    items+=a('/blog/reviews/','Reviews',top=='reviews')
+    about_on=top in ('about','work-with-me','contact')
+    items+='<li class="dd"><a href="/blog/about/"%s>About</a><ul><li><a href="/blog/about/">About me</a></li><li><a href="/blog/work-with-me/">Work with me</a></li><li><a href="/blog/contact/">Contact</a></li></ul></li>'%(' aria-current="page"' if about_on else '')
+    h='<header class="topnav"><a class="brand" href="/blog/">Waleed Khan<i>.</i> <span class="bl">Blog</span></a><nav aria-label="Blog"><ul>%s</ul></nav></header>'%items
+    if top in TOPICS and TOPIC_TAGS.get(top):
+        sub=''.join('<a href="/blog/tags/%s/">%s</a>'%(t,E_(lbl(t))) for t in TOPIC_TAGS[top])
+        h+='<nav class="subnav" aria-label="%s"><b>%s</b><a href="/blog/%s/">All %s</a>%s</nav>'%(TOPICS[top][0],E_(TOPICS[top][0]),top,E_(TOPICS[top][0]).lower(),sub)
+    return h
+def absimg(i):
+    if not i: return BASE+'/assets/og/default.png'
+    return BASE+i if i.startswith('/') else i
+def lbl(t):
+    return ' '.join(w.upper() if w in ('uae','gcc','pseb','id') else w.capitalize() for w in t.split('-'))
+def write(path,s):
+    p=os.path.join(OUT,path.strip('/'),'index.html') if not path.endswith('.xml') else os.path.join(OUT,path.strip('/'))
+    os.makedirs(os.path.dirname(p),exist_ok=True); open(p,'w',encoding='utf-8').write(s)
+def page(path,title,desc,body,robots='index, follow, max-image-preview:large',ogtype='website',image=BASE+'/assets/og/default.png',ld=''):
+    write(path,HEAD%dict(title=E_(title),desc=E_(desc),robots=robots,canon=BASE+path,ogtype=ogtype,image=E_(image),ld=ld,nav=navhtml(path))+body+FOOT)
+def crumbs(items):
+    return '<nav class="crumbs" aria-label="Breadcrumb">'+'<span>/</span>'.join('<a href="%s">%s</a>'%i if isinstance(i,tuple) else E_(i) for i in items)+'</nav>'
+def card(p):
+    img='<img src="%s" alt="%s" loading="lazy">'%(E_(p['image']),E_(p.get('image_alt') or '')) if p.get('image') else ''
+    return '<li class="card"><a href="%s">%s<span class="meta">%s &middot; %s</span><h3>%s</h3><p>%s</p></a></li>'%(p['url'],img,E_(TOPICS[p['topic']][0]),fd(p['date']),E_(p['title']),E_(p['description']))
+def listing(ps): return '<ul class="cards">'+''.join(card(p) for p in ps)+'</ul>'
+def paginate(base,title,desc,intro,ps,trail,per=12):
+    n=max(1,-(-len(ps)//per))
+    for i in range(n):
+        chunk=ps[i*per:(i+1)*per]; path=base if i==0 else base+'page/%d/'%(i+1)
+        nav=''
+        if n>1:
+            nav='<nav class="pager">'+(('<a href="%s">&larr; Newer</a>'%(base if i==1 else base+'page/%d/'%i)) if i>0 else '')+'<span>Page %d of %d</span>'%(i+1,n)+(('<a href="%s">Older &rarr;</a>'%(base+'page/%d/'%(i+2))) if i<n-1 else '')+'</nav>'
+        t=title+(' (page %d)'%(i+1) if i else '')
+        page(path,t,desc,crumbs(trail)+'<div class="head">%s</div>'%intro+listing(chunk)+nav,robots='index, follow' if i==0 else 'noindex, follow')
+
+import re as _re
+PB=os.path.join(ROOT,'content','pages')+'/'
+def legacy(name):
+    t=open(PB+name,encoding='utf-8').read()
+    t=_re.sub(r'<style.*?</style>','',t,flags=_re.S)
+    t=t.replace('https://vvaleedkhan.blogspot.com/p/contact.html','/blog/contact/').replace('https://vvaleedkhan.blogspot.com/p/privacy-policy.html','/privacy.html').replace('/p/privacy-policy.html','/privacy.html').replace('/p/contact.html','/blog/contact/')
+    t=t.replace('https://vvaleedkhan.blogspot.com/','https://vvaleedkhan.com/blog/').replace('vvaleedkhan.blogspot.com','vvaleedkhan.com/blog')
+    return t
+SOC=[('Instagram','1,848','https://www.instagram.com/vvaleedkhan/'),('Facebook','659','https://www.facebook.com/Vvaleedkhan'),('X','207','https://x.com/VValeedkhan'),('Threads','134','https://www.threads.com/@vvaleedkhan'),('TikTok','111','https://www.tiktok.com/@vvaleedkhan_'),('YouTube','67','https://www.youtube.com/@vvaleedkhan')]
+def soc(): return '<ul class="cards soc">'+''.join('<li class="card"><a href="%s" rel="noopener"><span class="meta">%s</span><h3>%s</h3></a></li>'%(u,n,c) for n,c,u in SOC)+'</ul>'
+def build_pages():
+    tr=lambda n:[('/blog/','Blog'),n]
+    about='<div class="head"><p class="eyebrow">About</p><h1>Hi, I\'m Waleed.</h1><p class="lede">This blog is where I share honest takes on technology, travel, food, culture and lifestyle: real experiences, useful guides, food spots worth the drive and places worth the trip. Just the things I wish someone had told me first.</p></div><article class="post"><h2>What I write about</h2><p>Five topics, one rule: it has to be useful or honest. Ideally both.</p><ul><li><a href="/blog/tech-and-gadgets/"><b>Technology.</b></a> Apps and tools I actually use, simple how-to guides.</li><li><a href="/blog/travel/"><b>Travel.</b></a> Trips, places, hidden spots, airline and stay reviews.</li><li><a href="/blog/food-and-drink/"><b>Food.</b></a> Honest restaurant reviews: what to order and what to skip.</li><li><a href="/blog/guides/"><b>Guides.</b></a> How things work in the UAE and Pakistan: visas, IDs, bills.</li><li><a href="/blog/lifestyle/"><b>Lifestyle.</b></a> Everyday habits, cost of living, health and honest service reviews.</li></ul><h2>What you can expect</h2><ul><li><b>Real experience.</b> If I review it, I\'ve been there, eaten it or used it.</li><li><b>Honest opinions.</b> Good, bad or average, you\'ll hear what I really think.</li><li><b>Clear labels.</b> Sponsored or gifted content is always marked.</li><li><b>Kept up to date.</b> When things change, I update the post. Spot something old? <a href="/blog/contact/">Tell me</a>.</li></ul><h2>Follow along</h2><p>3,000+ people follow along across six platforms.</p>'+soc()+'<h2>Short bio</h2><p>For events, features and press. Feel free to copy it.</p><blockquote>Waleed Khan is a blogger and content creator who writes honest, experience-based posts about technology, travel, food, culture and lifestyle. On his blog and social channels, he shares practical guides, restaurant reviews and travel stories, always from real experience.</blockquote><h2>Let\'s talk</h2><p>Got a question, a story idea or a project in mind? <a href="/blog/work-with-me/">Work with me</a> or <a href="/blog/contact/">say hello</a>.</p></article>'
+    page('/blog/about/','About the blog | Waleed Khan','Honest takes on technology, travel, food, culture and lifestyle from Waleed Khan.',crumbs(tr('About'))+about)
+    def card2(t,items): return '<li class="card"><div class="cb"><h3>%s</h3><ul>%s</ul></div></li>'%(t,''.join('<li>%s</li>'%i for i in items))
+    wwm='<div class="head"><p class="eyebrow">Work with me</p><h1>Tell your story to people who actually read, travel and buy.</h1><p class="lede">I write honest, useful stories about tech, business, culture and lifestyle, with a soft spot for life in the UAE and Pakistan, good food and getting from A to B. If your brand, destination or product fits that world, there are plenty of ways we can work together.</p></div><article class="post"><h2>Media kit at a glance</h2><p><b>3,000+ followers</b> across six platforms.</p>'+soc()+'<p><b>What I cover:</b> tech, business, culture, lifestyle, travel and food.<br><b>Formats:</b> blog posts, Instagram posts and reels, short videos on TikTok and YouTube, Facebook and X updates.</p><h2>What we can create together</h2><ul class="cards">'+''.join([card2('Sponsored stories',['Sponsored blog posts','Branded content that reads like a story, not an ad','Ad spots on the blog','Affiliate partnerships']),card2('Honest reviews',['Product and gadget reviews','Hotel and stay reviews','Restaurant, service and brand reviews']),card2('Trips and destinations',['Press trips and FAM trips','Destination campaigns with tourism boards','In-depth destination guides and itineraries','Hosted group trips and tours','Trip planning']),card2('Long-term partnerships',['Brand ambassadorships','Barter and exchange collaborations']),card2('Social media',['Sponsored posts and brand awareness campaigns','Instagram and account takeovers','Live coverage of trips and events','Social media management, strategy and analysis']),card2('Photo, video and words',['Travel and lifestyle photography','Photo licensing','Travel and brand videos','Freelance and travel writing','Copywriting and content for your channels']),card2('Giveaways',['Contests and giveaways on the blog and social media']),card2('Know-how',['Consulting','Courses, workshops and bootcamps','PR and marketing support']),card2('Something else?',['Custom projects on request. Tell me your idea and we\'ll shape it together.'])])+'</ul><h2>How it works</h2><ol><li><b>Say hello.</b> Tell me about your brand, your goal and your timeline.</li><li><b>We plan it.</b> I suggest the formats that fit, with clear deliverables and dates.</li><li><b>I create.</b> Posts, photos, videos or social content, made with care.</li><li><b>You get results.</b> I share the links and a short report once it\'s live.</li></ol><h2>My promise to readers, and to you</h2><p>I only work with brands and places I\'d genuinely recommend. Sponsored content is always clearly labelled, and my reviews stay honest. That trust is what makes a recommendation from me worth something.</p><p><a href="/blog/contact/"><b>Let\'s work together &rarr;</b></a> or email <a href="mailto:blog@vvaleedkhan.com">blog@vvaleedkhan.com</a></p></article>'
+    page('/blog/work-with-me/','Work with me | Waleed Khan','Sponsored posts, reviews, trips, social campaigns and more. Media kit and ways to work with Waleed Khan.',crumbs(tr('Work with me'))+wwm)
+    contact='<div class="head"><p class="eyebrow">Contact</p><h1>Say hello</h1><p class="lede">A question, a correction, a story idea or a project. I read everything and reply as soon as I can.</p></div><article class="post"><h2>Email</h2><p><a href="mailto:blog@vvaleedkhan.com">blog@vvaleedkhan.com</a></p><p>For collaborations, include your brand, what you have in mind and your timeline. See <a href="/blog/work-with-me/">Work with me</a>.</p><h2>Social</h2>'+soc()+'<h2>Spotted a mistake?</h2><p>If a guide is out of date or something is wrong, email me with the post link and I\'ll fix it.</p></article>'
+    page('/blog/contact/','Contact | Waleed Khan','Email Waleed Khan about collaborations, corrections and story ideas.',crumbs(tr('Contact'))+contact)
+    for fn,path,title in [('terms-and-conditions.html','/terms/','Terms and conditions'),('disclaimer.html','/disclaimer/','Disclaimer')]:
+        body=legacy(fn)
+        body=_re.sub(r'<h1[^>]*>.*?</h1>','',body,flags=_re.S)
+        page(path,title+' | Waleed Khan',title+' for vvaleedkhan.com/blog.',crumbs([('/blog/','Blog'),title])+'<div class="head"><p class="eyebrow">Legal</p><h1>%s</h1></div><article class="post">%s</article>'%(title,body))
+    return ['/blog/about/','/blog/work-with-me/','/blog/contact/','/terms/','/disclaimer/']
+
+def main():
+    for d in ('blog','terms','disclaimer'):
+        shutil.rmtree(os.path.join(OUT,d),ignore_errors=True)
+    posts=load(); tags={}
+    for p in posts:
+        for t in p['tags']: tags.setdefault(t,[]).append(p)
+    from collections import Counter
+    for k in TOPICS:
+        c=Counter(t for p in posts if p['topic']==k for t in p['tags']); TOPIC_TAGS[k]=[t for t,n in c.most_common(8)]
+    md=markdown.Markdown(extensions=['extra','toc','sane_lists'])
+    for p in posts:
+        md.reset(); body=md.convert(p['body']); words=len(re.findall(r'\w+',p['body'])); mins=max(1,round(words/220))
+        related=[q for q in posts if q is not p and q['topic']==p['topic']][:3]
+        tg=''.join('<a class="tag" href="/blog/tags/%s/">%s</a>'%(t,E_(lbl(t))) for t in p['tags'])
+        disc=''
+        if p.get('sponsored'): disc='<p class="note">This post is sponsored.</p>'
+        elif p.get('affiliate'): disc='<p class="note">This post contains affiliate links.</p>'
+        art=crumbs([('/blog/','Blog'),('/blog/%s/'%p['topic'],TOPICS[p['topic']][0]),p['title']])
+        art+='<div class="head"><p class="eyebrow">%s</p><h1>%s</h1><p class="byline"><span>By <b>Waleed Khan</b></span><span>Published <time datetime="%s">%s</time></span><span>Updated <time datetime="%s">%s</time></span><span>%d min read</span></p></div>'%(E_(TOPICS[p['topic']][0]),E_(p['title']),p['date'],fd(p['date']),p['updated'],fd(p['updated']),mins)
+        art+='<article class="post">%s%s<p class="tags">%s</p></article>'%(disc,body,tg)
+        if related: art+='<section class="more"><h2>More in %s</h2>%s</section>'%(E_(TOPICS[p['topic']][0]),listing(related))
+        ld=json.dumps({"@context":"https://schema.org","@graph":[{"@type":"Article","headline":p['title'],"description":p['description'],"datePublished":p['date'],"dateModified":p['updated'],"author":{"@type":"Person","name":"Waleed Khan","url":BASE+"/about.html"},"mainEntityOfPage":BASE+p['url'],"image":absimg(p['image'])},
+          {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i+1,"name":n,"item":BASE+u} for i,(u,n) in enumerate([('/blog/','Blog'),('/blog/%s/'%p['topic'],TOPICS[p['topic']][0]),(p['url'],p['title'])])]}]},ensure_ascii=False)
+        page(p['url'],p['title']+' | Waleed Khan',p['description'],art,ogtype='article',image=absimg(p['image']),ld='<script type="application/ld+json">%s</script>'%ld)
+    chips='<ul class="chips">'+''.join('<li><a href="/blog/%s/">%s</a></li>'%(k,v[0]) for k,v in TOPICS.items())+'<li><a href="/blog/reviews/">Reviews</a></li></ul>'
+    paginate('/blog/','Blog | Waleed Khan','Guides, travel, food, technology and lifestyle from Waleed Khan, based in the UAE.','<p class="eyebrow">Blog</p><h1>Notes from the UAE and beyond</h1><p class="lede">Practical guides, honest reviews and places worth visiting.</p>'+chips,posts,['Blog'])
+    for k,(name,desc) in TOPICS.items():
+        ps=[p for p in posts if p['topic']==k]
+        paginate('/blog/%s/'%k,name+' | Waleed Khan',desc,'<p class="eyebrow">Topic</p><h1>%s</h1><p class="lede">%s</p>'%(name,desc),ps,[('/blog/','Blog'),name])
+    rv=[p for p in posts if p['type']=='review']
+    paginate('/blog/reviews/','Reviews | Waleed Khan','Every restaurant, service and product review on the blog.','<p class="eyebrow">Collection</p><h1>Reviews</h1><p class="lede">Every review in one place.</p>',rv,[('/blog/','Blog'),'Reviews'])
+    for t,ps in tags.items():
+        nm=lbl(t)
+        paginate('/blog/tags/%s/'%t,nm+' | Waleed Khan','Posts tagged %s.'%nm,'<p class="eyebrow">Tag</p><h1>%s</h1>'%E_(nm),ps,[('/blog/','Blog'),nm])
+    # sitemap, feed, redirects
+    urls=build_pages()+['/blog/']+['/blog/%s/'%k for k in TOPICS]+['/blog/reviews/']+['/blog/tags/%s/'%t for t in tags]
+    sm='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('  <url><loc>%s%s</loc></url>\n'%(BASE,u) for u in urls)+''.join('  <url><loc>%s%s</loc><lastmod>%s</lastmod></url>\n'%(BASE,p['url'],p['updated']) for p in posts)+'</urlset>\n'
+    base=open(os.path.join(SITE,'sitemap.xml')).read(); base=re.sub(r'  <url><loc>https://vvaleedkhan.com/(blog/|terms/|disclaimer/)[^<]*</loc>.*?</url>\n','',base)
+    ents=re.findall(r'  <url>.*?</url>\n',sm,re.S); write('/sitemap.xml',base.replace('</urlset>',''.join(ents)+'</urlset>'))
+    items=''.join('<item><title>%s</title><link>%s%s</link><guid>%s%s</guid><pubDate>%s</pubDate><description>%s</description></item>'%(E_(p['title']),BASE,p['url'],BASE,p['url'],datetime.date.fromisoformat(p['date']).strftime('%a, %d %b %Y 09:00:00 +0400'),E_(p['description'])) for p in posts[:30])
+    write('/blog/feed.xml','<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Waleed Khan: Blog</title><link>%s/blog/</link><description>Guides, travel, food, technology and lifestyle.</description>%s</channel></rss>'%(BASE,items))
+    red=[(r,p['url']) for p in posts for r in p.get('redirect_from',[])]
+    open(os.path.join(ROOT,'content','redirects.csv'),'w').write('\n'.join('%s,%s,301'%x for x in red)+'\n')
+    # check internal links
+    bad=0
+    for root,_,fs in os.walk(os.path.join(OUT,'blog')):
+        for f in fs:
+            if f=='index.html':
+                for h in re.findall(r'href="(/blog/[^"#]*)"',open(os.path.join(root,f),encoding='utf-8').read()):
+                    if not os.path.exists(os.path.join(OUT,h.strip('/'),'index.html')) and not h.endswith('.xml') and not h.startswith(('/blog/about','/blog/contact')): bad+=1; print('BROKEN',h,'in',root)
+    print(len(posts),'posts,',len(tags),'tags,',len(red),'redirects,',bad,'broken links')
+main()
