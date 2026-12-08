@@ -294,5 +294,30 @@ body.blog.topic-business a.cta:hover{background:#0b5a54}
  .sideads.left{right:auto;left:calc(50% - 50vw + 24px)}
 }
 
+/* ===== Mobile UX (phones only) ===== */
+.mmore{display:none}
+.nw{white-space:nowrap}
+@media(max-width:700px){
+  .util{display:none}
+  .sitehead{display:flex;align-items:center;justify-content:space-between;padding:10px 16px;gap:12px}
+  .sitehead .logo svg,.sitehead .logo img{height:34px;width:auto;max-width:190px}
+  .sitehead .tagline{display:none}
+  .mmore{display:block;position:relative}
+  .mmore summary{list-style:none;cursor:pointer;font:600 13px var(--display,inherit);letter-spacing:.06em;text-transform:uppercase;padding:10px 14px;border:1px solid currentColor;border-radius:999px;min-height:40px;display:flex;align-items:center}
+  .mmore summary::-webkit-details-marker{display:none}
+  .mmore[open] summary{background:#111;color:#fff;border-color:#111}
+  .mmore div{position:absolute;right:0;top:48px;z-index:60;background:#fff;color:#111;border:1px solid #ddd;border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.15);min-width:190px;padding:6px}
+  .mmore div a{display:block;text-align:left;padding:13px 14px;font-size:16px;color:#111;text-decoration:none;border-radius:8px}
+  .menu a{padding-top:13px;padding-bottom:13px}
+  .is-post .subnav{display:none}
+  .is-post .head h1{font-size:clamp(26px,7.4vw,32px);line-height:1.15;text-wrap:balance}
+  .crumbs{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13px}
+  .byline{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px}
+  .byline span:nth-child(2){display:none}
+  .is-post .post{font-size:18px;line-height:1.7}
+  .blog .wrap{padding-left:18px;padding-right:18px}
+  .is-post .post img{margin-left:-18px;margin-right:-18px;max-width:calc(100% + 36px);width:calc(100% + 36px);border-radius:0}
+}
+
 /* Footer: same neutral font on every topic */
 .foot2,.foot2 .frow,.foot2 .fsoc a,.foot2 .fbar{--display:'Space Grotesk',Arial,sans-serif;font-family:'Space Grotesk',Arial,sans-serif}

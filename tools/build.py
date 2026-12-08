@@ -52,7 +52,7 @@ HEAD='''<!doctype html>
 <meta property="og:type" content="%(ogtype)s"><meta property="og:site_name" content="Waleed Khan"><meta property="og:title" content="%(title)s"><meta property="og:description" content="%(desc)s"><meta property="og:url" content="%(canon)s"><meta property="og:image" content="%(image)s">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="%(image)s">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=DM+Serif+Display&family=IBM+Plex+Sans:wght@500;700&family=IBM+Plex+Serif:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Nunito+Sans:wght@400;600;800&family=Manrope:wght@600;800&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap" rel="stylesheet">
+%(fonts)s
 <link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/blog.css">
 %(ads)s%(ld)s
 </head><body class="blog %(bc)s">
@@ -72,6 +72,21 @@ def footerhtml():
 
 
 TOPIC_TAGS={}
+FONTS={'base':['Space+Grotesk:wght@500;700','Lora:ital,wght@0,400;0,500;0,600;1,400'],
+'travel':['Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600'],
+'food-and-drink':['Fraunces:opsz,wght@9..144,600;9..144,800','Nunito+Sans:wght@400;600;800','DM+Serif+Display'],
+'tech-and-gadgets':['JetBrains+Mono:wght@500;700'],
+'guides':['IBM+Plex+Sans:wght@500;700','IBM+Plex+Serif:wght@400;500;600'],
+'lifestyle':['Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600','Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500'],
+'business':['Manrope:wght@600;800','IBM+Plex+Sans:wght@500;700'],
+'culture':['DM+Serif+Display'],
+'health-and-fitness':['Nunito+Sans:wght@400;600;800']}
+def fontlink(top):
+    fam=FONTS['base']+FONTS.get(top,[]) if top else sum(FONTS.values(),[])
+    fam=list(dict.fromkeys(fam))
+    return '<link href="https://fonts.googleapis.com/css2?'+'&family='.join(['family='+fam[0]]+fam[1:])+'&display=swap" rel="stylesheet">'
+import re as _re
+def nb(t): return _re.sub(r'(\d{2,4}[-\u2013]\d{2,4})',r'<span class="nw">\1</span>',t)
 def navhtml(path):
     parts=[x for x in path.strip('/').split('/')]
     top=parts[1] if len(parts)>1 and parts[0]=='blog' else ''
@@ -82,7 +97,8 @@ def navhtml(path):
     def u(h,t,on): return '<a href="%s"%s>%s</a>'%(h,' aria-current="page"' if on else '',t)
     util='<div class="util"><nav aria-label="Secondary"><span>'+(u('/blog/guides/','Guides',top=='guides') if 'guides' in ACTIVE else '')+u('/blog/reviews/','Reviews',top=='reviews')+'</span><span>'+u('/blog/about/','About',top=='about')+u('/blog/work-with-me/','Work with me',top=='work-with-me')+u('/blog/contact/','Contact',top=='contact')+'</span></nav></div>'
     logo=open(os.path.join(ROOT,'content','brand','logo.svg'),encoding='utf-8').read()
-    h=util+'<header class="sitehead"><a class="logo" href="/blog/" aria-label="Waleed Khan, blog home">%s</a><p class="tagline"><i></i>Technology &middot; Travel &middot; Food &middot; Culture<i></i></p></header><nav class="menu" aria-label="Blog"><ul>%s</ul></nav>'%(logo,items)
+    more='<details class="mmore"><summary aria-label="More">Menu</summary><div>'+u('/blog/guides/','Guides',top=='guides')*('guides' in ACTIVE)+u('/blog/reviews/','Reviews',top=='reviews')+u('/blog/about/','About',top=='about')+u('/blog/work-with-me/','Work with me',top=='work-with-me')+u('/blog/contact/','Contact',top=='contact')+'</div></details>'
+    h=util+'<header class="sitehead"><a class="logo" href="/blog/" aria-label="Waleed Khan, blog home">%s</a>%s<p class="tagline"><i></i>Technology &middot; Travel &middot; Food &middot; Culture<i></i></p></header><nav class="menu" aria-label="Blog"><ul>%s</ul></nav>'%(logo,more,items)
     if top in TOPICS and TOPIC_TAGS.get(top):
         sub=''.join('<a href="/blog/tags/%s/">%s</a>'%(t,E_(lbl(t))) for t in TOPIC_TAGS[top])
         grp='<b>%s</b>%s'%(E_(TOPICS[top][0]),sub)
@@ -94,7 +110,9 @@ def navhtml(path):
 def bodyclass(path):
     parts=path.strip('/').split('/')
     top=parts[1] if len(parts)>1 and parts[0]=='blog' else ''
-    return ('topic-'+top) if top in TOPICS else ''
+    c=('topic-'+top) if top in TOPICS else ''
+    if top in TOPICS and len(parts)==3: c+=' is-post'
+    return c
 def absimg(i):
     if not i: return BASE+'/assets/og/default.png'
     return BASE+i if i.startswith('/') else i
@@ -140,7 +158,7 @@ def has_ads():
     return any(x for v in (ADS.get('slots') or {}).values() if isinstance(v,dict) for x in v.values())
 ADS_HEAD='<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=%s" crossorigin="anonymous"></script>'%ADS['client'] if has_ads() else ''
 def page(path,title,desc,body,robots='index, follow, max-image-preview:large',ogtype='website',image=BASE+'/assets/og/default.png',ld=''):
-    write(path,HEAD%dict(title=E_(title),desc=E_(desc),robots=robots,canon=BASE+path,ogtype=ogtype,image=E_(image),ld=ld,ads=ADS_HEAD,nav=navhtml(path),bc=bodyclass(path))+body+FOOT%dict(footer=sponsorhtml(path)+footerhtml()))
+    write(path,HEAD%dict(title=E_(title),desc=E_(desc),robots=robots,canon=BASE+path,ogtype=ogtype,image=E_(image),ld=ld,ads=ADS_HEAD,nav=navhtml(path),bc=bodyclass(path),fonts=fontlink(topic_of(path)))+body+FOOT%dict(footer=sponsorhtml(path)+footerhtml()))
 def crumbs(items):
     return '<nav class="crumbs" aria-label="Breadcrumb">'+'<span>/</span>'.join('<a href="%s">%s</a>'%i if isinstance(i,tuple) else E_(i) for i in items)+'</nav>'
 def media(p):
@@ -224,7 +242,7 @@ def main():
         if p.get('sponsored'): disc='<p class="note">This post is sponsored.</p>'
         elif p.get('affiliate'): disc='<p class="note">This post contains affiliate links.</p>'
         art=crumbs([('/blog/','Blog'),('/blog/%s/'%p['topic'],TOPICS[p['topic']][0]),p['title']])
-        art+='<div class="head"><p class="eyebrow">%s%s</p><h1>%s</h1><p class="byline"><span>Published <time datetime="%s">%s</time></span><span>Updated <time datetime="%s">%s</time></span><span>%d min read</span></p></div>'%(E_(TOPICS[p['topic']][0]),''.join(' <span class="sep">&middot;</span> <a href="/blog/tags/%s/">%s</a>'%(t,E_(lbl(t))) for t in p['tags']),emph(p['title']) if p['topic']=='lifestyle' else E_(p['title']),p['date'],fd(p['date']),p['updated'],fd(p['updated']),mins)
+        art+='<div class="head"><p class="eyebrow">%s%s</p><h1>%s</h1><p class="byline"><span>Published <time datetime="%s">%s</time></span><span>Updated <time datetime="%s">%s</time></span><span>%d min read</span></p></div>'%(E_(TOPICS[p['topic']][0]),''.join(' <span class="sep">&middot;</span> <a href="/blog/tags/%s/">%s</a>'%(t,E_(lbl(t))) for t in p['tags']),nb(emph(p['title']) if p['topic']=='lifestyle' else E_(p['title'])),p['date'],fd(p['date']),p['updated'],fd(p['updated']),mins)
         body=place_ads(body,p['topic'])
         art+='<div class="postwrap"><aside class="sideads left"><div class="sideinner">%s</div></aside><aside class="sideads"><div class="sideinner">%s</div></aside><article class="post">%s%s</article></div>'%(adbox(p['topic'],'display','ad-side','side-left'),adbox(p['topic'],'display','ad-side','side-right'),disc,body)
         art+=adbox(p['topic'],'multiplex','ad-multi','multiplex')
