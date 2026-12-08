@@ -28,8 +28,8 @@ def load():
 def fd(s): d=datetime.date.fromisoformat(s); return d.strftime('%-d %B %Y')
 HEAD='''<!doctype html>
 <html lang="en"><head>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-7MNKH51Q38"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-7MNKH51Q38');</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N2NCQ7FZ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>%(title)s</title>
 <meta name="description" content="%(desc)s">
