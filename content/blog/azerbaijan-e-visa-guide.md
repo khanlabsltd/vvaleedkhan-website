@@ -1,15 +1,15 @@
 ---
-title: "Azerbaijan E-Visa Guide 2026: How to Apply Step by Step"
-description: "How to get an Azerbaijan e-visa in 2026: the official ASAN portal, processing time, fees, validity and the steps to apply online."
+title: 'Azerbaijan E-Visa Guide 2026: How to Apply Step by Step'
+description: 'How to get an Azerbaijan e-visa in 2026: the official ASAN portal, processing time, fees, validity and the steps to apply online.'
 slug: azerbaijan-e-visa-guide
-type: guide
 topic: guides
+type: guide
 tags: []
 date: 2025-03-19
-updated: 2026-12-04
+updated: 2026-12-08
 author: waleed-khan
-image: ""
-image_alt: ""
+image: ''
+image_alt: ''
 draft: false
 sponsored: false
 affiliate: false
