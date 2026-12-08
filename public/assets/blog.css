@@ -318,3 +318,6 @@ body.blog.topic-business a.cta:hover{background:#0b5a54}
   .blog .wrap{padding-left:18px;padding-right:18px}
   .is-post .post img{margin-left:-18px;margin-right:-18px;max-width:calc(100% + 36px);width:calc(100% + 36px);border-radius:0}
 }
+
+/* Footer: same neutral font on every topic */
+.foot2,.foot2 .frow,.foot2 .fsoc a,.foot2 .fbar{--display:'Space Grotesk',Arial,sans-serif;font-family:'Space Grotesk',Arial,sans-serif}
