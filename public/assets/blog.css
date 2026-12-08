@@ -177,3 +177,4 @@ body.blog.topic-health-and-fitness .card{border-radius:14px;overflow:hidden;bord
 .util a:hover,.util a[aria-current]{background:var(--hl);color:var(--ink)}
 .util nav{padding-bottom:0!important}
 @media(max-width:560px){.util{font-size:10px;letter-spacing:.1em}.util nav{padding:7px 12px}.util span{gap:12px}}
+.util,.util a{font-family:'Space Grotesk',Arial,sans-serif!important;font-weight:500}
