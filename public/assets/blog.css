@@ -154,7 +154,7 @@ body.blog.topic-lifestyle .card h3{display:block}
 
 /* Business: boardroom. Ink navy, gold, serif headings, ledger lines */
 body.blog.topic-business{--bg:#fbfaf6;--display:'IBM Plex Sans',Arial,sans-serif;--line:#e4dfd0;--hl:#f6e7b4;--accent:#9a6b00}
-body.blog.topic-business h1,body.blog.topic-business h2,body.blog.topic-business h3{font-family:'Playfair Display',Georgia,serif;font-weight:800;letter-spacing:-.01em}
+body.blog.topic-business h1,body.blog.topic-business h2,body.blog.topic-business h3{font-family:'Manrope',Arial,sans-serif;font-weight:800;letter-spacing:-.025em}
 body.blog.topic-business .subnav{background:#14213d;color:#fff}
 body.blog.topic-business .subnav a{color:#fff}body.blog.topic-business .subnav b{color:#f5c542}
 body.blog.topic-business .card{border-top:4px solid #14213d;padding-top:10px;background:#fff}
