@@ -32,6 +32,10 @@ def load():
         m['url']='/blog/%s/%s/'%(m['topic'],m['slug']); m['tags']=m.get('tags') or []
         posts.append(m)
     posts.sort(key=lambda p:p['date'],reverse=True); return posts
+def emph(t):
+    w=t.split(' ')
+    if len(w)<4: return E_(t)
+    return E_(' '.join(w[:-2]))+' <em>'+E_(' '.join(w[-2:]))+'</em>'
 def fd(s): d=datetime.date.fromisoformat(s); return d.strftime('%-d %B %Y')
 HEAD='''<!doctype html>
 <html lang="en"><head>
@@ -48,7 +52,7 @@ HEAD='''<!doctype html>
 <meta property="og:type" content="%(ogtype)s"><meta property="og:site_name" content="Waleed Khan"><meta property="og:title" content="%(title)s"><meta property="og:description" content="%(desc)s"><meta property="og:url" content="%(canon)s"><meta property="og:image" content="%(image)s">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="%(image)s">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:wght@600;700;800&family=DM+Serif+Display&family=IBM+Plex+Sans:wght@500;700&family=IBM+Plex+Serif:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=DM+Serif+Display&family=IBM+Plex+Sans:wght@500;700&family=IBM+Plex+Serif:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/blog.css">
 %(ld)s
 </head><body class="blog %(bc)s">
@@ -191,7 +195,7 @@ def main():
         if p.get('sponsored'): disc='<p class="note">This post is sponsored.</p>'
         elif p.get('affiliate'): disc='<p class="note">This post contains affiliate links.</p>'
         art=crumbs([('/blog/','Blog'),('/blog/%s/'%p['topic'],TOPICS[p['topic']][0]),p['title']])
-        art+='<div class="head"><p class="eyebrow">%s</p><h1>%s</h1><p class="byline"><span>By <b>Waleed Khan</b></span><span>Published <time datetime="%s">%s</time></span><span>Updated <time datetime="%s">%s</time></span><span>%d min read</span></p></div>'%(E_(TOPICS[p['topic']][0]),E_(p['title']),p['date'],fd(p['date']),p['updated'],fd(p['updated']),mins)
+        art+='<div class="head"><p class="eyebrow">%s</p><h1>%s</h1><p class="byline"><span>By <b>Waleed Khan</b></span><span>Published <time datetime="%s">%s</time></span><span>Updated <time datetime="%s">%s</time></span><span>%d min read</span></p></div>'%(E_(TOPICS[p['topic']][0]),emph(p['title']) if p['topic']=='lifestyle' else E_(p['title']),p['date'],fd(p['date']),p['updated'],fd(p['updated']),mins)
         art+='<article class="post">%s%s<p class="tags">%s</p></article>'%(disc,body,tg)
         if related: art+='<section class="more"><h2>More in %s</h2>%s</section>'%(E_(TOPICS[p['topic']][0]),listing(related))
         ld=json.dumps({"@context":"https://schema.org","@graph":[{"@type":"Article","headline":p['title'],"description":p['description'],"datePublished":p['date'],"dateModified":p['updated'],"author":{"@type":"Person","name":"Waleed Khan","url":BASE+"/about.html"},"mainEntityOfPage":BASE+p['url'],"image":absimg(p['image'])},
