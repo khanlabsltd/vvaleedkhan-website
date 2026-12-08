@@ -8,7 +8,12 @@ TOPICS={'guides':('Guides','Visas, Emirates ID, UAE PASS, driving, passports and
 'travel':('Travel','Trips, places, things to do and getting around.'),
 'food-and-drink':('Food and drink','Restaurants, street food, juices and what to order.'),
 'tech-and-gadgets':('Technology and gadgets','Apps, phones, gadgets and digital services.'),
-'lifestyle':('Lifestyle','Cost of living, where to live, health and everyday life.')}
+'lifestyle':('Lifestyle','Cost of living, where to live, health and everyday life.'),
+'business':('Business','Starting, pricing and growing a small business, from someone who has done it since 2010.'),
+'culture':('Culture','People, places, traditions and ideas.'),
+'health-and-fitness':('Health and fitness','Fitness, wellbeing and healthy everyday habits.')}
+ACTIVE=set()
+def tl(): return [(k,v) for k,v in TOPICS.items() if k in ACTIVE]
 RESERVED={'archive','tags','page','reviews','videos','series','about','contact','work-with-me','feed.xml'}|set(TOPICS)
 E_=html.escape
 def load():
@@ -55,7 +60,7 @@ FOOT='''</div>
 '''
 def footerhtml():
     logo=open(os.path.join(ROOT,'content','brand','logo.svg'),encoding='utf-8').read()
-    topics=''.join('<a href="/blog/%s/">%s</a>'%(k,E_(v[0]).replace('Technology and gadgets','Tech &amp; gadgets').replace('Food and drink','Food &amp; drink')) for k,v in TOPICS.items())+'<a href="/blog/reviews/">Reviews</a>'
+    topics=''.join('<a href="/blog/%s/">%s</a>'%(k,E_(v[0]).replace('Technology and gadgets','Tech &amp; gadgets').replace('Food and drink','Food &amp; drink')) for k,v in tl())+'<a href="/blog/reviews/">Reviews</a>'
     soc=''.join('<a href="%s" rel="noopener" aria-label="%s" title="%s">%s</a>'%(u,n,n,ab) for n,ab,u in [('Instagram','IG','https://www.instagram.com/vvaleedkhan/'),('Facebook','FB','https://www.facebook.com/Vvaleedkhan'),('X','X','https://x.com/VValeedkhan'),('Threads','TH','https://www.threads.com/@vvaleedkhan'),('TikTok','TT','https://www.tiktok.com/@vvaleedkhan_'),('YouTube','YT','https://www.youtube.com/@vvaleedkhan')])
     return '<footer class="foot2"><a class="flogo" href="/blog/" aria-label="Waleed Khan, blog home">%s</a><nav class="frow" aria-label="Topics">%s</nav><div class="fsoc">%s</div><div class="fbar"><span>&copy; 2026 Waleed Khan</span><span><a href="/blog/about/">About</a> &middot; <a href="/blog/work-with-me/">Work with me</a> &middot; <a href="/blog/contact/">Contact</a> &middot; <a href="/blog/archive/">All posts</a> &middot; <a href="/privacy.html">Privacy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/disclaimer/">Disclaimer</a> &middot; <a href="/blog/feed.xml">RSS</a></span></div></footer>'%(logo,topics,soc)
 
@@ -66,7 +71,7 @@ def navhtml(path):
     top=parts[1] if len(parts)>1 and parts[0]=='blog' else ''
     legal=parts[0] in ('terms','disclaimer')
     def a(h,t,on): return '<li><a href="%s"%s>%s</a></li>'%(h,' aria-current="page"' if on else '',t)
-    items=''.join(a('/blog/%s/'%k,v[0].replace('Technology and gadgets','Tech &amp; gadgets').replace('Food and drink','Food &amp; drink'),top==k) for k,v in TOPICS.items())
+    items=''.join(a('/blog/%s/'%k,v[0].replace('Technology and gadgets','Tech &amp; gadgets').replace('Food and drink','Food &amp; drink'),top==k) for k,v in tl())
     items+=a('/blog/reviews/','Reviews',top=='reviews')
     about_on=top in ('about','work-with-me','contact')
     items+='<li class="dd"><a href="/blog/about/"%s>About</a><ul><li><a href="/blog/about/">About me</a></li><li><a href="/blog/work-with-me/">Work with me</a></li><li><a href="/blog/contact/">Contact</a></li></ul></li>'%(' aria-current="page"' if about_on else '')
@@ -154,7 +159,7 @@ def build_pages():
 def main():
     for d in ('blog','terms','disclaimer'):
         shutil.rmtree(os.path.join(OUT,d),ignore_errors=True)
-    posts=load(); tags={}
+    posts=load(); tags={}; ACTIVE.update(p['topic'] for p in posts)
     for p in posts:
         for t in p['tags']: tags.setdefault(t,[]).append(p)
     from collections import Counter
@@ -162,7 +167,8 @@ def main():
         c=Counter(t for p in posts if p['topic']==k for t in p['tags']); TOPIC_TAGS[k]=[t for t,n in c.most_common(8)]
     md=markdown.Markdown(extensions=['extra','toc','sane_lists'])
     for p in posts:
-        md.reset(); body=md.convert(p['body']); words=len(re.findall(r'\w+',p['body'])); mins=max(1,round(words/220))
+        if p.get('html'): body=p['body']; words=len(re.findall(r'\w+',re.sub(r'<[^>]+>',' ',body)))
+        else: md.reset(); body=md.convert(p['body']); words=len(re.findall(r'\w+',p['body'])); mins=max(1,round(words/220))
         related=[q for q in posts if q is not p and q['topic']==p['topic']][:3]
         tg=''.join('<a class="tag" href="/blog/tags/%s/">%s</a>'%(t,E_(lbl(t))) for t in p['tags'])
         disc=''
@@ -175,10 +181,10 @@ def main():
         ld=json.dumps({"@context":"https://schema.org","@graph":[{"@type":"Article","headline":p['title'],"description":p['description'],"datePublished":p['date'],"dateModified":p['updated'],"author":{"@type":"Person","name":"Waleed Khan","url":BASE+"/about.html"},"mainEntityOfPage":BASE+p['url'],"image":absimg(p['image'])},
           {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i+1,"name":n,"item":BASE+u} for i,(u,n) in enumerate([('/blog/','Blog'),('/blog/%s/'%p['topic'],TOPICS[p['topic']][0]),(p['url'],p['title'])])]}]},ensure_ascii=False)
         page(p['url'],p['title']+' | Waleed Khan',p['description'],art,ogtype='article',image=absimg(p['image']),ld='<script type="application/ld+json">%s</script>'%ld)
-    chips='<ul class="chips">'+''.join('<li><a href="/blog/%s/">%s</a></li>'%(k,v[0]) for k,v in TOPICS.items())+'<li><a href="/blog/reviews/">Reviews</a></li></ul>'
+    chips='<ul class="chips">'+''.join('<li><a href="/blog/%s/">%s</a></li>'%(k,v[0]) for k,v in tl())+'<li><a href="/blog/reviews/">Reviews</a></li></ul>'
     paginate('/blog/','Blog | Waleed Khan','Guides, travel, food, technology and lifestyle from Waleed Khan, based in the UAE.','',posts,['Blog'])
     paginate('/blog/archive/','All posts | Waleed Khan','Every post on the blog, newest first.','<p class="eyebrow">Archive</p><h1>All posts</h1>',posts,[('/blog/','Blog'),'All posts'])
-    for k,(name,desc) in TOPICS.items():
+    for k,(name,desc) in tl():
         ps=[p for p in posts if p['topic']==k]
         paginate('/blog/%s/'%k,name+' | Waleed Khan',desc,'<p class="eyebrow">Topic</p><h1>%s</h1><p class="lede">%s</p>'%(name,desc),ps,[('/blog/','Blog'),name])
     rv=[p for p in posts if p['type']=='review']
@@ -187,13 +193,15 @@ def main():
         nm=lbl(t)
         paginate('/blog/tags/%s/'%t,nm+' | Waleed Khan','Posts tagged %s.'%nm,'<p class="eyebrow">Tag</p><h1>%s</h1>'%E_(nm),ps,[('/blog/','Blog'),nm])
     # sitemap, feed, redirects
-    urls=build_pages()+['/blog/','/blog/archive/']+['/blog/%s/'%k for k in TOPICS]+['/blog/reviews/']+['/blog/tags/%s/'%t for t in tags]
+    urls=build_pages()+['/blog/','/blog/archive/']+['/blog/%s/'%k for k,_ in tl()]+['/blog/reviews/']+['/blog/tags/%s/'%t for t in tags]
     sm='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('  <url><loc>%s%s</loc></url>\n'%(BASE,u) for u in urls)+''.join('  <url><loc>%s%s</loc><lastmod>%s</lastmod></url>\n'%(BASE,p['url'],p['updated']) for p in posts)+'</urlset>\n'
     base=open(os.path.join(SITE,'sitemap.xml')).read(); base=re.sub(r'  <url><loc>https://vvaleedkhan.com/(blog/|terms/|disclaimer/)[^<]*</loc>.*?</url>\n','',base)
     ents=re.findall(r'  <url>.*?</url>\n',sm,re.S); write('/sitemap.xml',base.replace('</urlset>',''.join(ents)+'</urlset>'))
     items=''.join('<item><title>%s</title><link>%s%s</link><guid>%s%s</guid><pubDate>%s</pubDate><description>%s</description></item>'%(E_(p['title']),BASE,p['url'],BASE,p['url'],datetime.date.fromisoformat(p['date']).strftime('%a, %d %b %Y 09:00:00 +0400'),E_(p['description'])) for p in posts[:30])
     write('/blog/feed.xml','<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Waleed Khan: Blog</title><link>%s/blog/</link><description>Guides, travel, food, technology and lifestyle.</description>%s</channel></rss>'%(BASE,items))
     red=[(r,p['url']) for p in posts for r in p.get('redirect_from',[])]
+    local=[(a,b) for a,b in red if a.startswith('/entrepreneurialism')]+[('/entrepreneurialism.html','/blog/business/'),('/entrepreneurialism','/blog/business/'),('/feed.xml','/blog/feed.xml'),('/entrepreneurialism/','/blog/business/')]
+    open(os.path.join(OUT,'_redirects'),'w').write('\n'.join('%s %s 301'%x for x in local)+'\n')
     open(os.path.join(ROOT,'content','redirects.csv'),'w').write('\n'.join('%s,%s,301'%x for x in red)+'\n')
     # check internal links
     bad=0
