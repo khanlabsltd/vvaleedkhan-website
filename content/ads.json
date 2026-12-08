@@ -1,6 +1,6 @@
 {
  "client": "ca-pub-1356293872894760",
- "preview": true,
+ "preview": false,
  "slots": {
   "guides": {
    "display": "",
@@ -11,7 +11,8 @@
    },
    "multiplex": "3677616083",
    "side-left": "7560901068",
-   "side-right": "3471537300"
+   "side-right": "3471537300",
+   "bottom": "1540963630"
   },
   "travel": {
    "display": "",
@@ -22,7 +23,8 @@
    },
    "multiplex": "3677616083",
    "side-left": "5328271779",
-   "side-right": "3233894198"
+   "side-right": "3233894198",
+   "bottom": "1540963630"
   },
   "food-and-drink": {
    "display": "",
@@ -33,7 +35,8 @@
    },
    "multiplex": "3677616083",
    "side-left": "6000756432",
-   "side-right": "1282933562"
+   "side-right": "1282933562",
+   "bottom": "1540963630"
   },
   "tech-and-gadgets": {
    "display": "",
@@ -44,7 +47,8 @@
    },
    "multiplex": "3677616083",
    "side-left": "2099473208",
-   "side-right": "6523728907"
+   "side-right": "6523728907",
+   "bottom": "1540963630"
   },
   "lifestyle": {
    "display": "",
@@ -55,7 +59,8 @@
    },
    "multiplex": "3677616083",
    "side-left": "1176278509",
-   "side-right": "9049838053"
+   "side-right": "9049838053",
+   "bottom": "1540963630"
   },
   "business": {
    "display": "",
@@ -66,19 +71,22 @@
    },
    "multiplex": "3677616083",
    "side-left": "4046557610",
-   "side-right": "2699377421"
+   "side-right": "2699377421",
+   "bottom": "1540963630"
   },
   "culture": {
    "display": "",
    "inarticle": "",
    "infeed": "",
-   "multiplex": "3677616083"
+   "multiplex": "3677616083",
+   "bottom": "1540963630"
   },
   "health-and-fitness": {
    "display": "",
    "inarticle": "",
    "infeed": "",
-   "multiplex": "3677616083"
+   "multiplex": "3677616083",
+   "bottom": "1540963630"
   }
  },
  "channels": {
