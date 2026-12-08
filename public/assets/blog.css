@@ -206,3 +206,5 @@ body.blog.topic-business .subnav a{color:#1a1a1a}
 body.blog.topic-business .subnav b{color:#0f766e}
 body.blog.topic-business .card{border-top:0;border-radius:14px;border:1px solid #d5e9e2;padding:10px}
 .ph.topic-business{background:linear-gradient(135deg,#bfe6db,#0f766e);color:#fff}
+body.blog.topic-business{--red:#0f766e}
+body.blog.topic-business .sitehead .logo,body.blog.topic-business .flogo{color:#c8321f}
