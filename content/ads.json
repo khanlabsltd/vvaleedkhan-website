@@ -40,7 +40,10 @@
   "lifestyle": {
    "display": "",
    "inarticle": "4204327986",
-   "infeed": "",
+   "infeed": {
+    "slot": "4107804263",
+    "layout_key": "+4t+pt+2i-ch+9q"
+   },
    "multiplex": "3677616083",
    "side-left": "1176278509",
    "side-right": "9049838053"
