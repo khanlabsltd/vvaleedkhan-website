@@ -249,7 +249,7 @@ def main():
         if related: art+='<section class="more"><h2>More in %s</h2>%s</section>'%(E_(TOPICS[p['topic']][0]),listing(related))
         ld=json.dumps({"@context":"https://schema.org","@graph":[{"@type":"Article","headline":p['title'],"description":p['description'],"datePublished":p['date'],"dateModified":p['updated'],"author":{"@type":"Person","name":"Waleed Khan","url":BASE+"/about.html"},"mainEntityOfPage":BASE+p['url'],"image":absimg(p['image'])},
           {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i+1,"name":n,"item":BASE+u} for i,(u,n) in enumerate([('/blog/','Blog'),('/blog/%s/'%p['topic'],TOPICS[p['topic']][0]),(p['url'],p['title'])])]}]},ensure_ascii=False)
-        page(p['url'],p['title']+' | Waleed Khan',p['description'],art,ogtype='article',image=absimg(p['image']),ld='<script type="application/ld+json">%s</script>'%ld)
+        page(p['url'],p['title'],p['description'],art,ogtype='article',image=absimg(p['image']),ld='<script type="application/ld+json">%s</script>'%ld)
     chips='<ul class="chips">'+''.join('<li><a href="/blog/%s/">%s</a></li>'%(k,v[0]) for k,v in tl())+'<li><a href="/blog/reviews/">Reviews</a></li></ul>'
     paginate('/blog/','Blog | Waleed Khan','Guides, travel, food, technology and lifestyle from Waleed Khan, based in the UAE.','',posts,['Blog'])
     paginate('/blog/archive/','All posts | Waleed Khan','Every post on the blog, newest first.','<p class="eyebrow">Archive</p><h1>All posts</h1>',posts,[('/blog/','Blog'),'All posts'])
