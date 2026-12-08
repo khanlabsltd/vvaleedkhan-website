@@ -13,7 +13,10 @@
   "travel": {
    "display": "",
    "inarticle": "7772881727",
-   "infeed": "",
+   "infeed": {
+    "slot": "6737449992",
+    "layout_key": "+42+pl-1b-83+pu"
+   },
    "multiplex": "3677616083",
    "side-left": "5328271779",
    "side-right": "3233894198"
