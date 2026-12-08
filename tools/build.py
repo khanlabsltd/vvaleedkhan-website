@@ -101,8 +101,8 @@ def navhtml(path):
     h=util+'<header class="sitehead"><a class="logo" href="/blog/" aria-label="Waleed Khan, blog home">%s</a>%s<p class="tagline"><i></i>Technology &middot; Travel &middot; Food &middot; Culture<i></i></p></header><nav class="menu" aria-label="Blog"><ul>%s</ul></nav>'%(logo,more,items)
     if top in TOPICS and TOPIC_TAGS.get(top):
         sub=''.join('<a href="/blog/tags/%s/">%s</a>'%(t,E_(lbl(t))) for t in TOPIC_TAGS[top])
-        grp='<b>%s</b>%s'%(E_(TOPICS[top][0]),sub)
-        chars=len(TOPICS[top][0])+sum(len(lbl(t)) for t in TOPIC_TAGS[top])
+        grp=sub
+        chars=sum(len(lbl(t)) for t in TOPIC_TAGS[top])
         reps=max(6,int(3000/max(1,chars*9+28*(len(TOPIC_TAGS[top])+1)))+1)
         dur=max(30,int(reps*(chars*9+28*(len(TOPIC_TAGS[top])+1))/55))
         h+='<nav class="subnav" aria-label="%s"><div class="track" style="animation-duration:%ds"><div class="grp">%s</div><div class="grp" aria-hidden="true">%s</div></div></nav>'%(TOPICS[top][0],dur,grp*reps,(grp*reps).replace('<a ','<a tabindex="-1" '))
