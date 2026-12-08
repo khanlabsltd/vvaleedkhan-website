@@ -98,7 +98,7 @@ def navhtml(path):
     util='<div class="util"><nav aria-label="Secondary"><span>'+(u('/blog/guides/','Guides',top=='guides') if 'guides' in ACTIVE else '')+u('/blog/reviews/','Reviews',top=='reviews')+'</span><span>'+u('/blog/about/','About',top=='about')+u('/blog/work-with-me/','Work with me',top=='work-with-me')+u('/blog/contact/','Contact',top=='contact')+'</span></nav></div>'
     logo=open(os.path.join(ROOT,'content','brand','logo.svg'),encoding='utf-8').read()
     more='<details class="mmore"><summary aria-label="More">Menu</summary><div>'+u('/blog/guides/','Guides',top=='guides')*('guides' in ACTIVE)+u('/blog/reviews/','Reviews',top=='reviews')+u('/blog/about/','About',top=='about')+u('/blog/work-with-me/','Work with me',top=='work-with-me')+u('/blog/contact/','Contact',top=='contact')+'</div></details>'
-    h=util+'<header class="sitehead"><a class="logo" href="/blog/" aria-label="Waleed Khan, blog home">%s</a>%s<p class="tagline"><i></i>Technology &middot; Travel &middot; Food &middot; Culture<i></i></p></header><nav class="menu" aria-label="Blog"><ul>%s</ul></nav>'%(logo,more,items)
+    h=util+'<header class="sitehead"><a class="logo" href="/blog/" aria-label="Waleed Khan, blog home">%s</a>%s<p class="tagline"><i></i>Food &middot; Travel &middot; Tech &amp; Lifestyle<i></i></p></header><nav class="menu" aria-label="Blog"><ul>%s</ul></nav>'%(logo,more,items)
     if top in TOPICS and TOPIC_TAGS.get(top):
         sub=''.join('<a href="/blog/tags/%s/">%s</a>'%(t,E_(lbl(t))) for t in TOPIC_TAGS[top])
         grp=sub
