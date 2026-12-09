@@ -331,3 +331,13 @@ body.blog.topic-food-and-drink .subnav a{text-decoration:none;border:0;backgroun
  .sideads{display:flex;flex-direction:column;justify-content:flex-end}
  .sideinner{position:sticky;top:auto;bottom:24px}
 }
+
+/* Wide screens: article column on the off-white, fading to white at the sides */
+@media(min-width:1200px){
+ body.blog{background:#fff}
+ .blog .util,.blog .sitehead{background:var(--bg)}
+ .blog .sitehead{display:flow-root}
+ .blog .wrap#main{position:relative;isolation:isolate}
+ .blog .wrap#main::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:50%;transform:translateX(-50%);width:min(1400px,100vw);background:linear-gradient(90deg,#fff 0,var(--bg) 240px,var(--bg) calc(100% - 240px),#fff 100%)}
+ .foot2{margin-top:0}
+}
