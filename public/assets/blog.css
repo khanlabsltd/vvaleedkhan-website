@@ -325,3 +325,9 @@ body.blog.topic-business a.cta:hover{background:#0b5a54}
 /* Food sub-topic row: simple */
 body.blog.topic-food-and-drink .subnav{background:var(--bg);border-top:0;border-image:none;border-bottom:1px solid var(--line)}
 body.blog.topic-food-and-drink .subnav a{text-decoration:none;border:0;background:none}
+
+/* Side ads pinned to the bottom corners of the screen */
+@media(min-width:1480px){
+ .sideads{display:flex;flex-direction:column;justify-content:flex-end}
+ .sideinner{position:sticky;top:auto;bottom:24px}
+}
