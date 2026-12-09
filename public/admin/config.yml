@@ -2,6 +2,7 @@ backend:
   name: github
   repo: khanlabsltd/vvaleedkhan-website
   branch: main
+  base_url: https://vvaleedkhan.com
   commit_messages:
     create: "Add blog post: {{slug}}"
     update: "Edit blog post: {{slug}}"
