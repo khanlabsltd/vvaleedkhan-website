@@ -21,3 +21,5 @@
 /entrepreneurialism /blog/business/ 301
 /feed.xml /blog/feed.xml 301
 /entrepreneurialism/ /blog/business/ 301
+/blog/tech-and-gadgets/ /blog/technology/ 301
+/blog/tech-and-gadgets/* /blog/technology/:splat 301

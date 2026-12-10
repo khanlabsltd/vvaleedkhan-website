@@ -3,7 +3,7 @@ title: "Why I hate Apple iPhone – The Rant"
 description: "Why I dislike the iPhone: app prices, locked-down software, no headphone jack and pricey hardware. An honest rant, not a review."
 slug: why-i-hate-apple-iphone
 type: post
-topic: tech-and-gadgets
+topic: technology
 tags: [apple, iphone, opinion]
 date: 2024-11-09
 updated: 2026-12-04
@@ -304,6 +304,6 @@ Are you on iPhone or Android, and which of these annoys you the most? Leave a co
 
 ## Related posts
 
-- [Dubai: Essential Apps That Made My Life Easier in the Emirate](https://vvaleedkhan.com/blog/tech-and-gadgets/essential-apps-for-dubai/)
+- [Dubai: Essential Apps That Made My Life Easier in the Emirate](https://vvaleedkhan.com/blog/technology/essential-apps-for-dubai/)
 - [UAE PASS Not Working? Common Problems and Fixes](https://vvaleedkhan.com/blog/guides/uae-pass-not-working/)
 - [Emirates ID vs UAE PASS: What's the Difference?](https://vvaleedkhan.com/blog/guides/emirates-id-vs-uae-pass/)

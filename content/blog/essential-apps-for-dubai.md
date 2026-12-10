@@ -3,7 +3,7 @@ title: "Dubai: Essential Apps That Made My Life Easier in the Emirate"
 description: "The essential apps for life in Dubai: metro and taxis, food delivery, payments and more. The ones that made my daily life easier."
 slug: essential-apps-for-dubai
 type: roundup
-topic: tech-and-gadgets
+topic: technology
 tags: [apps, dubai, uae]
 date: 2025-03-19
 updated: 2025-04-18

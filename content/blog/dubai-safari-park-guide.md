@@ -189,7 +189,7 @@ Search for "Dubai Safari Park" in Google Maps. Parking on site is free and inclu
 
 ### By Metro and bus
 
-Take the Dubai Metro to Centrepoint station, then board bus F10, which goes to the park gate. Keep your Nol card topped up, and see my guide to [Dubai: Essential Apps That Made My Life Easier in the Emirate](https://vvaleedkhan.com/blog/tech-and-gadgets/essential-apps-for-dubai/) for the apps that make public transport and taxis easier.
+Take the Dubai Metro to Centrepoint station, then board bus F10, which goes to the park gate. Keep your Nol card topped up, and see my guide to [Dubai: Essential Apps That Made My Life Easier in the Emirate](https://vvaleedkhan.com/blog/technology/essential-apps-for-dubai/) for the apps that make public transport and taxis easier.
 
 ## Food, facilities and park rules
 
@@ -287,4 +287,4 @@ Have you been to Dubai Safari Park? Tell me in the comments which zone or show y
 - [Dubai Travel Guide: Beyond Sun, Sand, and Skyscrapers](https://vvaleedkhan.com/blog/travel/dubai-travel-guide/)
 - [10 Free Places in Dubai To Make You Feel Like You're in Europe](https://vvaleedkhan.com/blog/travel/free-places-in-dubai/)
 - [Sun, Sand, and Skyscrapers: A Guide to Dubai Beaches](https://vvaleedkhan.com/blog/travel/dubai-beaches-guide/)
-- [Dubai: Essential Apps That Made My Life Easier in the Emirate](https://vvaleedkhan.com/blog/tech-and-gadgets/essential-apps-for-dubai/)
+- [Dubai: Essential Apps That Made My Life Easier in the Emirate](https://vvaleedkhan.com/blog/technology/essential-apps-for-dubai/)

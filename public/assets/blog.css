@@ -1,6 +1,6 @@
 /* Blog design v2: warm paper, script logo, magazine cards */
 body.blog{--bg:#fffefc;--ink:#1a1a1a;--red:#c8321f;--line:#ece8e0;--muted:#6b6358;--hl:#fff200;--accent:var(--red);background:var(--bg);color:var(--ink);font-size:18px}
-body.blog.topic-guides{--accent:#2f6f8f}body.blog.topic-travel{--accent:#3f8a5a}body.blog.topic-food-and-drink{--accent:#c8502a}body.blog.topic-tech-and-gadgets{--accent:#3b5bdb}body.blog.topic-lifestyle{--accent:#8a4fb0}
+body.blog.topic-guides{--accent:#2f6f8f}body.blog.topic-travel{--accent:#3f8a5a}body.blog.topic-food-and-drink{--accent:#c8502a}body.blog.topic-technology{--accent:#3b5bdb}body.blog.topic-lifestyle{--accent:#8a4fb0}
 .blog a{color:var(--ink)}
 .blog a:hover{background:var(--hl);color:var(--ink);text-decoration:none}
 .sitehead{text-align:center;padding:34px 20px 0}
@@ -36,11 +36,11 @@ body.blog.topic-guides{--accent:#2f6f8f}body.blog.topic-travel{--accent:#3f8a5a}
 .card p{font-size:15.5px;line-height:1.55;color:#4a443a;margin:8px 0 8px}
 .card .date{font:500 12px var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .k{display:block;font:700 11px var(--display);letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin:14px 0 2px}
-.card.topic-guides .k,.feature.topic-guides .k{color:#2f6f8f}.card.topic-travel .k,.feature.topic-travel .k{color:#3f8a5a}.card.topic-food-and-drink .k,.feature.topic-food-and-drink .k{color:#c8502a}.card.topic-tech-and-gadgets .k,.feature.topic-tech-and-gadgets .k{color:#3b5bdb}.card.topic-lifestyle .k,.feature.topic-lifestyle .k{color:#8a4fb0}
+.card.topic-guides .k,.feature.topic-guides .k{color:#2f6f8f}.card.topic-travel .k,.feature.topic-travel .k{color:#3f8a5a}.card.topic-food-and-drink .k,.feature.topic-food-and-drink .k{color:#c8502a}.card.topic-technology .k,.feature.topic-technology .k{color:#3b5bdb}.card.topic-lifestyle .k,.feature.topic-lifestyle .k{color:#8a4fb0}
 .media{display:block;aspect-ratio:4/3;overflow:hidden;background:#e9e0d2}
 .media img{width:100%;height:100%;object-fit:cover;display:block;margin:0}
 .media.ph{display:flex;align-items:flex-end;padding:14px;color:#fff;font:700 12px var(--display);letter-spacing:.16em;text-transform:uppercase}
-.ph.topic-guides{background:linear-gradient(135deg,#a9c8d8,#2f6f8f)}.ph.topic-travel{background:linear-gradient(135deg,#bfdcc6,#3f8a5a)}.ph.topic-food-and-drink{background:linear-gradient(135deg,#f3cdb8,#c8502a)}.ph.topic-tech-and-gadgets{background:linear-gradient(135deg,#c3cdf2,#3b5bdb)}.ph.topic-lifestyle{background:linear-gradient(135deg,#dcc6ea,#8a4fb0)}
+.ph.topic-guides{background:linear-gradient(135deg,#a9c8d8,#2f6f8f)}.ph.topic-travel{background:linear-gradient(135deg,#bfdcc6,#3f8a5a)}.ph.topic-food-and-drink{background:linear-gradient(135deg,#f3cdb8,#c8502a)}.ph.topic-technology{background:linear-gradient(135deg,#c3cdf2,#3b5bdb)}.ph.topic-lifestyle{background:linear-gradient(135deg,#dcc6ea,#8a4fb0)}
 .feature{display:grid;grid-template-columns:1.3fr 1fr;gap:36px;align-items:center;margin:0 0 54px}
 .fmedia{display:block;text-decoration:none}.fmedia:hover{background:none}.feature .media{aspect-ratio:3/2}
 .feature h2{font:700 clamp(28px,3.4vw,40px)/1.1 var(--display);letter-spacing:-.02em;margin:10px 0 14px}
@@ -122,14 +122,14 @@ body.blog.topic-food-and-drink .card{border:2px dashed #e7c9a8;padding:12px;back
 body.blog.topic-food-and-drink .k::before{content:"\2022  "}
 
 /* Tech and gadgets: spec sheet. Mono labels, cool white, blueprint grid */
-body.blog.topic-tech-and-gadgets{--bg:#f8faff;--display:'JetBrains Mono',monospace;--line:#dbe3fb;--hl:#d6e0ff;--accent:#3b5bdb}
-body.blog.topic-tech-and-gadgets h1,body.blog.topic-tech-and-gadgets h2,body.blog.topic-tech-and-gadgets h3{font-family:'Space Grotesk',sans-serif;font-weight:700;letter-spacing:-.03em}
-body.blog.topic-tech-and-gadgets .menu a,body.blog.topic-tech-and-gadgets .tagline,body.blog.topic-tech-and-gadgets .subnav,body.blog.topic-tech-and-gadgets .byline,body.blog.topic-tech-and-gadgets .k,body.blog.topic-tech-and-gadgets .date{font-family:'JetBrains Mono',monospace;letter-spacing:.06em}
-body.blog.topic-tech-and-gadgets .subnav{background:#eaf0ff;background-image:linear-gradient(#cdd8fb 1px,transparent 1px),linear-gradient(90deg,#cdd8fb 1px,transparent 1px);background-size:18px 18px}
-body.blog.topic-tech-and-gadgets .card{border:1px solid #c4d1fa;border-radius:10px;padding:12px;background:#fff}
-body.blog.topic-tech-and-gadgets .card .media{border-radius:6px}
-body.blog.topic-tech-and-gadgets .k::before{content:"> "}
-body.blog.topic-tech-and-gadgets .sponsor{border-style:solid;border-radius:10px}
+body.blog.topic-technology{--bg:#f8faff;--display:'JetBrains Mono',monospace;--line:#dbe3fb;--hl:#d6e0ff;--accent:#3b5bdb}
+body.blog.topic-technology h1,body.blog.topic-technology h2,body.blog.topic-technology h3{font-family:'Space Grotesk',sans-serif;font-weight:700;letter-spacing:-.03em}
+body.blog.topic-technology .menu a,body.blog.topic-technology .tagline,body.blog.topic-technology .subnav,body.blog.topic-technology .byline,body.blog.topic-technology .k,body.blog.topic-technology .date{font-family:'JetBrains Mono',monospace;letter-spacing:.06em}
+body.blog.topic-technology .subnav{background:#eaf0ff;background-image:linear-gradient(#cdd8fb 1px,transparent 1px),linear-gradient(90deg,#cdd8fb 1px,transparent 1px);background-size:18px 18px}
+body.blog.topic-technology .card{border:1px solid #c4d1fa;border-radius:10px;padding:12px;background:#fff}
+body.blog.topic-technology .card .media{border-radius:6px}
+body.blog.topic-technology .k::before{content:"> "}
+body.blog.topic-technology .sponsor{border-style:solid;border-radius:10px}
 
 /* Guides: official paperwork. Plex, passport blue, ruled lines */
 body.blog.topic-guides{--bg:#f9fbfd;--display:'IBM Plex Sans',Arial,sans-serif;--body:'IBM Plex Serif',Georgia,serif;--line:#d7e3ec;--hl:#cfe6f3;--accent:#1d5f82}

@@ -38,7 +38,7 @@ collections:
           - {label: Guides, value: guides}
           - {label: Travel, value: travel}
           - {label: Food and drink, value: food-and-drink}
-          - {label: Technology and gadgets, value: tech-and-gadgets}
+          - {label: Technology, value: technology}
           - {label: Lifestyle, value: lifestyle}
       - label: Type
         name: type
