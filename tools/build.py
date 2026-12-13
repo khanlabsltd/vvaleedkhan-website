@@ -270,6 +270,12 @@ def main():
     write('/blog/feed.xml','<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Waleed Khan: Blog</title><link>%s/blog/</link><description>Guides, travel, food, technology and lifestyle.</description>%s</channel></rss>'%(BASE,items))
     red=[(r,p['url']) for p in posts for r in p.get('redirect_from',[])]
     local=[(a,b) for a,b in red if a.startswith('/entrepreneurialism')]+[('/entrepreneurialism.html','/blog/business/'),('/entrepreneurialism','/blog/business/'),('/feed.xml','/blog/feed.xml'),('/entrepreneurialism/','/blog/business/'),('/blog/tech-and-gadgets/','/blog/technology/'),('/blog/tech-and-gadgets/*','/blog/technology/:splat')]
+    # old blog.vvaleedkhan.com (Blogger) paths: absolute targets so they work from the blog. host too
+    B='https://vvaleedkhan.com'
+    old=[(a,B+b) for a,b in red if not a.startswith('/entrepreneurialism')]
+    old+=[(a.lower(),b) for a,b in old if a.lower()!=a]
+    old+=[(p,B+t) for p,t in [('/p/about.html','/blog/about/'),('/p/contact.html','/blog/contact/'),('/p/work-with-me.html','/blog/work-with-me/'),('/p/privacy-policy.html','/privacy.html'),('/p/terms-and-conditions.html','/terms/'),('/p/disclaimer.html','/disclaimer/'),('/p/sitemap.html','/blog/archive/')]]
+    seen=set(a for a,_ in local); local+=[x for x in old if x[0] not in seen and not seen.add(x[0])]
     open(os.path.join(OUT,'_redirects'),'w').write('\n'.join('%s %s 301'%x for x in local)+'\n')
     open(os.path.join(ROOT,'content','redirects.csv'),'w').write('\n'.join('%s,%s,301'%x for x in red)+'\n')
     # check internal links
