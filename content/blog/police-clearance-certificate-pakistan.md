@@ -1,12 +1,12 @@
 ---
-title: "Police Clearance Certificate in Pakistan: How to Apply by Province"
-description: "How to get a police clearance certificate in Pakistan: the process in Punjab, Islamabad, Sindh and Khyber Pakhtunkhwa, step by step."
+title: "Pakistan Police Clearance Certificate (PCC): How to Apply in 2026"
+description: "How to get a Pakistan police clearance certificate in 2026: Punjab, Islamabad, Sindh, KP and Balochistan, how to apply from abroad, and the new national system."
 slug: police-clearance-certificate-pakistan
 type: guide
 topic: guides
 tags: [pakistan]
 date: 2026-11-10
-updated: 2026-11-25
+updated: 2026-12-14
 author: waleed-khan
 image: ""
 image_alt: ""
@@ -23,7 +23,7 @@ A police clearance (character) certificate is issued by police, and the process 
 
 This guide is for people in Pakistan, and Pakistanis abroad, who need a police clearance certificate for a visa, immigration or study application. By the end you will know where to apply in each province and what to expect.
 
-*Last updated: 25 November 2026. Compiled from official police and government pages, plus my own experience in KP. Fees and processes change, so confirm the current amount with the official source.*
+*Last updated: 14 December 2026. Compiled from official police and government pages, plus my own experience in KP. Fees and processes change, so confirm the current amount with the official source.*
 
 ## In this guide
 
@@ -37,13 +37,17 @@ This guide is for people in Pakistan, and Pakistanis abroad, who need a police c
 - [If you live abroad](#if-you-live-abroad)
 - [Mistakes to avoid](#mistakes-to-avoid)
 - [FAQ](#frequently-asked-questions)
+- [Related guides](#related-guides)
 - [Official sources](#official-sources)
 
 ## The new national system: what is confirmed
 
-In 2026 the federal government announced a move to one national system, with the National Police Bureau (NPB) issuing police clearance certificates through an online portal.
+Two news reports from 2026 describe a move to one national system, run by the National Police Bureau (NPB):
 
-**For now:** I could not find an official page from the Ministry of Interior or the National Police Bureau giving the portal address, fee, documents or start date, so I cannot confirm any of them. Until they are published, use the provincial routes below, and watch for an official announcement before you rely on the national system.
+- **15 May 2026:** the Ministry of Interior announced a unified police character certificate system. Records from the four provinces, Gilgit-Baltistan and Azad Kashmir were merged into one central platform, so applicants no longer need separate certificates from different provinces. ([ProPakistani](https://propakistani.pk/2026/05/15/govt-launches-unified-police-character-certificate-system-nationwide/))
+- **4 to 5 August 2026:** the federal government approved a uniform online system for police clearance certificates and international driving permits through the NPB portal, with the interior minister saying citizens can get certificates from home. ([Dawn](https://www.dawn.com/news/2020667/intl-driving-permits-police-clearance-certificates-go-online), [ProPakistani](https://propakistani.pk/2026/08/04/govt-approves-nationwide-online-police-character-certificate-system/))
+
+**What I could not confirm:** neither report gives the portal address, the fee, the documents, the processing time or a go-live date, and neither mentions Pakistanis abroad. I also could not find an official NPB or Ministry of Interior page with those details. Until one is published, use the provincial routes below, and check the NPB website for an official announcement before you rely on the national system.
 
 ## By province at a glance
 
@@ -143,13 +147,28 @@ In Punjab and Islamabad, a blood relative can apply with your authority letter. 
 
 Use the [PKM verification page](https://pkm.punjab.gov.pk/verify) and pick the document type and district.
 
+### Can I apply for a Pakistan police clearance certificate from the UAE or abroad?
+
+Yes. Apply through your nearest Pakistani embassy or consulate, or through PKM Global where your mission offers it. A blood relative in Pakistan can also apply for you with your authority letter. Processing for applicants abroad can take a few weeks to several months, so apply early. See the [section on living abroad](#if-you-live-abroad) above.
+
+### How long is a police clearance certificate valid?
+
+There is no single rule. Some destinations treat it as valid for about six months, and the receiving authority decides. Check the requirement of the country or university you are applying to before you apply.
+
 ### What is the new national system?
 
-The federal government announced a uniform online system run by the National Police Bureau. I could not find an official portal address, fee or start date, so check for an official announcement before relying on it.
+The federal government announced in May 2026 and approved in August 2026 a uniform online system run by the National Police Bureau. I could not find an official portal address, fee or start date, so check for an official announcement before relying on it.
 
 ## Over to you
 
 Have you applied for a police clearance certificate recently? Tell me which province you applied in, the fee you paid and how long it took, and leave a comment so I can keep this guide up to date.
+
+## Related guides
+
+- [Pakistan passport renewal from the UAE](https://vvaleedkhan.com/blog/guides/pakistan-passport-renewal-uae/)
+- [UAE visa for Pakistanis](https://vvaleedkhan.com/blog/guides/uae-visa-for-pakistanis/)
+- [PSEB registration guide](https://vvaleedkhan.com/blog/guides/pseb-registration-guide/)
+- [Renew your Emirates ID step by step](https://vvaleedkhan.com/blog/guides/renew-emirates-id/)
 
 ## Official sources
 
