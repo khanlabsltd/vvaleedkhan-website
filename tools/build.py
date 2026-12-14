@@ -68,7 +68,7 @@ def footerhtml():
     logo=open(os.path.join(ROOT,'content','brand','logo.svg'),encoding='utf-8').read()
     topics=''.join('<a href="/blog/%s/">%s</a>'%(k,E_(v[0]).replace('Technology','Tech &amp; gadgets').replace('Food and drink','Food &amp; drink')) for k,v in tl())+'<a href="/blog/reviews/">Reviews</a>'
     soc=''.join('<a href="%s" rel="noopener" aria-label="%s" title="%s">%s</a>'%(u,n,n,ab) for n,ab,u in [('Instagram','IG','https://www.instagram.com/vvaleedkhan/'),('Facebook','FB','https://www.facebook.com/Vvaleedkhan'),('X','X','https://x.com/VValeedkhan'),('Threads','TH','https://www.threads.com/@vvaleedkhan'),('TikTok','TT','https://www.tiktok.com/@vvaleedkhan_'),('YouTube','YT','https://www.youtube.com/@vvaleedkhan')])
-    return '<footer class="foot2"><a class="flogo" href="/blog/" aria-label="Waleed Khan, blog home">%s</a><nav class="frow" aria-label="Topics">%s</nav><div class="fsoc">%s</div><div class="fbar"><span>&copy; 2026 Waleed Khan</span><span><a href="/blog/about/">About</a> &middot; <a href="/blog/work-with-me/">Work with me</a> &middot; <a href="/blog/contact/">Contact</a> &middot; <a href="/blog/archive/">All posts</a> &middot; <a href="/privacy.html">Privacy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/disclaimer/">Disclaimer</a> &middot; <a href="/blog/feed.xml">RSS</a></span></div></footer>'%(logo,topics,soc)
+    return '<footer class="foot2"><a class="flogo" href="/blog/" aria-label="Waleed Khan, blog home">%s</a><nav class="frow" aria-label="Topics">%s</nav><div class="fsoc">%s</div><div class="fbar"><span>&copy; 2026 Waleed Khan</span><span><a href="/blog/about/">About</a> &middot; <a href="/blog/work-with-me/">Work with me</a> &middot; <a href="/blog/contact/">Contact</a> &middot; <a href="/blog/archive/">All posts</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/disclaimer/">Disclaimer</a> &middot; <a href="/blog/feed.xml">RSS</a></span></div></footer>'%(logo,topics,soc)
 
 
 TOPIC_TAGS={}
@@ -203,7 +203,7 @@ PB=os.path.join(ROOT,'content','pages')+'/'
 def legacy(name):
     t=open(PB+name,encoding='utf-8').read()
     t=_re.sub(r'<style.*?</style>','',t,flags=_re.S)
-    t=t.replace('https://vvaleedkhan.blogspot.com/p/contact.html','/blog/contact/').replace('https://vvaleedkhan.blogspot.com/p/privacy-policy.html','/privacy.html').replace('/p/privacy-policy.html','/privacy.html').replace('/p/contact.html','/blog/contact/')
+    t=t.replace('https://vvaleedkhan.blogspot.com/p/contact.html','/blog/contact/').replace('https://vvaleedkhan.blogspot.com/p/privacy-policy.html','/privacy').replace('/p/privacy-policy.html','/privacy').replace('/p/contact.html','/blog/contact/')
     t=t.replace('https://vvaleedkhan.blogspot.com/','https://vvaleedkhan.com/blog/').replace('vvaleedkhan.blogspot.com','vvaleedkhan.com/blog')
     return t
 SOC=[('Instagram','1,848','https://www.instagram.com/vvaleedkhan/'),('Facebook','659','https://www.facebook.com/Vvaleedkhan'),('X','207','https://x.com/VValeedkhan'),('Threads','134','https://www.threads.com/@vvaleedkhan'),('TikTok','111','https://www.tiktok.com/@vvaleedkhan_'),('YouTube','67','https://www.youtube.com/@vvaleedkhan')]
@@ -247,7 +247,7 @@ def main():
         art+='<div class="postwrap"><aside class="sideads left"><div class="sideinner">%s</div></aside><aside class="sideads"><div class="sideinner">%s</div></aside><article class="post">%s%s</article></div>'%(adbox(p['topic'],'display','ad-side','side-left'),adbox(p['topic'],'display','ad-side','side-right'),disc,body)
         art+=adbox(p['topic'],'multiplex','ad-multi','multiplex')
         if related: art+='<section class="more"><h2>More in %s</h2>%s</section>'%(E_(TOPICS[p['topic']][0]),listing(related))
-        ld=json.dumps({"@context":"https://schema.org","@graph":[{"@type":"Article","headline":p['title'],"description":p['description'],"datePublished":p['date'],"dateModified":p['updated'],"author":{"@type":"Person","name":"Waleed Khan","url":BASE+"/about.html"},"mainEntityOfPage":BASE+p['url'],"image":absimg(p['image'])},
+        ld=json.dumps({"@context":"https://schema.org","@graph":[{"@type":"Article","headline":p['title'],"description":p['description'],"datePublished":p['date'],"dateModified":p['updated'],"author":{"@type":"Person","name":"Waleed Khan","url":BASE+"/about"},"mainEntityOfPage":BASE+p['url'],"image":absimg(p['image'])},
           {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i+1,"name":n,"item":BASE+u} for i,(u,n) in enumerate([('/blog/','Blog'),('/blog/%s/'%p['topic'],TOPICS[p['topic']][0]),(p['url'],p['title'])])]}]},ensure_ascii=False)
         page(p['url'],p['title'],p['description'],art,ogtype='article',image=absimg(p['image'] or ('/assets/og/%s.png'%p['slug'] if os.path.exists(os.path.join(ROOT,'public','assets','og',p['slug']+'.png')) else '')),ld='<script type="application/ld+json">%s</script>'%ld)
     chips='<ul class="chips">'+''.join('<li><a href="/blog/%s/">%s</a></li>'%(k,v[0]) for k,v in tl())+'<li><a href="/blog/reviews/">Reviews</a></li></ul>'
@@ -274,7 +274,7 @@ def main():
     B='https://vvaleedkhan.com'
     old=[(a,B+b) for a,b in red if not a.startswith('/entrepreneurialism')]
     old+=[(a.lower(),b) for a,b in old if a.lower()!=a]
-    old+=[(p,B+t) for p,t in [('/p/about.html','/blog/about/'),('/p/contact.html','/blog/contact/'),('/p/work-with-me.html','/blog/work-with-me/'),('/p/privacy-policy.html','/privacy.html'),('/p/terms-and-conditions.html','/terms/'),('/p/disclaimer.html','/disclaimer/'),('/p/sitemap.html','/blog/archive/')]]
+    old+=[(p,B+t) for p,t in [('/p/about.html','/blog/about/'),('/p/contact.html','/blog/contact/'),('/p/work-with-me.html','/blog/work-with-me/'),('/p/privacy-policy.html','/privacy'),('/p/terms-and-conditions.html','/terms/'),('/p/disclaimer.html','/disclaimer/'),('/p/sitemap.html','/blog/archive/')]]
     seen=set(a for a,_ in local); local+=[x for x in old if x[0] not in seen and not seen.add(x[0])]
     open(os.path.join(OUT,'_redirects'),'w').write('\n'.join('%s %s 301'%x for x in local)+'\n')
     open(os.path.join(ROOT,'content','redirects.csv'),'w').write('\n'.join('%s,%s,301'%x for x in red)+'\n')

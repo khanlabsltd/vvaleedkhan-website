@@ -1,6 +1,6 @@
 ---
-title: "UAE PASS Not Working? Common Problems and Fixes"
-description: "UAE PASS not working? Fixes for missing OTP codes, login errors and verification problems, plus the 24-hour helpline number."
+title: "UAE PASS Not Working? Fix OTP and Login Errors (2026)"
+description: "UAE PASS OTP not arriving or login failing? Step-by-step fixes that work, plus the 24-hour helpline number: 600 561 111."
 slug: uae-pass-not-working
 type: guide
 topic: guides

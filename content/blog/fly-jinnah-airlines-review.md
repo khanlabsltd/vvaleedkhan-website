@@ -1,6 +1,6 @@
 ---
-title: "Fly Jinnah Airlines Review: Affordable Travel Across Pakistan and the Middle East"
-description: "Fly Jinnah Airlines review from my Sharjah to Islamabad flight: fares, baggage limits, comfort, crew and who it suits."
+title: "Fly Jinnah Review (2026): Is It a Good Airline? Fares and Baggage"
+description: "Is Fly Jinnah a good airline? My honest review of a Sharjah to Islamabad flight: fares, baggage limits, seats, Wi-Fi, crew and who it suits."
 slug: fly-jinnah-airlines-review
 type: review
 topic: travel
