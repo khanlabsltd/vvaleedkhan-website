@@ -27,16 +27,16 @@ Shawarma is the street food you will find across the Arab world, and Sharjah doe
 
 ## In this guide
 
-- [Sharjah shawarma at a glance](#glance)
+- [Sharjah shawarma at a glance](#sharjah-shawarma-at-a-glance)
 - [What is shawarma?](#what-is-shawarma)
-- [Farouj Fawaz: my favourite](#farouj-fawaz)
-- [Laffah Cafeteria](#laffah)
+- [Farouj Fawaz: my favourite](#farouj-fawaz-my-favourite-shawarma-in-sharjah)
+- [Laffah Cafeteria](#laffah-cafeteria)
 - [Aroos Damascus](#aroos-damascus)
 - [Al Mallah](#al-mallah)
-- [Al Arz Automatic Bakery](#al-arz)
-- [How to choose](#choose)
-- [Mistakes to avoid](#mistakes)
-- [FAQ](#faq)
+- [Al Arz Automatic Bakery](#al-arz-automatic-bakery)
+- [How to choose](#how-to-choose)
+- [Mistakes to avoid](#mistakes-to-avoid)
+- [FAQ](#frequently-asked-questions)
 
 ## Sharjah shawarma at a glance
 

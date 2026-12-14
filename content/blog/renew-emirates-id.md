@@ -27,15 +27,15 @@ Your Emirates ID is the card you use for almost everything in the UAE, from bank
 
 ## In this guide
 
-- [When to renew](#when)
-- [Renew your residence visa first](#visa-first)
-- [What you need](#documents)
-- [Step by step: how to renew online](#steps)
-- [Fees](#fees)
-- [How long it takes and how to track it](#time-tracking)
-- [If your Emirates ID has expired](#expired)
-- [Common problems and fixes](#mistakes)
-- [FAQ](#faq)
+- [When to renew](#when-should-you-renew-your-emirates-id)
+- [Renew your residence visa first](#renew-your-residence-visa-first)
+- [What you need](#what-you-need)
+- [Step by step: how to renew online](#step-by-step-how-to-renew-online)
+- [Fees](#emirates-id-renewal-fees)
+- [How long it takes and how to track it](#how-long-it-takes-and-how-to-track-your-application)
+- [If your Emirates ID has expired](#what-if-your-emirates-id-has-already-expired)
+- [Common problems and fixes](#common-problems-and-fixes)
+- [FAQ](#frequently-asked-questions)
 
 ## When should you renew your Emirates ID?
 

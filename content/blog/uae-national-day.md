@@ -27,13 +27,13 @@ This guide is for residents and visitors who want to plan the National Day break
 
 ## In this guide
 
-- [Holiday dates and a longer break](#dates)
-- [What is confirmed and what is not](#confirmed)
-- [Free things to do by emirate](#free)
-- [Ticketed options worth knowing](#paid)
-- [Practical tips](#tips)
-- [Mistakes to avoid](#mistakes)
-- [FAQ](#faq)
+- [Holiday dates and a longer break](#holiday-dates-and-a-longer-break)
+- [What is confirmed and what is not](#what-is-confirmed-and-what-is-not)
+- [Free things to do by emirate](#free-things-to-do-by-emirate)
+- [Ticketed options worth knowing](#ticketed-options-worth-knowing)
+- [Practical tips](#practical-tips)
+- [Mistakes to avoid](#mistakes-to-avoid)
+- [FAQ](#frequently-asked-questions)
 
 ## Holiday dates and a longer break
 

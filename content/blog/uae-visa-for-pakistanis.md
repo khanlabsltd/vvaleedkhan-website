@@ -27,18 +27,18 @@ This guide is for Pakistanis who want to visit the UAE for tourism, to see famil
 
 ## In this guide
 
-- [Can Pakistanis get a UAE visa in 2026?](#status)
-- [Do Pakistanis get a UAE visa on arrival?](#visa-on-arrival)
-- [UAE visa types for Pakistani passport holders](#visa-types)
-- [UAE visa fees for Pakistanis](#fees)
-- [Documents required](#documents)
-- [How to apply for a UAE visa from Pakistan](#how-to-apply)
-- [Why UAE visas get rejected and how to improve your chances](#rejections)
-- [Sponsoring family on a UAE visit visa](#family-visa)
-- [Extending your stay and overstay fines](#extend-overstay)
-- [Leaving Pakistan: airport immigration checks](#airport)
-- [Mistakes to avoid](#mistakes)
-- [FAQ](#faq)
+- [Can Pakistanis get a UAE visa in 2026?](#can-pakistanis-get-a-uae-visa-in-2026)
+- [Do Pakistanis get a UAE visa on arrival?](#do-pakistanis-get-a-uae-visa-on-arrival)
+- [UAE visa types for Pakistani passport holders](#uae-visa-types-for-pakistani-passport-holders)
+- [UAE visa fees for Pakistanis](#uae-visa-fees-for-pakistanis)
+- [Documents required](#documents-required)
+- [How to apply for a UAE visa from Pakistan](#how-to-apply-for-a-uae-visa-from-pakistan)
+- [Why UAE visas get rejected and how to improve your chances](#why-uae-visas-get-rejected-and-how-to-improve-your-chances)
+- [Sponsoring family on a UAE visit visa](#sponsoring-family-on-a-uae-visit-visa)
+- [Extending your stay and overstay fines](#extending-your-stay-and-overstay-fines)
+- [Leaving Pakistan: airport immigration checks](#leaving-pakistan-airport-immigration-checks)
+- [Mistakes to avoid](#mistakes-to-avoid)
+- [FAQ](#frequently-asked-questions)
 - [Sources](#sources)
 
 ## Can Pakistanis get a UAE visa in 2026?

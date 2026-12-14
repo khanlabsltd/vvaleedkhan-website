@@ -27,14 +27,14 @@ New to the UAE, or just trying to log in to a government service? You have proba
 
 ## In this guide
 
-- [What is the Emirates ID?](#emirates-id)
-- [What is UAE PASS?](#uae-pass)
-- [Side-by-side comparison](#comparison)
-- [How they work together](#together)
-- [UAE PASS account levels](#levels)
-- [Do I need both?](#need-both)
-- [Mistakes to avoid](#mistakes)
-- [FAQ](#faq)
+- [What is the Emirates ID?](#what-is-the-emirates-id)
+- [What is UAE PASS?](#what-is-uae-pass)
+- [Side-by-side comparison](#side-by-side-comparison)
+- [How they work together](#how-they-work-together)
+- [UAE PASS account levels](#uae-pass-account-levels)
+- [Do I need both?](#do-i-need-both)
+- [Mistakes to avoid](#mistakes-to-avoid)
+- [FAQ](#frequently-asked-questions)
 
 ## What is the Emirates ID?
 

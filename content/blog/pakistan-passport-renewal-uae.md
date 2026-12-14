@@ -33,15 +33,15 @@ This guide is for Pakistani citizens living in the UAE who need to renew an expi
 
 ## In this guide
 
-- [Online or at the mission: which route to use](#route)
-- [Step by step: renew online](#online)
-- [Step by step: renew at the consulate or embassy](#mission)
-- [Fees in AED and PKR](#fees)
-- [What to bring](#bring)
-- [How long it takes](#timing)
-- [Do you need a police clearance?](#police)
-- [Mistakes to avoid](#mistakes)
-- [FAQ](#faq)
+- [Online or at the mission: which route to use](#online-or-at-the-mission-which-route-to-use)
+- [Step by step: renew online](#step-by-step-renew-online)
+- [Step by step: renew at the consulate or embassy](#step-by-step-renew-at-the-consulate-or-embassy)
+- [Fees in AED and PKR](#pakistan-passport-renewal-fees-in-the-uae-aed-and-pkr)
+- [What to bring](#what-to-bring-checklist)
+- [How long it takes](#how-long-it-takes-and-how-you-get-the-passport)
+- [Do you need a police clearance?](#do-you-need-a-police-clearance-to-renew)
+- [Mistakes to avoid](#mistakes-to-avoid)
+- [FAQ](#frequently-asked-questions)
 
 ## Online or at the mission: which route to use
 

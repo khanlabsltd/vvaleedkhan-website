@@ -39,18 +39,18 @@ Dubai Safari Park in Al Warqa is the city's biggest wildlife park, and it works 
 
 ## In this guide
 
-- [Dubai Safari Park at a glance](#quick-facts)
-- [Ticket prices for 2026-27](#tickets)
-- [Opening hours and season dates](#hours)
-- [The six zones and what to see](#zones)
-- [Safari tours: Desert Safari vs Explorer Safari](#safari-journeys)
-- [Live shows, feedings and animal encounters](#shows)
-- [A sample one-day plan](#itinerary)
-- [How to get there](#getting-there)
-- [Food, facilities and park rules](#food-facilities)
-- [Best time to visit](#best-time)
-- [Mistakes to avoid](#mistakes)
-- [FAQ](#faq)
+- [Dubai Safari Park at a glance](#dubai-safari-park-at-a-glance)
+- [Ticket prices for 2026-27](#dubai-safari-park-ticket-prices-for-2026-27)
+- [Opening hours and season dates](#opening-hours-and-season-dates)
+- [The six zones and what to see](#the-six-zones-and-what-to-see)
+- [Safari tours: Desert Safari vs Explorer Safari](#safari-tours-desert-safari-vs-explorer-safari)
+- [Live shows, feedings and animal encounters](#live-shows-feedings-and-animal-encounters)
+- [A sample one-day plan](#a-sample-one-day-plan)
+- [How to get there](#how-to-get-there)
+- [Food, facilities and park rules](#food-facilities-and-park-rules)
+- [Best time to visit](#best-time-to-visit)
+- [Mistakes to avoid](#mistakes-to-avoid)
+- [FAQ](#frequently-asked-questions)
 
 ## Dubai Safari Park at a glance
 

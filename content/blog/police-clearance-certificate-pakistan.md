@@ -27,17 +27,17 @@ This guide is for people in Pakistan, and Pakistanis abroad, who need a police c
 
 ## In this guide
 
-- [The new national system: what is confirmed](#national)
-- [By province at a glance](#glance)
+- [The new national system: what is confirmed](#the-new-national-system-what-is-confirmed)
+- [By province at a glance](#by-province-at-a-glance)
 - [Punjab](#punjab)
 - [Islamabad](#islamabad)
 - [Sindh](#sindh)
-- [Khyber Pakhtunkhwa](#kp)
+- [Khyber Pakhtunkhwa](#khyber-pakhtunkhwa)
 - [Balochistan](#balochistan)
-- [If you live abroad](#abroad)
-- [Mistakes to avoid](#mistakes)
-- [FAQ](#faq)
-- [Official sources](#sources)
+- [If you live abroad](#if-you-live-abroad)
+- [Mistakes to avoid](#mistakes-to-avoid)
+- [FAQ](#frequently-asked-questions)
+- [Official sources](#official-sources)
 
 ## The new national system: what is confirmed
 

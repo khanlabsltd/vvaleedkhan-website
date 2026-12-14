@@ -27,15 +27,15 @@ If you earn from foreign clients as a developer, designer, writer or marketer, o
 
 ## In this guide
 
-- [What PSEB registration is](#what-is-pseb)
+- [What PSEB registration is](#what-pseb-registration-is)
 - [Who can register](#who-can-register)
-- [Documents you need](#documents)
-- [Step-by-step registration process](#steps)
-- [PSEB fees](#fees)
-- [The tax benefit](#tax-benefit)
+- [Documents you need](#documents-you-need)
+- [Step-by-step registration process](#step-by-step-registration-process)
+- [PSEB fees](#pseb-fees)
+- [The tax benefit](#the-tax-benefit)
 - [Renewal](#renewal)
-- [Mistakes to avoid](#mistakes)
-- [FAQ](#faq)
+- [Mistakes to avoid](#mistakes-to-avoid)
+- [FAQ](#frequently-asked-questions)
 
 ## What PSEB registration is
 

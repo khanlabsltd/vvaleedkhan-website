@@ -35,14 +35,14 @@ If you have ever walked past a Laffah outlet at peak hours, you have probably sm
 
 ## In this review
 
-- [Laffah grilled chicken at a glance](#at-a-glance)
-- [Taste and texture](#taste)
-- [The sides](#sides)
-- [Portion size](#portion)
-- [Is it worth 53 AED?](#value)
-- [Pros, cons and my verdict](#verdict)
-- [Where I tried it](#where)
-- [FAQ](#faq)
+- [Laffah grilled chicken at a glance](#laffah-grilled-chicken-at-a-glance)
+- [Taste and texture](#taste-and-texture)
+- [The sides](#the-sides)
+- [Portion size](#portion-size)
+- [Is it worth 53 AED?](#is-laffahs-grilled-chicken-worth-53-aed)
+- [Pros, cons and my verdict](#pros-cons-and-my-verdict)
+- [Where I tried it](#where-i-tried-it)
+- [FAQ](#frequently-asked-questions)
 
 ## Laffah grilled chicken at a glance
 

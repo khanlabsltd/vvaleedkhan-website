@@ -29,14 +29,14 @@ This guide is for residents and visitors planning weekends from November to Marc
 
 ## In this guide
 
-- [Winter in Sharjah at a glance](#glance)
-- [Sharjah International Book Fair](#bookfair)
-- [Festivals to plan around](#festivals)
-- [Outdoor places for cooler days](#outdoors)
-- [Food and drink stops](#food)
-- [How to plan your days](#plan)
-- [Mistakes to avoid](#mistakes)
-- [FAQ](#faq)
+- [Winter in Sharjah at a glance](#winter-in-sharjah-at-a-glance)
+- [Sharjah International Book Fair](#sharjah-international-book-fair)
+- [Festivals to plan around](#festivals-to-plan-around)
+- [Outdoor places for cooler days](#outdoor-places-for-cooler-days)
+- [Food and drink stops](#food-and-drink-stops)
+- [How to plan your days](#how-to-plan-your-days)
+- [Mistakes to avoid](#mistakes-to-avoid)
+- [FAQ](#frequently-asked-questions)
 
 ## Winter in Sharjah at a glance
 

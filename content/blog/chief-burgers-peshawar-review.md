@@ -33,12 +33,12 @@ In the heart of the new city of Peshawar, and in the hearts of Peshawarites, sta
 
 ## In this review
 
-- [Quick facts](#quick-facts)
+- [Quick facts](#chief-burgers-quick-facts)
 - [What I ordered](#what-i-ordered)
-- [Service and atmosphere](#service-atmosphere)
-- [Pros, cons and my rating](#verdict)
-- [How to get there](#getting-there)
-- [FAQ](#faq)
+- [Service and atmosphere](#service-and-atmosphere)
+- [Pros, cons and my rating](#pros-cons-and-my-rating)
+- [How to get there](#how-to-get-there)
+- [FAQ](#frequently-asked-questions)
 
 ## Chief Burgers quick facts
 

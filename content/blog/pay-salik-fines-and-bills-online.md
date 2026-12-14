@@ -27,12 +27,12 @@ Salik top-ups, traffic fines, electricity and water bills: every UAE resident de
 
 ## In this guide
 
-- [Before you start](#basics)
-- [Part 1: Salik (Dubai road toll)](#salik)
-- [Part 2: Traffic fines](#fines)
-- [Part 3: Utility bills (DEWA and SEWA)](#utilities)
-- [Smart habits to save time](#habits)
-- [FAQ](#faq)
+- [Before you start](#before-you-start-set-up-these-basics)
+- [Part 1: Salik (Dubai road toll)](#part-1-salik-dubai-road-toll)
+- [Part 2: Traffic fines](#part-2-traffic-fines)
+- [Part 3: Utility bills (DEWA and SEWA)](#part-3-utility-bills-dewa-and-sewa)
+- [Smart habits to save time](#smart-habits-to-save-time)
+- [FAQ](#frequently-asked-questions)
 
 ## Before you start: set up these basics
 

@@ -29,15 +29,15 @@ This guide is for anyone planning a visit to Al Layyah Canal, Sharjah's newest w
 
 ## In this guide
 
-- [Quick facts](#quick-facts)
-- [My first impressions](#first-impressions)
-- [What you will find](#what-to-see)
-- [How to get there and where to park](#getting-there)
-- [Best time to visit](#best-time)
-- [What to combine it with](#nearby)
-- [Is it worth visiting?](#verdict)
-- [Mistakes to avoid](#mistakes)
-- [FAQ](#faq)
+- [Quick facts](#al-layyah-canal-quick-facts)
+- [My first impressions](#my-first-impressions)
+- [What you will find](#what-you-will-find-at-al-layyah-canal)
+- [How to get there and where to park](#how-to-get-there-and-where-to-park)
+- [Best time to visit](#best-time-to-visit)
+- [What to combine it with](#what-to-combine-it-with)
+- [Is it worth visiting?](#is-al-layyah-canal-worth-visiting)
+- [Mistakes to avoid](#mistakes-to-avoid)
+- [FAQ](#frequently-asked-questions)
 
 ## Al Layyah Canal quick facts
 

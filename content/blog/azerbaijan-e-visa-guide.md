@@ -27,13 +27,13 @@ This guide is for travellers planning a trip to Azerbaijan, including people liv
 
 ## In this guide
 
-- [Do you need a visa?](#need)
-- [How to apply, step by step](#steps)
-- [Fees and processing times](#fees)
-- [Validity and length of stay](#stay)
-- [Before you fly](#arrival)
-- [Mistakes to avoid](#mistakes)
-- [FAQ](#faq)
+- [Do you need a visa?](#do-you-need-a-visa)
+- [How to apply, step by step](#how-to-apply-step-by-step)
+- [Fees and processing times](#fees-and-processing-times)
+- [Validity and length of stay](#validity-and-length-of-stay)
+- [Before you fly](#before-you-fly)
+- [Mistakes to avoid](#mistakes-to-avoid)
+- [FAQ](#frequently-asked-questions)
 
 ## Do you need a visa?
 

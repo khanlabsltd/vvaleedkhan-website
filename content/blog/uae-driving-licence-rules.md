@@ -27,13 +27,13 @@ This guide is for UAE drivers who want to know what the new rules mean for their
 
 ## In this guide
 
-- [What is changing and when](#background)
-- [When a licence can be suspended, cancelled or not renewed](#grounds)
-- [Court-ordered penalties](#court)
-- [Renewal rules to know](#renewal)
-- [How long a licence is valid](#validity)
-- [How to protect your licence](#protect)
-- [FAQ](#faq)
+- [What is changing and when](#what-is-changing-and-when)
+- [When a licence can be suspended, cancelled or not renewed](#when-a-licence-can-be-suspended-cancelled-or-not-renewed)
+- [Court-ordered penalties](#court-ordered-penalties)
+- [Renewal rules to know](#renewal-rules-to-know)
+- [How long a licence is valid](#how-long-a-licence-is-valid)
+- [How to protect your licence](#how-to-protect-your-licence)
+- [FAQ](#frequently-asked-questions)
 
 ## What is changing and when
 

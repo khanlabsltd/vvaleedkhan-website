@@ -29,15 +29,15 @@ I am sharing my experience with the iPhone models I have owned or used, and I wi
 
 ## In this post
 
-- [iOS vs Android: how it felt to me](#compare)
-- [Why I hate iOS](#ios)
-- [Why I hate the iPhone](#iphone)
-- [Latest iPhones (iPhone 17 and 18 series)](#latest)
-- [iPhone 8](#iphone-8)
-- [iPhone 7](#iphone-7)
-- [iPhone 7 vs iPhone 8: my complaints side by side](#models)
-- [What changed from iPhone 7 and 8 to the latest](#changed)
-- [FAQ](#faq)
+- [iOS vs Android: how it felt to me](#ios-vs-android-how-it-felt-to-me)
+- [Why I hate iOS](#why-i-hate-ios)
+- [Why I hate the iPhone](#why-i-hate-the-iphone)
+- [Latest iPhones (iPhone 17 and 18 series)](#latest-iphones-iphone-17-and-18-series-new-numbers-same-apple)
+- [iPhone 8](#apple-iphone-8-innovation-means-doing-the-same-thing-again)
+- [iPhone 7](#apple-iphone-7-my-frustrating-experience)
+- [iPhone 7 vs iPhone 8: my complaints side by side](#iphone-7-vs-iphone-8-my-complaints-side-by-side)
+- [What changed from iPhone 7 and 8 to the latest](#what-changed-from-iphone-7-and-8-to-the-latest-iphones)
+- [FAQ](#frequently-asked-questions)
 
 ## iOS vs Android: how it felt to me
 
