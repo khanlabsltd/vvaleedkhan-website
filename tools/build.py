@@ -152,7 +152,8 @@ def place_ads(body,top):
         if len(ps)>=12: pos.append((ps[int(len(ps)*0.65)],adbox(top,'inarticle','ad-in','in-article')))
         for at,h in sorted(pos,reverse=True): body=body[:at]+h+body[at:]
         return body
-    pos=[(hs[0],adbox(top,'inarticle','ad-in','in-article'))]
+    first=1 if len(hs)>=3 and body[hs[0]:hs[0]+40].startswith('<h2 id="in-this-') else 0  # keep the contents list above the first ad
+    pos=[(hs[first],adbox(top,'inarticle','ad-in','in-article'))]
     if len(hs)>=4: pos.append((hs[int(len(hs)*0.6)],adbox(top,'inarticle','ad-in','in-article')))
     for at,h in sorted(pos,reverse=True): body=body[:at]+h+body[at:]
     return body
