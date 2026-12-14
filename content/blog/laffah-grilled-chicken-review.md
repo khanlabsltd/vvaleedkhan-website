@@ -8,6 +8,11 @@ tags: [grilled, uae, reviews]
 date: 2025-04-15
 updated: 2026-12-04
 author: waleed-khan
+rating: 4
+review_of: "Laffah Grilled Chicken"
+review_type: Restaurant
+review_city: Sharjah
+review_country: AE
 image: "/assets/blog/laffah-grilled-chicken-review/grilled-chicken-served-with-potato-slices-garlic-sauce-pickl.webp"
 image_alt: "Grilled chicken served with potato slices, garlic sauce, pickles, and Arabic bread at Laffah restaurant in the UAE"
 draft: false

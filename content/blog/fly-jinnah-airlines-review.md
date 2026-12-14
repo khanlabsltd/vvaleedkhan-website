@@ -8,6 +8,9 @@ tags: []
 date: 2024-10-27
 updated: 2026-12-04
 author: waleed-khan
+rating: 4
+review_of: "Fly Jinnah"
+review_type: Airline
 image: ""
 image_alt: ""
 draft: false

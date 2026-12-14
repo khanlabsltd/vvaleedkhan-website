@@ -8,6 +8,11 @@ tags: [burgers, peshawar, reviews]
 date: 2020-06-19
 updated: 2026-12-04
 author: waleed-khan
+rating: 4
+review_of: "Chief Burgers"
+review_type: Restaurant
+review_city: Peshawar
+review_country: PK
 image: ""
 image_alt: ""
 draft: false

@@ -117,6 +117,10 @@ def bodyclass(path):
 def absimg(i):
     if not i: return BASE+'/assets/og/default.png'
     return BASE+i if i.startswith('/') else i
+def review_ld(p):
+    item={"@type":p.get('review_type','Organization'),"name":p['review_of']}
+    if p.get('review_city'): item["address"]={"@type":"PostalAddress","addressLocality":p['review_city'],"addressCountry":p.get('review_country','')}
+    return {"@type":"Review","name":p['title'],"datePublished":p['date'],"dateModified":p['updated'],"itemReviewed":item,"reviewRating":{"@type":"Rating","ratingValue":p['rating'],"bestRating":5,"worstRating":1},"author":{"@type":"Person","@id":BASE+"/#person","name":"Waleed Khan","url":BASE+"/about"},"mainEntityOfPage":BASE+p['url']}
 def lbl(t):
     return ' '.join(w.upper() if w in ('uae','gcc','pseb','id') else w.capitalize() for w in t.split('-'))
 def write(path,s):
@@ -242,6 +246,7 @@ def main():
         disc=''
         if p.get('sponsored'): disc='<p class="note">This post is sponsored.</p>'
         elif p.get('affiliate'): disc='<p class="note">This post contains affiliate links.</p>'
+        if p.get('rating'): disc='<p class="myrating"><strong>My rating:</strong> %s/5 <span>for %s</span></p>'%(('%g'%p['rating']),E_(p['review_of']))+disc
         art=crumbs([('/blog/','Blog'),('/blog/%s/'%p['topic'],TOPICS[p['topic']][0]),p['title']])
         art+='<div class="head"><p class="eyebrow">%s%s</p><h1>%s</h1><p class="byline"><span>Published <time datetime="%s">%s</time></span><span>Updated <time datetime="%s">%s</time></span><span>%d min read</span></p></div>'%(E_(TOPICS[p['topic']][0]),''.join(' <span class="sep">&middot;</span> <a href="/blog/tags/%s/">%s</a>'%(t,E_(lbl(t))) for t in p['tags']),nb(emph(p['title']) if p['topic']=='lifestyle' else E_(p['title'])),p['date'],fd(p['date']),p['updated'],fd(p['updated']),mins)
         body=place_ads(body,p['topic'])
@@ -249,6 +254,7 @@ def main():
         art+=adbox(p['topic'],'multiplex','ad-multi','multiplex')
         if related: art+='<section class="more"><h2>More in %s</h2>%s</section>'%(E_(TOPICS[p['topic']][0]),listing(related))
         ld=json.dumps({"@context":"https://schema.org","@graph":[{"@type":"Article","headline":p['title'],"description":p['description'],"datePublished":p['date'],"dateModified":p['updated'],"author":{"@type":"Person","@id":BASE+"/#person","name":"Waleed Khan","url":BASE+"/about","sameAs":SAMEAS},"mainEntityOfPage":BASE+p['url'],"image":absimg(p['image'])},
+          *([review_ld(p)] if p.get('rating') else []),
           {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i+1,"name":n,"item":BASE+u} for i,(u,n) in enumerate([('/blog/','Blog'),('/blog/%s/'%p['topic'],TOPICS[p['topic']][0]),(p['url'],p['title'])])]}]},ensure_ascii=False)
         page(p['url'],p['title'],p['description'],art,ogtype='article',image=absimg(p['image'] or ('/assets/og/%s.png'%p['slug'] if os.path.exists(os.path.join(ROOT,'public','assets','og',p['slug']+'.png')) else '')),ld='<script type="application/ld+json">%s</script>'%ld)
     chips='<ul class="chips">'+''.join('<li><a href="/blog/%s/">%s</a></li>'%(k,v[0]) for k,v in tl())+'<li><a href="/blog/reviews/">Reviews</a></li></ul>'

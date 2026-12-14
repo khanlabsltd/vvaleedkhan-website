@@ -8,6 +8,11 @@ tags: [pakistani, grilled, peshawar, reviews]
 date: 2025-03-02
 updated: 2026-11-18
 author: waleed-khan
+rating: 3.5
+review_of: "Nisar Charsi Tikka"
+review_type: Restaurant
+review_city: Peshawar
+review_country: PK
 image: ""
 image_alt: ""
 draft: false

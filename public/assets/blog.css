@@ -54,6 +54,8 @@ h2.sec:before,h2.sec:after{content:"";flex:1;height:1px;background:var(--line)}
 .post table{border-collapse:collapse;display:block;overflow-x:auto}.post td,.post th{border:1px solid var(--line);padding:6px 10px}
 .post blockquote{border-left:4px solid var(--accent);background:#f8f5ef;margin:0 0 20px;padding:14px 20px}
 .note{border:1px solid var(--line);background:#fff;padding:10px 14px;font-size:15px}
+.myrating{border:1px solid var(--line);border-left:4px solid #000;background:#fff;padding:10px 14px;font-size:16px;margin:0 0 20px}
+.myrating span{color:var(--g3);font-size:14px;margin-left:6px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px}
 .tag,.chips a{display:inline-block;border:1px solid var(--ink);border-radius:999px;padding:4px 14px;font:500 14px var(--display);text-decoration:none;background:none}
 .more-in,.blog .more-posts{margin-top:64px}

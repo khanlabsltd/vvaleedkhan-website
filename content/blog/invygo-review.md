@@ -8,6 +8,9 @@ tags: [uae]
 date: 2025-03-04
 updated: 2026-12-05
 author: waleed-khan
+rating: 4
+review_of: "Invygo"
+review_type: Organization
 image: "/assets/blog/invygo-review/mitsubishi-asx-hired-from-invygo.webp"
 image_alt: "Mitsubishi ASX hired from Invygo"
 draft: false
