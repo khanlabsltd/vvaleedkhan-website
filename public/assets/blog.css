@@ -57,6 +57,8 @@ h2.sec:before,h2.sec:after{content:"";flex:1;height:1px;background:var(--line)}
 .myrating{border:1px solid var(--line);border-left:4px solid #000;background:#fff;padding:10px 14px;font-size:16px;margin:0 0 20px}
 .myrating span{color:var(--g3);font-size:14px;margin-left:6px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px}
+.tags .tag{border:0;background:#0000000d;border-radius:6px;padding:4px 10px;font-size:13px;color:inherit}
+.tags .tag:hover{background:#0000001a}
 .tag,.chips a{display:inline-block;border:1px solid var(--ink);border-radius:999px;padding:4px 14px;font:500 14px var(--display);text-decoration:none;background:none}
 .more-in,.blog .more-posts{margin-top:64px}
 .blog section.more{margin-top:70px}
@@ -343,3 +345,7 @@ body.blog.topic-food-and-drink .subnav a{text-decoration:none;border:0;backgroun
  .blog .wrap#main::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:50%;transform:translateX(-50%);width:min(1400px,100vw);background:linear-gradient(90deg,#fff 0,var(--bg) 240px,var(--bg) calc(100% - 240px),#fff 100%)}
  .foot2{margin-top:0}
 }
+
+/* Labels, tags and breadcrumbs always use the sans-serif font */
+body.blog .eyebrow,body.blog .crumbs,body.blog .tag,body.blog .chips a,body.blog .k,body.blog .byline,body.blog .date,body.blog .more-posts a.t{font-family:'Space Grotesk',Arial,sans-serif!important}
+body.blog .head .eyebrow{letter-spacing:.14em}
