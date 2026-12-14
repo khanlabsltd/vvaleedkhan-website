@@ -1,12 +1,12 @@
 ---
-title: "How to Tell Your Address in the UAE (With Examples)"
-description: "How to give your address in the UAE, with examples. No postcodes here, so use your building, area, landmark and Makani number."
+title: "UAE Address and Postal Code: How to Write and Tell Your Address"
+description: "The UAE has no ZIP code. Here is how to write and tell your UAE address, with Makani, Onwani, a P.O. Box and copy-paste examples."
 slug: tell-your-address-in-uae
 type: guide
 topic: guides
 tags: [uae]
 date: 2025-03-19
-updated: 2026-12-05
+updated: 2026-12-14
 author: waleed-khan
 image: ""
 image_alt: ""
@@ -27,18 +27,19 @@ If you are new to the UAE, or ordering something online for the first time, the 
 
 ## In this guide
 
-- [Why UAE addresses feel different](#why)
-- [What to give, and when](#which)
-- [Makani numbers (Dubai)](#makani)
-- [Onwani (Abu Dhabi)](#onwani)
-- [Sharjah, Ajman and the other emirates](#sharjah)
-- [P.O. Box: how it works](#pobox)
-- [What to enter in a ZIP code field](#zip)
-- [Copy-paste address examples](#templates)
-- [Build your own address (free tool)](#builder)
-- [Tips for expats and new arrivals](#tips)
-- [Mistakes to avoid](#mistakes)
-- [FAQ](#faq)
+- [Why UAE addresses feel different](#why-do-uae-addresses-feel-different)
+- [What to give, and when](#what-address-details-should-i-give-and-when)
+- [Makani numbers (Dubai)](#what-is-a-makani-number-and-how-do-i-find-mine)
+- [Onwani (Abu Dhabi)](#what-is-onwani-in-abu-dhabi)
+- [Sharjah, Ajman and the other emirates](#how-do-i-give-my-address-in-sharjah-ajman-and-the-other-emirates)
+- [P.O. Box: how it works](#how-does-a-po-box-work-in-the-uae)
+- [What to enter in a ZIP code field](#what-do-i-enter-in-a-zip-code-field)
+- [How to find your address if you don't know it](#how-do-i-find-my-address-in-the-uae-if-i-dont-know-it)
+- [Copy-paste address examples](#what-do-uae-address-examples-look-like)
+- [Build your own address (free tool)](#can-i-build-my-uae-address-automatically-free-tool)
+- [Tips for expats and new arrivals](#what-tips-help-expats-and-new-arrivals)
+- [Mistakes to avoid](#what-mistakes-should-i-avoid)
+- [FAQ](#frequently-asked-questions)
 
 ## Why do UAE addresses feel different?
 
@@ -118,6 +119,18 @@ Many international websites will not let you continue without a ZIP or postal co
 3. **N/A**, or leave it blank if the field is optional
 
 Make sure the country is set to **United Arab Emirates** and the emirate is correct. The placeholder does not decide where your parcel goes. The courier uses your address and phone number. Do not use random postcodes you find online.
+
+## How do I find my address in the UAE if I don't know it?
+
+If you are asking "what is my address?" or "what is my location number?", use these in order:
+
+1. **Your tenancy contract or Ejari certificate.** It shows your building, unit and area as the authorities record them.
+2. **A recent utility bill.** Your electricity and water bill (for example DEWA in Dubai or SEWA in Sharjah) shows your service address.
+3. **Your Makani number.** In Dubai, search your building in the Makani app or on the Dubai Municipality Makani website to get the 10-digit number for your entrance.
+4. **A shared map pin.** Drop a pin in Google Maps or Apple Maps and share the link. Couriers and drivers can follow it straight to your door.
+5. **Your building's management or landlord.** They can confirm the exact building name, plot number and area name to use.
+
+Write the result in one fixed format and save it in your phone notes, so you can paste the same address every time.
 
 ## What do UAE address examples look like?
 

@@ -31,17 +31,17 @@ If you are flying between the UAE and Pakistan, Fly Jinnah is one of the airline
 
 ## In this guide
 
-- [Fly Jinnah routes from the UAE](#routes)
-- [Fare types: Basic, Value, Value Flex, Ultimate](#fares)
-- [Fare calculator: which fare is cheapest for you?](#calculator)
-- [Baggage rules and the cabin bag checker](#baggage)
-- [My flight: Sharjah to Islamabad](#my-flight)
-- [Is Fly Jinnah on time and safe to book?](#punctuality)
-- [Fly Jinnah vs other airlines on UAE to Pakistan routes](#compare)
-- [Pros, cons and who it suits](#verdict)
-- [Mistakes to avoid](#mistakes)
-- [FAQ](#faq)
-- [Share your flight](#comment)
+- [Fly Jinnah routes from the UAE](#fly-jinnah-routes-from-the-uae)
+- [Fare types: Basic, Value, Value Flex, Ultimate](#fare-types-basic-value-value-flex-ultimate)
+- [Fare calculator: which fare is cheapest for you?](#fare-calculator-which-fare-is-cheapest-for-you)
+- [Baggage rules and the cabin bag checker](#baggage-rules-and-the-cabin-bag-checker)
+- [My flight: Sharjah to Islamabad](#my-flight-sharjah-to-islamabad)
+- [Is Fly Jinnah on time and safe to book?](#is-fly-jinnah-on-time-and-safe-to-book)
+- [Fly Jinnah vs other airlines on UAE to Pakistan routes](#fly-jinnah-vs-other-airlines-on-uae-to-pakistan-routes)
+- [Pros, cons and who it suits](#pros-cons-and-who-it-suits)
+- [Mistakes to avoid](#mistakes-to-avoid)
+- [FAQ](#frequently-asked-questions)
+- [Share your flight](#share-your-flight)
 
 ## Fly Jinnah routes from the UAE
 

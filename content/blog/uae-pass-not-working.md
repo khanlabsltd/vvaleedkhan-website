@@ -29,14 +29,14 @@ A missing one-time password (OTP) is one of the most common reasons UAE PASS log
 
 ## In this guide
 
-- [OTP not arriving at all](#otp-not-arriving)
-- [Wrong or outdated mobile number](#wrong-number)
-- [Outdated app version](#app-version)
-- [Network or SIM problem](#network-sim)
-- [Account locked or too many attempts](#account-locked)
-- [Other UAE PASS problems](#other-problems)
-- [How to contact UAE PASS support](#support)
-- [FAQ](#faq)
+- [OTP not arriving at all](#otp-not-arriving-at-all)
+- [Wrong or outdated mobile number](#wrong-or-outdated-mobile-number)
+- [Outdated app version](#outdated-app-version)
+- [Network or SIM problem](#network-or-sim-problem)
+- [Account locked or too many attempts](#account-locked-or-too-many-attempts)
+- [Other UAE PASS problems](#other-uae-pass-problems)
+- [How to contact UAE PASS support](#how-to-contact-uae-pass-support)
+- [FAQ](#frequently-asked-questions)
 
 ## OTP not arriving at all
 
