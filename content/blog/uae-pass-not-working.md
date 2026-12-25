@@ -23,6 +23,8 @@ If you can't receive the UAE PASS OTP, wait two minutes, check your email as wel
 
 Still nothing? Call the UAE PASS helpline on **600 561 111**. It is open 24 hours a day, 7 days a week.
 
+<!-- answer-end -->
+
 A missing one-time password (OTP) is one of the most common reasons UAE PASS login fails. This guide covers the five usual causes, with a short numbered fix for each, so you can get back into the app and the government service you need.
 
 *Last updated: December 2026. Checked against the ICP UAE PASS page and the official UAE PASS app-store listing.*

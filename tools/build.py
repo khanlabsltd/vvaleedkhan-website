@@ -87,6 +87,31 @@ def fontlink(top):
     fam=list(dict.fromkeys(fam))
     return '<link href="https://fonts.googleapis.com/css2?'+'&family='.join(['family='+fam[0]]+fam[1:])+'&display=swap" rel="stylesheet">'
 import re as _re
+
+ANS_H='<p><strong>The short answer</strong></p>'
+ANS_BLK=_re.compile(r'\s*(<p>.*?</p>|<ol>.*?</ol>|<ul>.*?</ul>|<!-- answer-end -->)',_re.S)
+def answer_card(body):
+    """Wrap the 'The short answer' block in a styled card (text stays real HTML)."""
+    i=body.find(ANS_H)
+    if i<0: return body
+    pos=i+len(ANS_H); blocks=[]; marker='<!-- answer-end -->'
+    nxt=body.find('## ',pos); nxt=body.find('<h2',pos) if body.find('<h2',pos)>=0 else len(body)
+    explicit=body.find(marker,pos,nxt)>=0
+    while True:
+        m=ANS_BLK.match(body,pos)
+        if not m: break
+        b=m.group(1)
+        if b==marker: pos=m.end(); break
+        if not explicit and blocks:
+            if not (b.startswith('<p><strong>') or b.startswith('<ol>') or b.startswith('<ul>')): break
+        blocks.append(b); pos=m.end()
+    def tag(b):
+        m=_re.match(r'<p><strong>(.*?)</strong>',b,_re.S)
+        if not m: return b
+        return b.replace('<p>','<p class="%s">'%('f' if m.group(1).rstrip().endswith(':') else 'st'),1)
+    inner=''.join(tag(b) for b in blocks)
+    return body[:i]+'<div class="answer"><p class="answer-k"><strong>The short answer</strong></p>'+inner+'</div>'+body[pos:]
+
 def nb(t): return _re.sub(r'(\d{2,4}[-\u2013]\d{2,4})',r'<span class="nw">\1</span>',t)
 def navhtml(path):
     parts=[x for x in path.strip('/').split('/')]
@@ -241,7 +266,7 @@ def main():
     md=markdown.Markdown(extensions=['extra','toc','sane_lists'])
     for p in posts:
         if p.get('html'): body=p['body']; words=len(re.findall(r'\w+',re.sub(r'<[^>]+>',' ',body)))
-        else: md.reset(); body=md.convert(p['body']); words=len(re.findall(r'\w+',p['body'])); mins=max(1,round(words/220))
+        else: md.reset(); body=answer_card(md.convert(p['body'])); words=len(re.findall(r'\w+',p['body'])); mins=max(1,round(words/220))
         related=[q for q in posts if q is not p and q['topic']==p['topic']][:3]
         tg=''.join('<a class="tag" href="/blog/tags/%s/">%s</a>'%(t,E_(lbl(t))) for t in p['tags'])
         disc=''
