@@ -1,12 +1,12 @@
 ---
-title: "UAE Address and Postal Code: How to Write and Tell Your Address"
-description: "The UAE has no ZIP code. Here is how to write and tell your UAE address, with Makani, Onwani, a P.O. Box and copy-paste examples."
+title: "UAE Postal Code and Address: How to Write Yours (2026)"
+description: "Does the UAE have a postal code? No national ZIP code. How to write your UAE address with Makani, Onwani or a P.O. Box, plus copy-paste examples."
 slug: tell-your-address-in-uae
 type: guide
 topic: guides
 tags: [uae]
 date: 2025-03-19
-updated: 2026-12-14
+updated: 2026-12-25
 author: waleed-khan
 image: ""
 image_alt: ""
@@ -27,6 +27,7 @@ If you are new to the UAE, or ordering something online for the first time, the 
 
 ## In this guide
 
+- [UAE postal code by emirate](#is-there-a-postal-code-in-dubai-abu-dhabi-and-sharjah)
 - [Why UAE addresses feel different](#why-do-uae-addresses-feel-different)
 - [What to give, and when](#what-address-details-should-i-give-and-when)
 - [Makani numbers (Dubai)](#what-is-a-makani-number-and-how-do-i-find-mine)
@@ -40,6 +41,17 @@ If you are new to the UAE, or ordering something online for the first time, the 
 - [Tips for expats and new arrivals](#what-tips-help-expats-and-new-arrivals)
 - [Mistakes to avoid](#what-mistakes-should-i-avoid)
 - [FAQ](#frequently-asked-questions)
+
+## Is there a postal code in Dubai, Abu Dhabi and Sharjah?
+
+| Emirate | Postal code? | What to use instead |
+| --- | --- | --- |
+| **Dubai** | No | Makani number (10 digits), building name, flat number, area |
+| **Abu Dhabi** | No national code. Your Onwani address card may show one. | Onwani address or QR link |
+| **Sharjah** | A postal code system was announced in 2017. I could not confirm that couriers use it. | Building name, area, landmark, pin, P.O. Box for letters |
+| **Ajman and the rest** | No national code | Building details, landmark, pin, P.O. Box |
+
+For any online form that insists on a code, enter **00000**. The details are in the sections below.
 
 ## Why do UAE addresses feel different?
 
@@ -269,6 +281,10 @@ Not a national one. The UAE has no ZIP or postal code system for the whole count
 
 Enter 00000 (or 000000 for six-digit fields). If the site rejects it, try 99999, N/A or leave the field blank. In Abu Dhabi you can use the code on your Onwani address card if it shows one. The placeholder does not change where your parcel is delivered, because the courier uses your address and phone number. Do not use made-up area postcodes from the internet.
 
+### Is a Makani number the same as a postal code?
+
+No. A Makani number is a 10-digit code that identifies one building entrance in Dubai. It works like a precise digital address, but it is not a postal code, and most international forms will not accept it in a ZIP field. Put it in the address line or the delivery notes instead.
+
 ### What is a Makani number?
 
 A Makani number is a 10-digit code from Dubai Municipality that identifies a building entrance. It helps couriers, visitors and emergency services find you. It is Dubai's system, and Ajman's government addressing service also lists it.
@@ -313,3 +329,4 @@ Which emirate do you live in, and how do you give your address when someone asks
 - [How to Pay Salik, Fines and Utility Bills Online in the UAE](https://vvaleedkhan.com/blog/guides/pay-salik-fines-and-bills-online/)
 - [Sharjah vs Dubai vs Ajman: Where Should You Live? A Cost Breakdown](https://vvaleedkhan.com/blog/lifestyle/sharjah-vs-dubai-vs-ajman-cost-of-living/)
 - [UAE PASS Guide: How to Set Up the App and What It's Used For](https://vvaleedkhan.com/blog/guides/uae-pass-guide/)
+- [Essential Apps for Dubai](https://vvaleedkhan.com/blog/technology/essential-apps-for-dubai/)
