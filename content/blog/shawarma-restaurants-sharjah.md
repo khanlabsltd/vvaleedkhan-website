@@ -6,7 +6,7 @@ type: roundup
 topic: food-and-drink
 tags: [shawarma, sharjah, uae]
 date: 2025-03-02
-updated: 2026-12-04
+updated: 2026-12-25
 author: waleed-khan
 image: "/assets/blog/shawarma-restaurants-sharjah/farouj-fawaz-chicken-shawarma-platter-sharjah.webp"
 image_alt: "Chicken shawarma platter from Farouj Fawaz in Sharjah, with sliced wraps, potato slices, coleslaw and a spicy orange sauce"
@@ -19,11 +19,11 @@ redirect_from:
 
 **The short answer**
 
-My favourite shawarma in Sharjah is Farouj Fawaz in Al Majaz. If you want more places to try, head to Laffah Cafeteria for a spicy chicken shawarma, Aroos Damascus for a sit-down plate, Al Mallah for a quick late-night wrap, or Al Arz Automatic Bakery if you are in Al Nahda.
+My favourite shawarma in Sharjah is Farouj Fawaz in Al Majaz. If you want more places to try, head to Laffah Cafeteria for a spicy chicken shawarma, Aroos Damascus for a sit-down plate, Al Mallah for a quick late-night wrap, or Al Arz Automatic Bakery if you are in Al Nahda, or Amir Al Sham for shawarma and grills cut fresh from the spit.
 
-Shawarma is the street food you will find across the Arab world, and Sharjah does it better than most places. This guide is for anyone who wants a good shawarma without guessing. By the end you will know my favourite, four other spots worth the trip, where each one is and how to pick between them.
+Shawarma is the street food you will find across the Arab world, and Sharjah does it better than most places. This guide is for anyone who wants a good shawarma without guessing. By the end you will know my favourite, five other spots worth the trip, where each one is and how to pick between them.
 
-*Last updated: November 2026.*
+*Last updated: December 2026.*
 
 ## In this guide
 
@@ -34,6 +34,7 @@ Shawarma is the street food you will find across the Arab world, and Sharjah doe
 - [Aroos Damascus](#aroos-damascus)
 - [Al Mallah](#al-mallah)
 - [Al Arz Automatic Bakery](#al-arz-automatic-bakery)
+- [Amir Al Sham Restaurant and Grills](#amir-al-sham-restaurant-and-grills)
 - [How to choose](#how-to-choose)
 - [Mistakes to avoid](#mistakes-to-avoid)
 - [FAQ](#frequently-asked-questions)
@@ -47,6 +48,7 @@ Shawarma is the street food you will find across the Arab world, and Sharjah doe
 | Aroos Damascus | Al Soor, near King Faisal Mosque | Mid-range | Sit-down Levantine shawarma plates, outdoor seating |
 | Al Mallah | Al Majaz, beside Ansari Exchange | From about AED 8 | A quick chicken shawarma, any time of day |
 | Al Arz Automatic Bakery | Al Nahda, Al Ittihad Road | Ask at the counter | Beef or chicken wraps with Lebanese baked goods |
+| Amir Al Sham Restaurant and Grills | Sharjah ([map](https://www.google.com/maps/place/%D9%85%D8%B7%D8%B9%D9%85+%D9%88%D9%85%D8%B4%D8%A7%D9%88%D9%8A+%D8%A3%D9%85%D9%8A%D8%B1+%D8%A7%D9%84%D8%B4%D8%A7%D9%85+Amir+Al+sham/@25.3222138,55.3865008,147m/data=!3m1!1e3!4m6!3m5!1s0x3e5f5b0039624a43:0x3003ddc9cf7a8332!8m2!3d25.3218165!4d55.3857941!16s%2Fg%2F11s5k5hgj7)) | Simple chicken shawarma with mayo and sauce, saj shawarma |
 
 Menus change, so confirm the price when you order.
 
@@ -82,12 +84,23 @@ Al Mallah is a long-running name, with a branch in Al Majaz on Al Wahda Street, 
 
 Al Arz is in Al Nahda, in the Damas Building on Al Ittihad Road. It is known for juicy beef and chicken shawarma wraps, along with Lebanese baked goods. It is the easy choice when you are already in Al Nahda and do not want to cross the city to Al Majaz.
 
+## Amir Al Sham Restaurant and Grills
+
+Amir Al Sham (أمير الشام) is a restaurant and grills in Sharjah, and it is the newest addition to this guide. The shawarma is cut fresh from the vertical spit as you order, which you can watch from the counter, then wrapped in flatbread.
+
+I ordered their chicken shawarma and it was good. It is a simple wrap with chicken, mayo and sauce, without much salad or vegetables, so it suits you if you like it that way. My pick here is the saj shawarma, which comes in thin saj bread. The prices are good too.
+
+![Shawarma spit and a freshly rolled wrap at Amir Al Sham Restaurant and Grills in Sharjah](/assets/blog/shawarma-restaurants-sharjah/shawarma-spit-and-wrap-at-amir-al-sham-restaurant-sharjah.webp)
+
+[Find Amir Al Sham on Google Maps](https://www.google.com/maps/place/%D9%85%D8%B7%D8%B9%D9%85+%D9%88%D9%85%D8%B4%D8%A7%D9%88%D9%8A+%D8%A3%D9%85%D9%8A%D8%B1+%D8%A7%D9%84%D8%B4%D8%A7%D9%85+Amir+Al+sham/@25.3222138,55.3865008,147m/data=!3m1!1e3!4m6!3m5!1s0x3e5f5b0039624a43:0x3003ddc9cf7a8332!8m2!3d25.3218165!4d55.3857941!16s%2Fg%2F11s5k5hgj7) for the exact location, opening hours and current menu, since these can change.
+
 ## How to choose
 
 - **Want my pick:** Farouj Fawaz in Al Majaz.
 - **Want a sit-down meal with a plate and salad:** Aroos Damascus.
 - **Want a quick, budget stop late at night:** Laffah or Al Mallah.
 - **Staying in Al Nahda:** Al Arz Automatic Bakery.
+- **Want shawarma and grills from a restaurant:** Amir Al Sham.
 
 If you are not sure how to reach Al Majaz or Al Nahda, see [How to get around Sharjah: A Traveller's Guide](https://vvaleedkhan.com/blog/travel/getting-around-sharjah/). For something cold to go with your meal, try [My Favourite Sugarcane Juice Spots in Sharjah: Golden Sugar Cane Juices, Qasabsab & More…](https://vvaleedkhan.com/blog/food-and-drink/sugarcane-juice-spots-sharjah/)
 
