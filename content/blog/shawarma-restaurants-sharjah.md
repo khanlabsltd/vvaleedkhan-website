@@ -8,8 +8,8 @@ tags: [shawarma, sharjah, uae]
 date: 2025-03-02
 updated: 2026-12-04
 author: waleed-khan
-image: ""
-image_alt: ""
+image: "/assets/blog/shawarma-restaurants-sharjah/farouj-fawaz-chicken-shawarma-platter-sharjah.webp"
+image_alt: "Chicken shawarma platter from Farouj Fawaz in Sharjah, with sliced wraps, potato slices, coleslaw and a spicy orange sauce"
 draft: false
 sponsored: false
 affiliate: false
@@ -57,6 +57,8 @@ Shawarma is meat, traditionally lamb or mutton but more often chicken today, cut
 ## Farouj Fawaz: my favourite shawarma in Sharjah
 
 Farouj Fawaz is number one on my list of Sharjah shawarma spots. You will find it in Al Majaz, opposite Al Majaz Park on Jamal Abdul Nasser Street.
+
+![Chicken shawarma platter from Farouj Fawaz in Sharjah, with sliced wraps, potato slices, coleslaw and a spicy orange sauce](/assets/blog/shawarma-restaurants-sharjah/farouj-fawaz-chicken-shawarma-platter-sharjah.webp)
 
 The shawarma is Syrian in style, with chicken and beef on the menu, and the kitchen also does grills such as kebabs and mixed grills. Prices are reasonable, the staff are friendly and there is parking nearby. A full meal for two comes to about AED 100, so it works for a proper sit-down dinner as well as a quick sandwich.
 
