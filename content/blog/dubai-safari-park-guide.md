@@ -218,7 +218,7 @@ Take the Dubai Metro to Centrepoint station, then board bus F10, which goes to t
 
 ## Best time to visit
 
-Go on a weekday morning in the cooler months, from late October to March, if you can. Weekends, public holidays and school breaks are likely to be busier, and the first week after reopening had a full programme of family activities, so expect crowds then. Arriving at 9:00 AM gives you the coolest temperatures and the most active animals, and you can leave after the late-afternoon shows. After the park, the [7 Places in Dubai That Feel Like Europe](https://vvaleedkhan.com/blog/travel/places-like-europe-in-dubai/) are a good follow-up for another day.
+Go on a weekday morning in the cooler months, from late October to March, if you can. Weekends, public holidays and school breaks are likely to be busier, and the first week after reopening had a full programme of family activities, so expect crowds then. Arriving at 9:00 AM gives you the coolest temperatures and the most active animals, and you can leave after the late-afternoon shows. After the park, the [8 Places in Dubai That Feel Like Europe](https://vvaleedkhan.com/blog/travel/places-like-europe-in-dubai/) are a good follow-up for another day.
 
 ## Mistakes to avoid
 
@@ -285,6 +285,6 @@ Have you been to Dubai Safari Park? Tell me in the comments which zone or show y
 ## Related posts
 
 - [Dubai Travel Guide: Beyond Sun, Sand, and Skyscrapers](https://vvaleedkhan.com/blog/travel/dubai-travel-guide/)
-- [7 Places in Dubai That Feel Like Europe](https://vvaleedkhan.com/blog/travel/places-like-europe-in-dubai/)
+- [8 Places in Dubai That Feel Like Europe](https://vvaleedkhan.com/blog/travel/places-like-europe-in-dubai/)
 - [Sun, Sand, and Skyscrapers: A Guide to Dubai Beaches](https://vvaleedkhan.com/blog/travel/dubai-beaches-guide/)
 - [Dubai: Essential Apps That Made My Life Easier in the Emirate](https://vvaleedkhan.com/blog/technology/essential-apps-for-dubai/)
