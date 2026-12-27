@@ -26,7 +26,8 @@ Here are seven places in Dubai that feel like Europe, with the practical details
 
 - **Best for cobbled streets and a "hidden village" feel:** [The Outlet Village](#1-the-outlet-village)
 - **Best for Italian architecture:** [Mercato Shopping Mall](#2-mercato-shopping-mall)
-- **Best for a sea view:** [Port de La Mer](#5-port-de-la-mer)
+- **Best for a European city-centre feel:** [City Walk](#4-city-walk)
+- **Best for a sea view:** [Port de La Mer](#6-port-de-la-mer)
 - **Best for a French-village look:** [Riverland Dubai](#7-riverland-dubai)
 
 ## 1. The Outlet Village
@@ -41,17 +42,17 @@ Mercato is on Jumeirah Beach Road in Jumeirah 1. It is built like a colourful Me
 
 Century Village in Al Garhoud looks like a small European town, with cobblestone streets, old-fashioned street lamps and ornate fountains. The restaurants draw on Irish, German, Italian and Portuguese cooking, which adds to the feel. It is nicest in the evening, once the lights come on.
 
-## 4. Vincitore Boulevard, Arjan
+## 4. City Walk
+
+City Walk is a deliberate copy of a chic European city centre, with cobbled streets, red telephone booths, murals and al fresco restaurants and cafés. It sits off Safa Road, near the Dubai Mall interchange. Parking is free for the first hour and then costs Dh5 per hour or part of an hour (as reported by Khaleej Times in July 2026).
+
+## 5. Vincitore Boulevard, Arjan
 
 Vincitore Boulevard is in Arjan, next to Dubai Miracle Garden. The shopping promenade has European-style designs with Victorian motifs, stone-paved paths and an open-air courtyard, which makes it a nice place for a slow walk and some photos.
 
-## 5. Port de La Mer
+## 6. Port de La Mer
 
 Port de La Mer is in Jumeirah 1, next to La Mer. A rectangular marina sits inside a walkable promenade, and several of the buildings are inspired by Italian and Mediterranean design, which gives it a Riviera feel. J1 Beach is a few minutes’ walk away. It’s a great spot for a sunset walk by the water.
-
-## 6. The Courtyard, Al Quoz
-
-The Courtyard is on Sheikh Zayed Road in Al Quoz Industrial Area 1, and it is open daily from 8 AM to 7 PM, though each business sets its own hours. It is a green courtyard with a small gallery, a theatre, studios, a bistro and a coffee shop. It has a European arts-quarter feel rather than a European look, so it suits a calm, creative afternoon.
 
 ## 7. Riverland Dubai
 
@@ -68,7 +69,7 @@ Riverland, at Dubai Parks and Resorts, has a French Village zone that resembles 
 
 ### What is the best place in Dubai that feels like Europe?
 
-For Italian architecture, try the Outlet Village or Mercato. For a sea view, go to Port de La Mer. For an evening walk on cobbled streets, try Century Village.
+For Italian architecture, try the Outlet Village or Mercato. For a sea view, go to Port de La Mer. For an evening walk on cobbled streets, try Century Village or City Walk.
 
 ### Which places in Dubai look like a European village?
 
