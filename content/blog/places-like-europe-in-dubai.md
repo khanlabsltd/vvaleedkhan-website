@@ -8,8 +8,8 @@ tags: []
 date: 2025-03-02
 updated: 2026-12-27
 author: waleed-khan
-image: ""
-image_alt: ""
+image: "/assets/blog/places-like-europe-in-dubai/mercato-mall-dubai-glass-roof-and-sign.webp"
+image_alt: "Mercato Mall in Dubai with its glass roof, Italian-style facades and the Mercato sign"
 draft: false
 sponsored: false
 affiliate: false
@@ -17,6 +17,8 @@ redirect_from:
   - /2025/03/10-free-places-in-dubai-to-make-you.html
   - /blog/travel/free-places-in-dubai/
 ---
+
+![Mercato Mall in Dubai with its glass roof, Italian-style facades and the Mercato sign](/assets/blog/places-like-europe-in-dubai/mercato-mall-dubai-glass-roof-and-sign.webp)
 
 The places in Dubai that feel most like Europe are The Outlet Village (an Italian hill town), Mercato Mall (a Mediterranean marketplace), Century Village (cobbled streets and fountains), City Walk (a European city centre), Vincitore Boulevard (Victorian-style promenade), Port de La Mer (a marina in Riviera style), The Courtyard (a European arts quarter feel) and Riverland’s French Village. All eight are covered below with the practical details.
 
@@ -42,6 +44,8 @@ The Outlet Village near Jebel Ali is built to look like an old Italian town, wit
 **In short:** a Mediterranean marketplace on Jumeirah Beach Road.
 
 Mercato is in Jumeirah 1. It is built like a colourful Mediterranean marketplace, in a style inspired by the Italian Renaissance, with pastel colours, arches and painted ceilings. It is usually open from 10 AM to 10 PM, but hours differ by outlet, so check before you go.
+
+![Looking down into the Mercato Mall atrium from a wrought-iron balcony, with pastel Italian-style buildings and a glass roof](/assets/blog/places-like-europe-in-dubai/mercato-mall-dubai-atrium-balcony.webp)
 
 ## 3. Century Village, Al Garhoud
 
