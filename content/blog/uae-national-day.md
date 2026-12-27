@@ -70,7 +70,7 @@ The venues below were free or open to the public in 2025. Organisers often repea
 - **Official ceremony screening.** In 2025 you could watch it at Al Khawaneej, Global Village and Dubai Festival City Mall.
 - **Waterfront fireworks.** In 2025, fireworks were reported at places such as Dubai Festival City Mall, Souk Al Seef, Bluewaters, The Beach JBR and Hatta, and a parade at City Walk on 1 December.
 
-For free places in Dubai beyond the holiday programme, see [10 Free Places in Dubai To Make You Feel Like You're in Europe](https://vvaleedkhan.com/blog/travel/free-places-in-dubai/).
+For more places to visit in Dubai beyond the holiday programme, see [10 Places in Dubai That Feel Like Europe](https://vvaleedkhan.com/blog/travel/places-like-europe-in-dubai/).
 
 ### Abu Dhabi and Al Ain
 
@@ -140,4 +140,4 @@ Which emirate are you celebrating in, and which event are you planning to visit?
 - [Al Layyah Canal Sharjah: Timings, Parking & Visit Tips](https://vvaleedkhan.com/blog/travel/al-layyah-canal-sharjah/)
 - [How to get around Sharjah: A Traveller's Guide](https://vvaleedkhan.com/blog/travel/getting-around-sharjah/)
 - [Top Places to Visit in Al Ain — The Garden City of the UAE](https://vvaleedkhan.com/blog/travel/places-to-visit-in-al-ain/)
-- [10 Free Places in Dubai To Make You Feel Like You're in Europe](https://vvaleedkhan.com/blog/travel/free-places-in-dubai/)
+- [10 Places in Dubai That Feel Like Europe](https://vvaleedkhan.com/blog/travel/places-like-europe-in-dubai/)

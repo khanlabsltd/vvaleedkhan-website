@@ -1,7 +1,7 @@
 ---
 title: "10 Places in Dubai That Feel Like Europe (2026 Guide)"
 description: "Looking for places like Europe in Dubai? 10 spots with cobbled streets, piazzas and marinas, with hours, parking and the best time to go."
-slug: free-places-in-dubai
+slug: places-like-europe-in-dubai
 type: roundup
 topic: travel
 tags: []
@@ -15,6 +15,7 @@ sponsored: false
 affiliate: false
 redirect_from:
   - /2025/03/10-free-places-in-dubai-to-make-you.html
+  - /blog/travel/free-places-in-dubai/
 ---
 
 If you’re like me and sometimes dream of escaping to Europe but can’t always hop on a plane, Dubai has more than a few places like Europe. Cobbled lanes, Italian-style piazzas and Mediterranean marinas are all here, a short drive from wherever you are in the city.
