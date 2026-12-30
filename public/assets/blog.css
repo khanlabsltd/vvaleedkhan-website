@@ -129,7 +129,7 @@ body.blog.topic-food-and-drink .k::before{content:"\2022  "}
 body.blog.topic-technology{--bg:#f8faff;--display:'JetBrains Mono',monospace;--line:#dbe3fb;--hl:#d6e0ff;--accent:#3b5bdb}
 body.blog.topic-technology h1,body.blog.topic-technology h2,body.blog.topic-technology h3{font-family:'Space Grotesk',sans-serif;font-weight:700;letter-spacing:-.03em}
 body.blog.topic-technology .menu a,body.blog.topic-technology .tagline,body.blog.topic-technology .subnav,body.blog.topic-technology .byline,body.blog.topic-technology .k,body.blog.topic-technology .date{font-family:'JetBrains Mono',monospace;letter-spacing:.06em}
-body.blog.topic-technology .subnav{background:#eaf0ff;background-image:linear-gradient(#cdd8fb 1px,transparent 1px),linear-gradient(90deg,#cdd8fb 1px,transparent 1px);background-size:18px 18px}
+body.blog.topic-technology .subnav{background:#eaf0ff}
 body.blog.topic-technology .card{border:1px solid #c4d1fa;border-radius:10px;padding:12px;background:#fff}
 body.blog.topic-technology .card .media{border-radius:6px}
 body.blog.topic-technology .k::before{content:"> "}
@@ -139,7 +139,7 @@ body.blog.topic-technology .sponsor{border-style:solid;border-radius:10px}
 body.blog.topic-guides{--bg:#f9fbfd;--display:'IBM Plex Sans',Arial,sans-serif;--body:'IBM Plex Serif',Georgia,serif;--line:#d7e3ec;--hl:#cfe6f3;--accent:#1d5f82}
 body.blog.topic-guides{font-family:'IBM Plex Serif',Georgia,serif}
 body.blog.topic-guides h1,body.blog.topic-guides h2,body.blog.topic-guides h3{font-family:'IBM Plex Sans',Arial,sans-serif;font-weight:700;letter-spacing:-.01em}
-body.blog.topic-guides .subnav{background:#e8f1f7;background-image:repeating-linear-gradient(#e8f1f7 0 15px,#c9dbe8 15px 16px)}
+body.blog.topic-guides .subnav{background:#e8f1f7}
 body.blog.topic-guides .card{border-left:5px solid #1d5f82;padding-left:14px;background:#fff}
 body.blog.topic-guides .k::before{content:"\2713  "}
 
@@ -166,7 +166,7 @@ body.blog.topic-business .k::before{content:"\25A0  "}
 /* Culture */
 body.blog.topic-culture{--bg:#fdf8f3;--display:'DM Serif Display',Georgia,serif;--line:#ecd9c6;--hl:#f5d9c0;--accent:#a8431f}
 body.blog.topic-culture h1,body.blog.topic-culture h2,body.blog.topic-culture h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400}
-body.blog.topic-culture .subnav{background:repeating-linear-gradient(45deg,#f3e3d3 0 10px,#f9efe5 10px 20px)}
+body.blog.topic-culture .subnav{background:#f6ebde}
 /* Health and fitness */
 body.blog.topic-health-and-fitness{--bg:#f6fcfb;--display:'Nunito Sans',Arial,sans-serif;--line:#d3ebe6;--hl:#c8f1e6;--accent:#0d8a76}
 body.blog.topic-health-and-fitness h1,body.blog.topic-health-and-fitness h2,body.blog.topic-health-and-fitness h3{font-family:'Nunito Sans',Arial,sans-serif;font-weight:800;letter-spacing:-.02em}
@@ -420,3 +420,6 @@ body.topic-lifestyle .answer-k:before,body.topic-culture .answer-k:before,body.t
  body.topic-lifestyle .answer{padding:20px 20px 8px}
 }
 body.topic-travel .answer{overflow:visible}body.topic-travel .answer .answer-k{border-radius:13px 13px 0 0}
+
+/* End-of-post sources and news reports: smaller text */
+.post .sources,.post .sources p,.post .sources li{font-size:13px;line-height:1.5;color:#444}.post .sources h2{font-size:15px;margin:40px 0 8px;letter-spacing:.08em;text-transform:uppercase}.post .sources ul{padding-left:18px;margin:6px 0 14px}.post .sources li{margin:0 0 4px}

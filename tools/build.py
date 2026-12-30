@@ -90,6 +90,13 @@ import re as _re
 
 ANS_H='<p><strong>The short answer</strong></p>'
 ANS_BLK=_re.compile(r'\s*(<p>.*?</p>|<ol>.*?</ol>|<ul>.*?</ul>|<!-- answer-end -->)',_re.S)
+def smallsrc(h):
+    """Wrap the end-of-post Sources section (up to the next h2) in div.sources so it renders smaller."""
+    m=re.search(r'<h2[^>]*>\s*(?:Sources?|References|News reports?)\s*</h2>',h,re.I)
+    if not m: return h
+    n=re.search(r'<h2[\s>]',h[m.end():])
+    e=m.end()+n.start() if n else len(h)
+    return h[:m.start()]+'<div class="sources">'+h[m.start():e]+'</div>'+h[e:]
 def answer_card(body):
     """Wrap the 'The short answer' block in a styled card (text stays real HTML)."""
     i=body.find(ANS_H)
@@ -266,7 +273,7 @@ def main():
     md=markdown.Markdown(extensions=['extra','toc','sane_lists'])
     for p in posts:
         if p.get('html'): body=p['body']; words=len(re.findall(r'\w+',re.sub(r'<[^>]+>',' ',body)))
-        else: md.reset(); body=answer_card(md.convert(p['body'])); words=len(re.findall(r'\w+',p['body'])); mins=max(1,round(words/220))
+        else: md.reset(); body=smallsrc(answer_card(md.convert(p['body']))); words=len(re.findall(r'\w+',p['body'])); mins=max(1,round(words/220))
         related=[q for q in posts if q is not p and q['topic']==p['topic']][:3]
         tg=''.join('<a class="tag" href="/blog/tags/%s/">%s</a>'%(t,E_(lbl(t))) for t in p['tags'])
         disc=''
