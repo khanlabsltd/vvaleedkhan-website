@@ -6,7 +6,7 @@ type: guide
 topic: guides
 tags: [uae]
 date: 2026-11-03
-updated: 2026-12-01
+updated: 2026-12-30
 author: waleed-khan
 image: ""
 image_alt: ""
@@ -21,6 +21,8 @@ redirect_from:
 
 If you can't receive the UAE PASS OTP, wait two minutes, check your email as well as your SMS, then confirm the mobile number on your account, update the app and try again on a different network.
 
+Not in the UAE right now, for example in Pakistan or India? The code goes to the number and email on your account, so a foreign SIM will not receive it. Jump to [OTP not received outside the UAE](#otp-not-received-outside-the-uae).
+
 Still nothing? Call the UAE PASS helpline on **600 561 111**. It is open 24 hours a day, 7 days a week.
 
 <!-- answer-end -->
@@ -32,10 +34,12 @@ A missing one-time password (OTP) is one of the most common reasons UAE PASS log
 ## In this guide
 
 - [OTP not arriving at all](#otp-not-arriving-at-all)
+- [OTP not received outside the UAE](#otp-not-received-outside-the-uae)
 - [Wrong or outdated mobile number](#wrong-or-outdated-mobile-number)
 - [Outdated app version](#outdated-app-version)
 - [Network or SIM problem](#network-or-sim-problem)
 - [Account locked or too many attempts](#account-locked-or-too-many-attempts)
+- ["Something went wrong" and verification errors](#something-went-wrong-and-verification-errors)
 - [Other UAE PASS problems](#other-uae-pass-problems)
 - [How to contact UAE PASS support](#how-to-contact-uae-pass-support)
 - [FAQ](#frequently-asked-questions)
@@ -49,6 +53,18 @@ UAE PASS uses one-time codes to confirm who you are. During registration, ICP sa
 3. **Check your phone.** Make sure you have signal, your inbox is not full and messages from unknown senders are not blocked.
 4. **Request one new code.** Use only the newest code. Older ones may stop working.
 5. **Try the other login route.** If the app offers confirmation inside the app instead of a code, use that, or the reverse.
+
+## OTP not received outside the UAE
+
+This is the most common question from readers in Pakistan, India, Sri Lanka and other countries. UAE PASS sends codes to the mobile number and email saved on your account. If that number is a UAE SIM you left behind, an expired line or a number that no longer takes international SMS, the text will never reach you. Nothing is wrong with your phone.
+
+1. **Check the email first.** The email code does not depend on a SIM, so open your inbox and spam folder before anything else.
+2. **Keep the UAE SIM alive if you can.** If your UAE number is still active, turn on roaming and ask your operator whether it can receive SMS abroad. Some operators limit this unless roaming or an international plan is on.
+3. **Do not buy a new SIM yet.** Changing the number on your account is a separate process, and UAE PASS publishes no rule on foreign numbers. Ask first.
+4. **Call 600 561 111.** From abroad, dial the UAE country code first and check the cost with your operator. Say clearly that you cannot receive the code on your current number.
+5. **Email support@uaepass.ae.** Give your Emirates ID number, the error shown, your phone model and app version. Never send your OTP, PIN or a photo of your card to anyone who contacts you first.
+
+*Fix times and fees can differ by case, so treat the steps above as general information and confirm with UAE PASS support.*
 
 ## Wrong or outdated mobile number
 
@@ -90,11 +106,22 @@ Many wrong codes or repeated code requests can leave you stuck. UAE PASS does no
 4. **Contact support.** Call 600 561 111 or email support@uaepass.ae, with your Emirates ID ready.
 5. **Give the details.** Mention your phone model, app version, the exact error message and what you have already tried. It speeds things up.
 
+## "Something went wrong" and verification errors
+
+Generic errors such as "something went wrong", "verification failed" or a login that loops back to the start usually have a simple cause. Work through these in order:
+
+1. **Check if it is a service issue.** If many people see the same error at the same time, wait and try again later.
+2. **Update the app and your phone.** An old app or operating system is a common cause of failed verification.
+3. **Check date, time and time zone.** Set both to automatic, because a wrong clock can break secure logins.
+4. **Switch networks.** Try mobile data instead of Wi-Fi, or the other way round. Turn off any VPN.
+5. **Clear the app cache (Android) or reinstall.** Then log in again with your Emirates ID and a fresh code.
+6. **Note the exact message.** Take a screenshot and send it to support with your phone model and app version.
+
 ## Other UAE PASS problems
 
 - **Face scan fails.** Allow camera access in your phone settings, use bright even light, clean the lens and hold still.
 - **Emirates ID won't verify.** Check the card is valid and your mobile number is linked to it. ICP also says you can register at a service outlet with your Emirates ID card.
-- **Signing errors.** See my guide to [signing documents with UAE PASS](https://vvaleedkhan.com/blog/guides/sign-documents-with-uae-pass/).
+- **Signing password.** Digital signing needs a verified account and a signing password that you create in the app. If you forgot it, use the reset option in the app or ask support. See my guide to [signing documents with UAE PASS](https://vvaleedkhan.com/blog/guides/sign-documents-with-uae-pass/).
 - **New or lost phone.** Install the app on the new phone and log in again. If you lost your phone, contact support straight away.
 
 ## How to contact UAE PASS support
@@ -117,6 +144,14 @@ Give it about two minutes, then request one new code. Tapping resend again and a
 ### Does UAE PASS send the OTP by email as well as SMS?
 
 ICP says registration verifies both your phone number and your email with an OTP, so check both. Which one you get at login depends on the route you choose.
+
+### Why is the UAE PASS OTP not received in Pakistan?
+
+The code is sent to the number and email on your UAE PASS account, not to your Pakistani SIM. Check your email first, then make sure your UAE number is still active and can receive SMS abroad. If it is not, contact UAE PASS support on 600 561 111 or support@uaepass.ae to ask how to update your details.
+
+### Why does UAE PASS say "something went wrong"?
+
+It is a general error. Update the app, set your date and time to automatic, switch networks, turn off any VPN and try again. If it keeps happening, send support a screenshot of the exact message.
 
 ### Can I get the UAE PASS OTP when I am abroad?
 
