@@ -10,11 +10,11 @@ TOPICS={'guides':('Guides','Practical, step-by-step guides on living, working an
 'food-and-drink':('Food and drink','Restaurants, street food, juices and what to order.'),
 'technology':('Technology','Apps, phones, gadgets and digital services.'),
 'lifestyle':('Lifestyle','Cost of living, where to live, health and everyday life.'),
-'business':('Business','Starting, pricing and growing a small business, from someone who has done it since 2010.'),
+'business-finance':('Business & Finance','Starting, pricing and growing a small business, plus cash flow and money basics, from someone who has done it since 2010.'),
 'culture':('Culture','People, places, traditions and ideas.'),
 'health-and-fitness':('Health and fitness','Fitness, wellbeing and healthy everyday habits.')}
 ACTIVE=set()
-MENU_ORDER=['food-and-drink','travel','technology','business','lifestyle','health-and-fitness','culture']
+MENU_ORDER=['food-and-drink','travel','technology','business-finance','lifestyle','health-and-fitness','culture']
 def tl(): return [(k,v) for k,v in TOPICS.items() if k in ACTIVE]
 def mt(): return [(k,TOPICS[k]) for k in MENU_ORDER if k in ACTIVE]
 RESERVED={'archive','tags','page','reviews','videos','series','about','contact','work-with-me','feed.xml'}|set(TOPICS)
@@ -79,7 +79,7 @@ FONTS={'base':['Space+Grotesk:wght@500;700','Lora:ital,wght@0,400;0,500;0,600;1,
 'technology':['JetBrains+Mono:wght@500;700'],
 'guides':['IBM+Plex+Sans:wght@500;700','IBM+Plex+Serif:wght@400;500;600'],
 'lifestyle':['Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600','Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500'],
-'business':['Manrope:wght@600;800','IBM+Plex+Sans:wght@500;700'],
+'business-finance':['Manrope:wght@600;800','IBM+Plex+Sans:wght@500;700'],
 'culture':['DM+Serif+Display'],
 'health-and-fitness':['Nunito+Sans:wght@400;600;800']}
 def fontlink(top):
@@ -131,7 +131,7 @@ def navhtml(path):
     util='<div class="util"><nav aria-label="Secondary"><span>'+(u('/blog/guides/','Guides',top=='guides') if 'guides' in ACTIVE else '')+u('/blog/reviews/','Reviews',top=='reviews')+'</span><span>'+u('/blog/about/','About',top=='about')+u('/blog/work-with-me/','Work with me',top=='work-with-me')+u('/blog/contact/','Contact',top=='contact')+'</span></nav></div>'
     logo=open(os.path.join(ROOT,'content','brand','logo.svg'),encoding='utf-8').read()
     more='<details class="mmore"><summary aria-label="More">Menu</summary><div>'+u('/blog/guides/','Guides',top=='guides')*('guides' in ACTIVE)+u('/blog/reviews/','Reviews',top=='reviews')+u('/blog/about/','About',top=='about')+u('/blog/work-with-me/','Work with me',top=='work-with-me')+u('/blog/contact/','Contact',top=='contact')+'</div></details>'
-    h=util+'<header class="sitehead"><a class="logo" href="/blog/" aria-label="Waleed Khan, blog home">%s</a>%s<p class="tagline"><i></i>Food &middot; Travel &middot; Tech &middot; Business &amp; Lifestyle<i></i></p></header><nav class="menu" aria-label="Blog"><ul>%s</ul></nav>'%(logo,more,items)
+    h=util+'<header class="sitehead"><a class="logo" href="/blog/" aria-label="Waleed Khan, blog home">%s</a>%s<p class="tagline"><i></i>Food &middot; Travel &middot; Tech &middot; Business &amp; Finance &middot; Lifestyle<i></i></p></header><nav class="menu" aria-label="Blog"><ul>%s</ul></nav>'%(logo,more,items)
     if top in TOPICS and TOPIC_TAGS.get(top):
         sub=''.join('<a href="/blog/tags/%s/">%s</a>'%(t,E_(lbl(t))) for t in TOPIC_TAGS[top])
         grp=sub
@@ -309,7 +309,8 @@ def main():
     items=''.join('<item><title>%s</title><link>%s%s</link><guid>%s%s</guid><pubDate>%s</pubDate><description>%s</description></item>'%(E_(p['title']),BASE,p['url'],BASE,p['url'],datetime.date.fromisoformat(p['date']).strftime('%a, %d %b %Y 09:00:00 +0400'),E_(p['description'])) for p in posts[:30])
     write('/blog/feed.xml','<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Waleed Khan: Blog</title><link>%s/blog/</link><description>Guides, travel, food, technology and lifestyle.</description>%s</channel></rss>'%(BASE,items))
     red=[(r,p['url']) for p in posts for r in p.get('redirect_from',[])]
-    local=[(a,b) for a,b in red if a.startswith('/entrepreneurialism')]+[('/entrepreneurialism.html','/blog/business/'),('/entrepreneurialism','/blog/business/'),('/feed.xml','/blog/feed.xml'),('/entrepreneurialism/','/blog/business/'),('/blog/tech-and-gadgets/','/blog/technology/'),('/blog/tech-and-gadgets/*','/blog/technology/:splat')]
+    local=[(a,b) for a,b in red if a.startswith('/entrepreneurialism')]+[('/entrepreneurialism.html','/blog/business-finance/'),('/entrepreneurialism','/blog/business-finance/'),('/feed.xml','/blog/feed.xml'),('/entrepreneurialism/','/blog/business-finance/'),('/blog/tech-and-gadgets/','/blog/technology/'),('/blog/tech-and-gadgets/*','/blog/technology/:splat')]
+    local+=[('/blog/business/','/blog/business-finance/'),('/blog/business/page/2/','/blog/business-finance/page/2/')]+[('/blog/business/%s/'%p['slug'],p['url']) for p in posts if p['topic']=='business-finance' and p['slug']!='etisalat-money-review']
     # old blog.vvaleedkhan.com (Blogger) paths: absolute targets so they work from the blog. host too
     B='https://vvaleedkhan.com'
     old=[(a,B+b) for a,b in red if not a.startswith('/entrepreneurialism')]

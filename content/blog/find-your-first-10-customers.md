@@ -4,7 +4,7 @@ description: 'A hands-on plan to win your first ten customers: build a target li
   write better messages, follow up, and plan with a free outreach calculator.'
 slug: find-your-first-10-customers
 type: guide
-topic: business
+topic: business-finance
 tags:
 - grow
 date: '2026-11-11'
@@ -23,7 +23,7 @@ html: true
 
 <h2 id="why-the-first-ten-are-different">Why the first ten are different</h2>
 <p>After you have ten happy customers, you have referrals, testimonials, examples and a feel for what works. Before that, you have none of these, so you cannot rely on them. Channels that scale, such as ads, search and social media, usually need proof, and proof comes from the first ten. For this reason, it is normal to feel that early sales are slow and uncomfortable. They are meant to be hands-on. You are learning the language of your customers, testing your price and shaping the service while you sell it.</p>
-<p>Before you begin, make sure you have a one-sentence offer and some evidence that people want it. If you are not sure, spend a week on <a href="/blog/business/how-to-validate-a-business-idea/">validating your idea</a> and write a short plan with our <a href="/blog/business/one-page-business-plan/">one-page business plan builder</a>. Then come back here.</p>
+<p>Before you begin, make sure you have a one-sentence offer and some evidence that people want it. If you are not sure, spend a week on <a href="/blog/business-finance/how-to-validate-a-business-idea/">validating your idea</a> and write a short plan with our <a href="/blog/business-finance/one-page-business-plan/">one-page business plan builder</a>. Then come back here.</p>
 
 <h2 id="step-1-make-a-list-of-100-names">Step 1: Make a list of 100 names</h2>
 <p>A goal of "ten customers" is too abstract. A list of 100 named prospects is concrete. Open a spreadsheet and add columns: name, company, how you know them, contact method, status, date of last contact and next step. Then fill it in three layers.</p>
@@ -38,7 +38,7 @@ html: true
 <p>Early customers take a risk on someone with no track record, so reduce that risk. Good first offers have four features:</p>
 <ul>
 <li><strong>A clear, small result.</strong> "A new logo and a one-page brand guide in 10 days" is easier to buy than "branding services".</li>
-<li><strong>A fixed price.</strong> Avoid vague hourly quotes. See our guide on <a href="/blog/business/how-to-price-your-services/">how to price your services</a>.</li>
+<li><strong>A fixed price.</strong> Avoid vague hourly quotes. See our guide on <a href="/blog/business-finance/how-to-price-your-services/">how to price your services</a>.</li>
 <li><strong>A short commitment.</strong> One project or one month, not a year.</li>
 <li><strong>A fair guarantee.</strong> For example, "If you are not happy after the first revision round, I will refund your deposit." Make sure you can honour it.</li>
 </ul>
@@ -141,7 +141,7 @@ document.getElementById('m-copy').addEventListener('click',function(){WK.copy(do
 </script>
 
 <h2 id="track-everything-in-a-simple-pipeline">Track everything in a simple pipeline</h2>
-<p>You do not need software at first. A spreadsheet with a status column is enough: <em>to contact, messaged, replied, call booked, offer sent, customer, later, no</em>. Review it every morning, send the day's messages first, and add any new names you can think of. A pipeline is not paperwork. It tells you what to do today and shows you where prospects drop off, so you know what to improve. When you outgrow the sheet, the same logic works in any CRM, and our guide to <a href="/blog/business/business-development-for-small-companies/">business development for small companies</a> explains how to run a proper pipeline.</p>
+<p>You do not need software at first. A spreadsheet with a status column is enough: <em>to contact, messaged, replied, call booked, offer sent, customer, later, no</em>. Review it every morning, send the day's messages first, and add any new names you can think of. A pipeline is not paperwork. It tells you what to do today and shows you where prospects drop off, so you know what to improve. When you outgrow the sheet, the same logic works in any CRM, and our guide to <a href="/blog/business-finance/business-development-for-small-companies/">business development for small companies</a> explains how to run a proper pipeline.</p>
 
 <h2 id="turn-customers-into-referrals">Turn customers into referrals</h2>
 <p>When a customer is happy, ask for three things while the result is fresh: a short testimonial, permission to show the work, and an introduction to one or two people with a similar problem. A good question is, "Who else do you know who is dealing with this?" Make it easy: draft the introduction for them to forward. Also ask what almost stopped them from buying, because that tells you what to fix in your next message.</p>
@@ -157,7 +157,7 @@ document.getElementById('m-copy').addEventListener('click',function(){WK.copy(do
 </ul>
 
 <h2 id="what-to-do-next">What to do next</h2>
-<p>Pick your two channels, build your list of 100 and send your first ten messages today. When you start getting customers, think about whether you need help: see <a href="/blog/business/when-to-hire-your-first-employee/">when to hire your first employee</a>. And if you want a second opinion on your offer, your message or your pipeline, <a href="/blog/work-with-me/">get in touch</a>.</p>
+<p>Pick your two channels, build your list of 100 and send your first ten messages today. When you start getting customers, think about whether you need help: see <a href="/blog/business-finance/when-to-hire-your-first-employee/">when to hire your first employee</a>. And if you want a second opinion on your offer, your message or your pipeline, <a href="/blog/work-with-me/">get in touch</a>.</p>
 <section class="faq" aria-labelledby="faq"><h2 id="faq">Frequently asked questions</h2>
 <details><summary>How long does it take to get the first customer?</summary><p>With daily outreach to a well-chosen list, many service businesses win a first paying customer within two to six weeks. Products, higher prices and long approval processes take longer.</p></details>
 <details><summary>Should I run ads to get my first customers?</summary><p>Usually not. Ads work best once you know your message, your offer and your conversion rate. Direct outreach teaches you those things at almost no cost.</p></details>

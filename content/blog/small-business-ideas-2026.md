@@ -5,7 +5,7 @@ description: 'Practical small business ideas for 2026: low-cost digital services
   commit.'
 slug: small-business-ideas-2026
 type: guide
-topic: business
+topic: business-finance
 tags:
 - start
 date: '2026-11-05'

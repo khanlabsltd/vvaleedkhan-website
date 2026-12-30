@@ -4,7 +4,7 @@ description: 'Test a business idea before you invest: customer interviews, paid 
   simple maths and a free scorecard that shows what to fix first.'
 slug: how-to-validate-a-business-idea
 type: guide
-topic: business
+topic: business-finance
 tags:
 - start
 date: '2026-11-06'
@@ -37,7 +37,7 @@ html: true
 <p>If you cannot say it in one sentence, you cannot test it. Use this form:</p>
 <blockquote>I help <em>[specific customer]</em> to <em>[get a specific result]</em> by <em>[what you do]</em>, for <em>[price]</em>.</blockquote>
 <p>For example: "I help small clinics in Al Ain keep their books up to date by doing monthly bookkeeping and reconciliation, for AED 1,500 a month." Notice how much is already testable. Who exactly? Do they feel the pain? Would they pay that price? Compare it to a vague version such as "I want to start an accounting business", which tells you nothing about where to begin.</p>
-<p>If you are still choosing between ideas, read <a href="/blog/business/small-business-ideas-2026/">small business ideas for 2026</a> first, then pick the one you can describe most clearly.</p>
+<p>If you are still choosing between ideas, read <a href="/blog/business-finance/small-business-ideas-2026/">small business ideas for 2026</a> first, then pick the one you can describe most clearly.</p>
 
 <h2 id="step-2-talk-to-ten-people-who-have-the-problem">Step 2: Talk to ten people who have the problem</h2>
 <p>This is the step founders skip, and it is the one that matters most. Find ten people who match your customer sentence. Not friends who will be kind to you, and not people who will never buy. If you do not know ten, that is your first finding: you may not be able to reach this market cheaply.</p>
@@ -80,7 +80,7 @@ html: true
 <li><strong>Direct cost to serve</strong> that customer: materials, delivery, fees, and your own time at a realistic hourly rate.</li>
 <li><strong>Cost to win the customer</strong>: ads, discounts, travel, hours spent selling.</li>
 </ul>
-<p>If revenue minus direct cost does not comfortably exceed the cost of winning a customer, the business will lose money as it grows. Our guide to <a href="/blog/business/how-to-price-your-services/">pricing your services</a> has a calculator for the hourly side of this, and the one on <a href="/blog/business/cash-flow-for-small-businesses/">cash flow</a> shows how timing of payments can hurt even a profitable idea.</p>
+<p>If revenue minus direct cost does not comfortably exceed the cost of winning a customer, the business will lose money as it grows. Our guide to <a href="/blog/business-finance/how-to-price-your-services/">pricing your services</a> has a calculator for the hourly side of this, and the one on <a href="/blog/business-finance/cash-flow-for-small-businesses/">cash flow</a> shows how timing of payments can hurt even a profitable idea.</p>
 
 <h2 id="a-worked-example-illustrative-numbers">A worked example (illustrative numbers)</h2>
 <p>Imagine a founder who wants to offer monthly bookkeeping to small clinics. She writes her one-sentence idea, then interviews eight clinic managers. Six say their books are two or three months behind, and four have already paid an accountant for a one-off clean-up that went stale. That is frequency, pain and existing effort.</p>
@@ -156,7 +156,7 @@ document.getElementById('v-reset').addEventListener('click',function(){ans={};WK
 </ul>
 
 <h2 id="what-to-do-next">What to do next</h2>
-<p>If your score is strong, write a short plan around your test results with our <a href="/blog/business/one-page-business-plan/">one-page business plan template</a>, then work out how you will <a href="/blog/business/find-your-first-10-customers/">find your first ten customers</a>. If you are still unsure whether you are ready for any venture, the <a href="/blog/business/checklist-before-starting-a-new-venture/">checklist before starting a new venture</a> is a good complement to this guide.</p>
+<p>If your score is strong, write a short plan around your test results with our <a href="/blog/business-finance/one-page-business-plan/">one-page business plan template</a>, then work out how you will <a href="/blog/business-finance/find-your-first-10-customers/">find your first ten customers</a>. If you are still unsure whether you are ready for any venture, the <a href="/blog/business-finance/checklist-before-starting-a-new-venture/">checklist before starting a new venture</a> is a good complement to this guide.</p>
 <section class="faq" aria-labelledby="faq"><h2 id="faq">Frequently asked questions</h2>
 <details><summary>How many people should I talk to before deciding?</summary><p>Aim for at least ten people who truly match your customer description. Once the same problems and phrases start repeating, you have learned most of what interviews can teach you. If every answer is different, narrow your customer group and interview again.</p></details>
 <details><summary>How long should validation take?</summary><p>For most service businesses, two to six weeks is enough for a first answer: one to two weeks of conversations and two to four weeks of a small paid test. Products and software take longer, but you should still look for paid commitments in the first month.</p></details>

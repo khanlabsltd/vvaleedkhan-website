@@ -3,7 +3,7 @@ title: "How Poor Performers Hurt a Company (and Good Staff Pay)"
 description: "How one poor performer can drain a company's money, time and best people, why good staff pay for it, and what leaders can do early."
 slug: how-poor-performers-hurt-a-company
 type: post
-topic: business
+topic: business-finance
 tags: [grow, lessons]
 date: 2026-12-29
 updated: 2026-12-29
@@ -105,6 +105,6 @@ A company is only as strong as the standards it is willing to apply fairly. One 
 
 If you lead a team, a useful exercise is to look at your own company this week: who is delivering, whose role fits, and whether your best people feel supported or tired. A conversation about that now is far cheaper than learning it later.
 
-Related reading: [business development for small companies](/blog/business/business-development-for-small-companies/).
+Related reading: [business development for small companies](/blog/business-finance/business-development-for-small-companies/).
 
 If you have seen something similar at work, I would like to hear how you handled it.

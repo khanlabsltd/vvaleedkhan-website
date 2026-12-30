@@ -4,7 +4,7 @@ description: Write a clear one-page business plan in an hour. Nine short section
   examples for each, and a free builder that gives you a printable plan.
 slug: one-page-business-plan
 type: guide
-topic: business
+topic: business-finance
 tags:
 - plan
 date: '2026-11-07'
@@ -25,7 +25,7 @@ html: true
 <p>The point of a plan is to make decisions, not to impress anyone. When you have to fit your business on one page, you cannot hide behind vague words. You have to say who you serve, what you sell, how much it costs, and how you will find people. If you cannot fill a box, that is not a failure of the template. It is a to-do item.</p>
 <p>A one-page plan also does three practical jobs. It keeps you focused when new ideas tempt you. It gives a partner, a mentor or a first employee a fast way to understand the business. And it gives you something to compare against after three months: what did you expect, and what happened?</p>
 <div class="callout"><strong>Before you start</strong>
-<p>If you are not sure your idea has demand, run a quick test first with our guide on <a href="/blog/business/how-to-validate-a-business-idea/">validating a business idea</a>. A plan built on untested assumptions is still useful, as long as you mark the assumptions and test them early.</p></div>
+<p>If you are not sure your idea has demand, run a quick test first with our guide on <a href="/blog/business-finance/how-to-validate-a-business-idea/">validating a business idea</a>. A plan built on untested assumptions is still useful, as long as you mark the assumptions and test them early.</p></div>
 
 <h2 id="the-nine-sections-with-examples">The nine sections, with examples</h2>
 <p>Keep each answer to two or three lines. Examples below come from an imaginary home-baking business and an imaginary web design service, to show how different businesses use the same page.</p>
@@ -52,7 +52,7 @@ html: true
 </ul>
 
 <h3>4. Price: how much, and how do you charge?</h3>
-<p>Give actual numbers. If you are unsure, use the calculator in our <a href="/blog/business/how-to-price-your-services/">guide to pricing your services</a> and put your first estimate here.</p>
+<p>Give actual numbers. If you are unsure, use the calculator in our <a href="/blog/business-finance/how-to-price-your-services/">guide to pricing your services</a> and put your first estimate here.</p>
 <ul>
 <li><em>Baking:</em> "PKR 3,500 for 1 kg, PKR 6,500 for 2 kg, 50 percent paid in advance."</li>
 <li><em>Web design:</em> "AED 6,500 one-off in two instalments, then AED 350 a month for updates and hosting."</li>
@@ -128,7 +128,7 @@ document.getElementById('p-clear').addEventListener('click',function(){if(!confi
 <li><strong>Break-even.</strong> The number of customers at which revenue covers costs.</li>
 </ol>
 <p>The formula is simple. Break-even customers equal your monthly fixed costs divided by what is left from each sale after direct costs. For example, with monthly fixed costs of 40,000 and 8,000 left from each sale, you need five customers a month to break even. Anything above five is profit before tax and your own salary. If break-even looks out of reach, change the price, the cost or the offer on paper before you change them with real money.</p>
-<p>Then check timing. Profit on paper does not pay rent if customers pay late. Our guide to <a href="/blog/business/cash-flow-for-small-businesses/">cash flow for small businesses</a> has a calculator for exactly this.</p>
+<p>Then check timing. Profit on paper does not pay rent if customers pay late. Our guide to <a href="/blog/business-finance/cash-flow-for-small-businesses/">cash flow for small businesses</a> has a calculator for exactly this.</p>
 
 <h2 id="mistakes-that-make-plans-useless">Mistakes that make plans useless</h2>
 <ul>
@@ -141,7 +141,7 @@ document.getElementById('p-clear').addEventListener('click',function(){if(!confi
 
 <h2 id="how-to-use-the-plan-after-you-write-it">How to use the plan after you write it</h2>
 <p>Treat the page like a weekly dashboard. Pin it where you can see it. At the end of each month, ask three questions: Which numbers moved? Which assumption did we test? What will we change? Update the page, and note the date. After three months, you will have a clear history of what you tried, and that is worth more than any template.</p>
-<p>If you want a deeper pass, set aside an afternoon and run the <a href="/blog/business/small-business-strategy-in-one-afternoon/">strategy worksheet</a>, which looks at where to compete and what to ignore. And if you have a plan but need help pressure-testing it, that is exactly the kind of work I do through <a href="/blog/work-with-me/">consultancy and strategy sessions</a>.</p>
+<p>If you want a deeper pass, set aside an afternoon and run the <a href="/blog/business-finance/small-business-strategy-in-one-afternoon/">strategy worksheet</a>, which looks at where to compete and what to ignore. And if you have a plan but need help pressure-testing it, that is exactly the kind of work I do through <a href="/blog/work-with-me/">consultancy and strategy sessions</a>.</p>
 <section class="faq" aria-labelledby="faq"><h2 id="faq">Frequently asked questions</h2>
 <details><summary>Do I still need a long business plan?</summary><p>Only if a bank, investor or grant programme asks for one. Even then, start with the one-page plan, because a long plan is just the same answers with more detail and supporting numbers.</p></details>
 <details><summary>How long should a business plan be for a small business?</summary><p>One page is enough to start. As the business grows you can add a separate sheet for finances and another for operations, but the one-page summary should stay current.</p></details>

@@ -4,7 +4,7 @@ description: Licence, food permit, shared kitchen or your own, delivery app comm
   and a free cloud kitchen profit-per-order calculator.
 slug: how-to-start-a-cloud-kitchen-in-the-uae
 type: guide
-topic: business
+topic: business-finance
 tags:
 - start
 date: '2026-11-19'
@@ -34,10 +34,10 @@ html: true
 <li><strong>Staff paperwork:</strong> visas, labour cards and food handler health cards and training.</li>
 <li><strong>Delivery permissions:</strong> if you use your own vehicles or riders, vehicle and rider rules apply. If you use delivery platforms, they have their own onboarding requirements.</li>
 </ul>
-<p>As with a restaurant, the kitchen layout must be approved before you build. See <a href="/blog/business/how-to-start-a-restaurant-in-the-uae/">how to start a restaurant in the UAE</a> for the full order of steps.</p>
+<p>As with a restaurant, the kitchen layout must be approved before you build. See <a href="/blog/business-finance/how-to-start-a-restaurant-in-the-uae/">how to start a restaurant in the UAE</a> for the full order of steps.</p>
 
 <h2 id="mainland-or-free-zone">Mainland or free zone?</h2>
-<p>Some free zones advertise cloud kitchen licences with quick online issue, and free zone pages describe starting prices around AED 12,500. Mainland setups are quoted at somewhere in the AED 16,000 to 40,000 range for the licences, depending on the guide. The trade-off is where you can operate and who you can sell to. A mainland licence lets you operate anywhere in the emirate and sell to the whole market. A free zone licence can be cheaper and faster, but food businesses still need approval from the food authority for the actual kitchen, and the premises and the zone's rules decide what is possible. Compare the options in <a href="/blog/business/start-a-business-in-the-uae-as-a-foreigner/">how to start a business in the UAE as a foreigner</a> and ask the authority which route fits a delivery-only kitchen.</p>
+<p>Some free zones advertise cloud kitchen licences with quick online issue, and free zone pages describe starting prices around AED 12,500. Mainland setups are quoted at somewhere in the AED 16,000 to 40,000 range for the licences, depending on the guide. The trade-off is where you can operate and who you can sell to. A mainland licence lets you operate anywhere in the emirate and sell to the whole market. A free zone licence can be cheaper and faster, but food businesses still need approval from the food authority for the actual kitchen, and the premises and the zone's rules decide what is possible. Compare the options in <a href="/blog/business-finance/start-a-business-in-the-uae-as-a-foreigner/">how to start a business in the UAE as a foreigner</a> and ask the authority which route fits a delivery-only kitchen.</p>
 
 <h2 id="your-own-kitchen-or-a-shared-one">Your own kitchen or a shared one?</h2>
 <div class="tw"><table>
@@ -48,7 +48,7 @@ html: true
 <tr><td>Control</td><td>Limited: you work around the facility's rules and hours</td><td>Full control of layout, hours and brand</td></tr>
 <tr><td>Best for</td><td>Testing a concept, one or two brands</td><td>Proven concepts with steady demand</td></tr>
 </tbody></table></div>
-<p>If you are testing, start in a shared kitchen. If orders grow and the facility limits you, move to your own unit with real numbers in hand. This follows the general rule from <a href="/blog/business/how-to-validate-a-business-idea/">validating a business idea</a>: spend the least that can answer the question.</p>
+<p>If you are testing, start in a shared kitchen. If orders grow and the facility limits you, move to your own unit with real numbers in hand. This follows the general rule from <a href="/blog/business-finance/how-to-validate-a-business-idea/">validating a business idea</a>: spend the least that can answer the question.</p>
 
 <h2 id="what-does-it-cost">What does it cost?</h2>
 <p>Advisers' guides quote wide ranges: licences from about AED 12,500 in a free zone to AED 16,000 to 40,000 on the mainland, whole setups from about AED 15,000 to 50,000 or more, and staff visas of roughly AED 4,000 to 7,000 each. The real figure depends on the kitchen, the equipment and the location. Build your own budget from quotes, then test the order economics below.</p>
@@ -103,9 +103,9 @@ ids.forEach(function(i){document.getElementById(i).addEventListener('input',calc
 <h2 id="systems-you-need-on-day-one">Systems you need on day one</h2>
 <ul>
 <li>A POS or order system that connects to the delivery apps you use.</li>
-<li>Recipe cards with exact quantities, so food cost stays on target. See the pricing logic in <a href="/blog/business/how-to-price-your-services/">how to price your services</a>.</li>
+<li>Recipe cards with exact quantities, so food cost stays on target. See the pricing logic in <a href="/blog/business-finance/how-to-price-your-services/">how to price your services</a>.</li>
 <li>A simple stock count each week.</li>
-<li>A <a href="/blog/business/cash-flow-for-small-businesses/">cash flow forecast</a>: platforms often pay weekly or later, while rent and salaries fall due on fixed dates.</li>
+<li>A <a href="/blog/business-finance/cash-flow-for-small-businesses/">cash flow forecast</a>: platforms often pay weekly or later, while rent and salaries fall due on fixed dates.</li>
 </ul>
 
 <h2 id="tax-and-records">Tax and records</h2>
@@ -126,7 +126,7 @@ ids.forEach(function(i){document.getElementById(i).addEventListener('input',calc
 <li>Choose one concept and a menu of 6 to 10 dishes that travel well.</li>
 <li>Cost each dish and run the calculator with real food and packaging costs.</li>
 <li>Ask the authority which activity, approvals and permits you need, and ask two shared kitchens for prices.</li>
-<li>Write a 90-day test plan with the <a href="/blog/business/small-business-strategy-in-one-afternoon/">strategy worksheet</a>.</li>
+<li>Write a 90-day test plan with the <a href="/blog/business-finance/small-business-strategy-in-one-afternoon/">strategy worksheet</a>.</li>
 </ol>
 <p>Official information: <a href="https://www.dm.gov.ae" rel="noopener" target="_blank">Dubai Municipality</a> and <a href="https://u.ae" rel="noopener" target="_blank">u.ae</a>.</p>
 <section class="faq" aria-labelledby="faq"><h2 id="faq">Frequently asked questions</h2>

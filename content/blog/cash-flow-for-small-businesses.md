@@ -4,7 +4,7 @@ description: Profit is not cash. Build a 13-week cash forecast, avoid shortfalls
   speed up payments, with a free cash flow calculator and chart.
 slug: cash-flow-for-small-businesses
 type: guide
-topic: business
+topic: business-finance
 tags:
 - money
 date: '2026-11-14'
@@ -110,7 +110,7 @@ calc();
 <li>Delay non-essential purchases and annual payments, or pay monthly where possible.</li>
 <li>Review subscriptions and cancel what you do not use.</li>
 <li>Rent or lease before you buy, if cash is more limited than capital.</li>
-<li>Scale hiring to cash: see <a href="/blog/business/when-to-hire-your-first-employee/">when to hire your first employee</a> for the true cost of a hire.</li>
+<li>Scale hiring to cash: see <a href="/blog/business-finance/when-to-hire-your-first-employee/">when to hire your first employee</a> for the true cost of a hire.</li>
 </ul>
 <h3>3. Hold a buffer</h3>
 <p>A reasonable target is three months of fixed costs in a separate account. Build it gradually, for example by moving 5 to 10 percent of each payment into it. It is the difference between a late customer being an annoyance and being a crisis. Also set aside money for taxes as soon as revenue arrives, because a tax bill is the most common surprise.</p>
@@ -135,8 +135,8 @@ calc();
 </ol>
 
 <h2 id="make-cash-flow-part-of-your-routine">Make cash flow part of your routine</h2>
-<p>Choose one day a week, say Monday morning, for a 20-minute money check: update your bank balance, mark paid invoices, chase overdue ones, update the forecast for the next 13 weeks and note any big payments coming. Keep your business account separate from your personal one, a point I stress in the guides on <a href="/blog/business/register-a-business-in-pakistan/">registering in Pakistan</a> and <a href="/blog/business/start-a-business-in-the-uae-as-a-foreigner/">starting in the UAE</a>. Once your records are clean, forecasting takes minutes instead of hours.</p>
-<p>Cash discipline also supports your pricing: if you know your costs and timing, you can set prices that actually work, as described in <a href="/blog/business/how-to-price-your-services/">how to price your services</a>. If you want help building a cash plan or reviewing your finances with a fresh set of eyes, <a href="/blog/work-with-me/">get in touch</a>.</p>
+<p>Choose one day a week, say Monday morning, for a 20-minute money check: update your bank balance, mark paid invoices, chase overdue ones, update the forecast for the next 13 weeks and note any big payments coming. Keep your business account separate from your personal one, a point I stress in the guides on <a href="/blog/business-finance/register-a-business-in-pakistan/">registering in Pakistan</a> and <a href="/blog/business-finance/start-a-business-in-the-uae-as-a-foreigner/">starting in the UAE</a>. Once your records are clean, forecasting takes minutes instead of hours.</p>
+<p>Cash discipline also supports your pricing: if you know your costs and timing, you can set prices that actually work, as described in <a href="/blog/business-finance/how-to-price-your-services/">how to price your services</a>. If you want help building a cash plan or reviewing your finances with a fresh set of eyes, <a href="/blog/work-with-me/">get in touch</a>.</p>
 <section class="faq" aria-labelledby="faq"><h2 id="faq">Frequently asked questions</h2>
 <details><summary>What is the difference between profit and cash flow?</summary><p>Profit is revenue minus costs over a period, recorded when earned or incurred. Cash flow is the actual movement of money in and out of your bank account. A business can be profitable and still run out of cash if customers pay late or costs arrive before income.</p></details>
 <details><summary>What is a 13-week cash flow forecast?</summary><p>A week-by-week forecast of your expected cash receipts, payments and bank balance for the next quarter. It helps you see shortfalls early and is updated weekly with actual figures.</p></details>

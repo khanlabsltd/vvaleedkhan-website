@@ -4,7 +4,7 @@ description: Cafeteria and cafe licensing in Dubai, the food permit, startup cos
   and a free cafe break-even calculator in cups per day.
 slug: how-to-start-a-cafe-in-the-uae
 type: guide
-topic: business
+topic: business-finance
 tags:
 - start
 date: '2026-11-18'
@@ -93,13 +93,13 @@ ids.forEach(function(i){document.getElementById(i).addEventListener('input',calc
 <ul>
 <li><strong>Location and routine.</strong> Offices, schools, clinics and busy residential streets give regular customers. Check the number of people walking past and where they go.</li>
 <li><strong>A few things done well.</strong> Great coffee, a short menu and fast service beat a long menu done badly.</li>
-<li><strong>Repeat customers.</strong> A simple loyalty card, friendly staff who remember names and consistent quality matter more than advertising. Our guide on <a href="/blog/business/find-your-first-10-customers/">finding your first 10 customers</a> applies to cafes too, for example with offices nearby.</li>
+<li><strong>Repeat customers.</strong> A simple loyalty card, friendly staff who remember names and consistent quality matter more than advertising. Our guide on <a href="/blog/business-finance/find-your-first-10-customers/">finding your first 10 customers</a> applies to cafes too, for example with offices nearby.</li>
 <li><strong>Average spend.</strong> A pastry with every coffee, a combo deal or a take-home bag of beans raises the ticket without more customers.</li>
 <li><strong>Control costs.</strong> Waste, over-portioning and unnecessary staff hours slowly erase a thin margin. Count stock weekly.</li>
 </ul>
 
 <h2 id="delivery-and-online">Delivery and online</h2>
-<p>Delivery apps can add orders but take commission, so price delivery items to protect your margin and keep your own ordering channel where you can. A cafe with a small delivery menu is cheaper to test than a full restaurant. If you want to run delivery only, read <a href="/blog/business/how-to-start-a-cloud-kitchen-in-the-uae/">how to start a cloud kitchen in the UAE</a>.</p>
+<p>Delivery apps can add orders but take commission, so price delivery items to protect your margin and keep your own ordering channel where you can. A cafe with a small delivery menu is cheaper to test than a full restaurant. If you want to run delivery only, read <a href="/blog/business-finance/how-to-start-a-cloud-kitchen-in-the-uae/">how to start a cloud kitchen in the UAE</a>.</p>
 
 <h2 id="common-mistakes">Common mistakes</h2>
 <ul>
@@ -107,7 +107,7 @@ ids.forEach(function(i){document.getElementById(i).addEventListener('input',calc
 <li>Starting fit-out before the layout is approved.</li>
 <li>A menu too long for the kitchen and the equipment.</li>
 <li>No cash buffer for the first slow months.</li>
-<li>Hiring too many staff before sales are stable. See <a href="/blog/business/when-to-hire-your-first-employee/">when to hire your first employee</a>.</li>
+<li>Hiring too many staff before sales are stable. See <a href="/blog/business-finance/when-to-hire-your-first-employee/">when to hire your first employee</a>.</li>
 </ul>
 
 <h2 id="what-to-do-this-week">What to do this week</h2>
@@ -115,7 +115,7 @@ ids.forEach(function(i){document.getElementById(i).addEventListener('input',calc
 <li>Pick two or three candidate locations and count customers at different times of day.</li>
 <li>Ask the licensing authority which activity fits your menu and what it costs.</li>
 <li>Get real quotes for rent, fit-out and equipment and run the calculator.</li>
-<li>Write a one-page plan with the <a href="/blog/business/one-page-business-plan/">one-page business plan template</a>.</li>
+<li>Write a one-page plan with the <a href="/blog/business-finance/one-page-business-plan/">one-page business plan template</a>.</li>
 </ol>
 <p>Official information: <a href="https://www.dm.gov.ae" rel="noopener" target="_blank">Dubai Municipality</a> and <a href="https://u.ae" rel="noopener" target="_blank">u.ae</a>.</p>
 <section class="faq" aria-labelledby="faq"><h2 id="faq">Frequently asked questions</h2>

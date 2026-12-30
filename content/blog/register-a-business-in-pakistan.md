@@ -4,7 +4,7 @@ description: Compare business structures in Pakistan, follow the steps for NTN, 
   and sales tax, and use a free structure picker and checklist.
 slug: register-a-business-in-pakistan
 type: guide
-topic: business
+topic: business-finance
 tags:
 - start
 date: '2026-11-09'
@@ -81,7 +81,7 @@ html: true
 
 <h2 id="step-5-open-a-business-bank-account-and-keep-clean-records">Step 5: Open a business bank account and keep clean records</h2>
 <p>Banks usually ask for your NTN, CNIC and either a business registration document or, for a company, the certificate of incorporation and company documents. Requirements vary by bank. Open a separate account for the business even if you are a sole proprietor. Mixing personal and business money creates tax problems and makes it impossible to tell whether the business is really profitable.</p>
-<p>From the first day, record every sale and every expense, and keep invoices and receipts. You can use a spreadsheet at the start. As soon as the volume grows, switch to accounting software and consider a part-time bookkeeper. Good records also help when you apply for loans or want to <a href="/blog/business/cash-flow-for-small-businesses/">forecast your cash flow</a>.</p>
+<p>From the first day, record every sale and every expense, and keep invoices and receipts. You can use a spreadsheet at the start. As soon as the volume grows, switch to accounting software and consider a part-time bookkeeper. Good records also help when you apply for loans or want to <a href="/blog/business-finance/cash-flow-for-small-businesses/">forecast your cash flow</a>.</p>
 
 <h2 id="step-6-file-on-time">Step 6: File on time</h2>
 <p>Registering is the start. Staying compliant means filing income tax returns every year, filing sales tax returns where applicable, and, for companies, filing annual returns and accounts with SECP. Late filing attracts penalties and can limit your ability to bank, tender or deal with larger clients. Put the deadlines in your calendar the day you register, and ask your accountant for a list.</p>
@@ -142,7 +142,7 @@ prog();
 </ul>
 
 <h2 id="where-to-go-next">Where to go next</h2>
-<p>If you have not yet tested your idea, start with <a href="/blog/business/how-to-validate-a-business-idea/">validating it</a> so you do not register a business nobody wants. Then write a <a href="/blog/business/one-page-business-plan/">one-page plan</a>. If you are considering the Gulf market, our guide to <a href="/blog/business/start-a-business-in-the-uae-as-a-foreigner/">starting a business in the UAE as a foreigner</a> covers the equivalent steps there.</p>
+<p>If you have not yet tested your idea, start with <a href="/blog/business-finance/how-to-validate-a-business-idea/">validating it</a> so you do not register a business nobody wants. Then write a <a href="/blog/business-finance/one-page-business-plan/">one-page plan</a>. If you are considering the Gulf market, our guide to <a href="/blog/business-finance/start-a-business-in-the-uae-as-a-foreigner/">starting a business in the UAE as a foreigner</a> covers the equivalent steps there.</p>
 <p>Official starting points: <a href="https://www.secp.gov.pk" rel="noopener" target="_blank">SECP</a> for companies and fees, <a href="https://iris.fbr.gov.pk" rel="noopener" target="_blank">FBR IRIS</a> for NTN and tax registration, and your provincial revenue authority for sales tax on services.</p>
 <section class="faq" aria-labelledby="faq"><h2 id="faq">Frequently asked questions</h2>
 <details><summary>Do I need to register with SECP to start a business in Pakistan?</summary><p>Not for a sole proprietorship. SECP registers companies and limited liability partnerships. A sole proprietor only needs an NTN from FBR, plus any tax or local licences that apply to the activity.</p></details>

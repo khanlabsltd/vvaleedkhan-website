@@ -4,7 +4,7 @@ description: 'A step-by-step plan to start a small agency: one service, one clie
   type, proof, packages, tools and first clients, with a free capacity calculator.'
 slug: set-up-a-small-agency-from-zero
 type: guide
-topic: business
+topic: business-finance
 tags:
 - start
 date: '2026-11-02'
@@ -34,7 +34,7 @@ html: true
 <p>For each piece of proof, write three lines: the client's problem, what you did, and the result. Results can be simple, such as "more calls after the new sign" or "the owner now uses the brand kit on everything". Do not invent numbers you cannot back up.</p>
 
 <h2 id="4-price-in-packages">4. Price in packages</h2>
-<p>Offer two or three fixed packages with a clear list of what is included and what costs extra. Take a deposit before starting, for example half upfront and half on delivery. Fixed scopes stop "one more small change" from eating your time. If you need help setting the amounts, use the calculator in our guide on <a href="/blog/business/how-to-price-your-services/">pricing your services</a>.</p>
+<p>Offer two or three fixed packages with a clear list of what is included and what costs extra. Take a deposit before starting, for example half upfront and half on delivery. Fixed scopes stop "one more small change" from eating your time. If you need help setting the amounts, use the calculator in our guide on <a href="/blog/business-finance/how-to-price-your-services/">pricing your services</a>.</p>
 <div class="tw"><table>
 <thead><tr><th>Package</th><th>What it contains</th><th>Good for</th></tr></thead>
 <tbody>
@@ -48,7 +48,7 @@ html: true
 
 <h2 id="6-find-your-first-clients">6. Find your first clients</h2>
 <p>Start with people who already know you, then nearby businesses, then referrals from happy clients. Partner programmes can add income without extra work, such as earning a commission for referring a service you already trust. My own clients started with friends, and then friends of friends. For young people just starting out, the way to land your first clients is to show your skills and experience, and the easiest way to do that is to offer your work free or at a discount at the start.</p>
-<p>When you are ready to be more systematic about it, <a href="/blog/business/find-your-first-10-customers/">find your first 10 customers</a> has a planner and message builder, and <a href="/blog/business/business-development-for-small-companies/">business development for small companies</a> covers a weekly routine.</p>
+<p>When you are ready to be more systematic about it, <a href="/blog/business-finance/find-your-first-10-customers/">find your first 10 customers</a> has a planner and message builder, and <a href="/blog/business-finance/business-development-for-small-companies/">business development for small companies</a> covers a weekly routine.</p>
 
 <h2 id="7-run-every-project-the-same-way">7. Run every project the same way</h2>
 <p>A short brief, a written scope, clear milestones, a limited number of revision rounds, and a final handover. When every project follows the same steps, quality stays steady and clients know what to expect.</p>
@@ -62,7 +62,7 @@ html: true
 </ol>
 
 <h2 id="8-handle-the-legal-side-early">8. Handle the legal side early</h2>
-<p>Register the business properly, use a written agreement for every job, and keep your money and records separate from personal ones. One thing I want to stress is to be clear with clients. Everything should be legal and clearly written down: what you are offering and what you are not. If you work in Pakistan, our guide on <a href="/blog/business/register-a-business-in-pakistan/">registering a business in Pakistan</a> explains the usual routes.</p>
+<p>Register the business properly, use a written agreement for every job, and keep your money and records separate from personal ones. One thing I want to stress is to be clear with clients. Everything should be legal and clearly written down: what you are offering and what you are not. If you work in Pakistan, our guide on <a href="/blog/business-finance/register-a-business-in-pakistan/">registering a business in Pakistan</a> explains the usual routes.</p>
 
 <h2 id="9-earn-from-clients-after-the-project-ends">9. Earn from clients after the project ends</h2>
 <p>Websites need hosting, updates and care. Offering these as a monthly service gives you steadier income than one-off projects and keeps you in touch with the client.</p>

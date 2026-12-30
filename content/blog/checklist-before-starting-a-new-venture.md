@@ -4,7 +4,7 @@ description: 'A free interactive checklist of questions to answer before you sta
   a new business: problem, customer, money, time, people, competition, test, exit.'
 slug: checklist-before-starting-a-new-venture
 type: guide
-topic: business
+topic: business-finance
 tags:
 - start
 date: '2026-11-04'
@@ -23,7 +23,7 @@ html: true
 <p>The checklist below is interactive: tick each question when you have a written answer, and the tool shows how ready you are and which areas still need work.</p>
 
 <h2 id="why-a-written-checklist-works">Why a written checklist works</h2>
-<p>Ideas feel clear in your head and fall apart on paper. Writing the answers forces you to find the gaps, gives you something to show a partner or adviser, and lets you compare your plan with what actually happens. It takes an hour or two and can save months. If you want a deeper test of demand, follow it with <a href="/blog/business/how-to-validate-a-business-idea/">how to validate a business idea</a>.</p>
+<p>Ideas feel clear in your head and fall apart on paper. Writing the answers forces you to find the gaps, gives you something to show a partner or adviser, and lets you compare your plan with what actually happens. It takes an hour or two and can save months. If you want a deeper test of demand, follow it with <a href="/blog/business-finance/how-to-validate-a-business-idea/">how to validate a business idea</a>.</p>
 
 <h2 id="try-it-the-venture-readiness-checklist">Try it: the venture readiness checklist</h2>
 <div class="tool" id="t-check">
@@ -90,7 +90,7 @@ document.getElementById('ck-reset').addEventListener('click',function(){all.forE
   <li>How much will you charge, and how many sales cover your costs?</li>
   <li>How long can you last if sales are slow for six months?</li>
 </ul>
-<p>Use real quotes and real prices, not guesses. The <a href="/blog/business/cash-flow-for-small-businesses/">13-week cash flow forecast</a> and the <a href="/blog/business/how-to-price-your-services/">pricing calculator</a> help here.</p>
+<p>Use real quotes and real prices, not guesses. The <a href="/blog/business-finance/cash-flow-for-small-businesses/">13-week cash flow forecast</a> and the <a href="/blog/business-finance/how-to-price-your-services/">pricing calculator</a> help here.</p>
 <h2 id="4-your-time">4. Your time</h2>
 <ul>
   <li>How many hours a week will this take?</li>
@@ -103,7 +103,7 @@ document.getElementById('ck-reset').addEventListener('click',function(){all.forE
   <li>What licences, registrations or taxes apply where you operate?</li>
   <li>Is there a written agreement with everyone you depend on?</li>
 </ul>
-<p>Rules differ by country. See <a href="/blog/business/register-a-business-in-pakistan/">registering a business in Pakistan</a> and <a href="/blog/business/start-a-business-in-the-uae-as-a-foreigner/">starting a business in the UAE</a> for two examples, and always confirm on the official sites.</p>
+<p>Rules differ by country. See <a href="/blog/business-finance/register-a-business-in-pakistan/">registering a business in Pakistan</a> and <a href="/blog/business-finance/start-a-business-in-the-uae-as-a-foreigner/">starting a business in the UAE</a> for two examples, and always confirm on the official sites.</p>
 <h2 id="6-the-competition">6. The competition</h2>
 <ul>
   <li>Who else sells something similar, and what do they do well?</li>
@@ -121,7 +121,7 @@ document.getElementById('ck-reset').addEventListener('click',function(){all.forE
 </ul>
 
 <h2 id="how-to-use-it">How to use it</h2>
-<p>Write one or two lines under each question. If most answers are guesses, spend a few weeks turning them into facts. If you cannot answer a question after that, it is the one that will cause trouble later. When every box is ticked, write your plan on one page with the <a href="/blog/business/one-page-business-plan/">one-page business plan</a>, and start with the smallest test you can run.</p>
+<p>Write one or two lines under each question. If most answers are guesses, spend a few weeks turning them into facts. If you cannot answer a question after that, it is the one that will cause trouble later. When every box is ticked, write your plan on one page with the <a href="/blog/business-finance/one-page-business-plan/">one-page business plan</a>, and start with the smallest test you can run.</p>
 <section class="faq" aria-labelledby="faq"><h2 id="faq">Frequently asked questions</h2>
 <details><summary>How long does it take to complete the checklist?</summary><p>One or two hours if you already know your market, longer if you need to talk to customers or get quotes. The time is well spent because it replaces guesses with facts before you spend money.</p></details>
 <details><summary>What if I cannot answer some of the questions?</summary><p>That is the useful part. Treat each unanswered question as a task: find a person to ask, a price to check or a rule to look up. The question you cannot answer is usually the one that causes trouble later.</p></details>

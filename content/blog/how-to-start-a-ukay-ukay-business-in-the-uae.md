@@ -4,7 +4,7 @@ description: Licence, stock sources, pricing and VAT for a ukay-ukay or thrift s
   in the UAE, with a free stock profit calculator to test your numbers.
 slug: how-to-start-a-ukay-ukay-business-in-the-uae
 type: guide
-topic: business
+topic: business-finance
 tags:
 - start
 date: '2026-11-16'
@@ -34,7 +34,7 @@ html: true
 <tr><td>Physical shop</td><td>Rent, fit-out, staff, licence</td><td>Steady footfall and a local following</td><td>Fixed costs that continue in slow months</td></tr>
 <tr><td>Bulk or wholesale trading</td><td>Larger stock, storage, import paperwork</td><td>Selling by the bale to other shops</td><td>Customs, margins squeezed by competition</td></tr>
 </tbody></table></div>
-<p>My advice is the one I give for any new venture: start with the smallest version that earns real money, then add the shop when the numbers prove it. Our guide on <a href="/blog/business/how-to-validate-a-business-idea/">validating a business idea</a> shows how to test before you invest.</p>
+<p>My advice is the one I give for any new venture: start with the smallest version that earns real money, then add the shop when the numbers prove it. Our guide on <a href="/blog/business-finance/how-to-validate-a-business-idea/">validating a business idea</a> shows how to test before you invest.</p>
 
 <h2 id="step-2-get-the-right-licence">Step 2: Get the right licence</h2>
 <p>Licensing authorities list second-hand trading under specific business activities. Free-zone and licensing pages describe a second-hand goods retail activity that covers thrift stores, antique dealers, second-hand bookshops and retail auction houses, and a separate used clothing and personal items trading activity that covers buying, selling, importing and exporting second-hand clothing, footwear and accessories. Some activity listings also describe a collection-and-export activity for used clothes that does not allow selling inside the emirate. That is why choosing the exact activity matters: the wrong one can stop you from selling to the public.</p>
@@ -44,7 +44,7 @@ html: true
 <li><strong>Trade name:</strong> reserve one and get initial approval before you sign a lease.</li>
 <li><strong>Premises:</strong> a shop needs a tenancy contract registered in the emirate (Ejari in Dubai).</li>
 </ul>
-<p>Typical licensing costs quoted by advisers range from a few thousand dirhams in a free zone to tens of thousands on the mainland, and they depend on the activity, the premises and the number of visas. Treat any figure you read, including mine, as a starting point and ask the authority for the current fee list. For the overall company setup picture, read <a href="/blog/business/start-a-business-in-the-uae-as-a-foreigner/">how to start a business in the UAE as a foreigner</a>.</p>
+<p>Typical licensing costs quoted by advisers range from a few thousand dirhams in a free zone to tens of thousands on the mainland, and they depend on the activity, the premises and the number of visas. Treat any figure you read, including mine, as a starting point and ask the authority for the current fee list. For the overall company setup picture, read <a href="/blog/business-finance/start-a-business-in-the-uae-as-a-foreigner/">how to start a business in the UAE as a foreigner</a>.</p>
 
 <h2 id="step-3-find-stock-you-can-sell">Step 3: Find stock you can sell</h2>
 <p>Stock is the business. Common sources are:</p>
@@ -60,7 +60,7 @@ html: true
 <p>Customers pay for confidence. Check every item for stains, smells, holes and broken zips. Wash or dry-clean what needs it, steam and fold or hang everything, and sort into grades, for example: premium or branded, good everyday items, bargain rail, and rags or donation. Price each grade separately. A clear, tidy rail with honest labels sells more than a pile with a sign saying "everything cheap".</p>
 
 <h2 id="step-5-price-for-profit-not-for-feelings">Step 5: Price for profit, not for feelings</h2>
-<p>Because every piece is different, pricing is a mix of rules and judgement. Start with simple fixed price points by grade (for example AED 10, 20, 35 and 60) and move items down after a set number of weeks. A common routine is to cut prices on slow items at set intervals and then bundle or donate what is left. The calculator below helps you check that the average price you get still covers the stock and your costs. For wider guidance on setting prices, see <a href="/blog/business/how-to-price-your-services/">how to price your services</a>, because the same thinking about costs and margin applies to products.</p>
+<p>Because every piece is different, pricing is a mix of rules and judgement. Start with simple fixed price points by grade (for example AED 10, 20, 35 and 60) and move items down after a set number of weeks. A common routine is to cut prices on slow items at set intervals and then bundle or donate what is left. The calculator below helps you check that the average price you get still covers the stock and your costs. For wider guidance on setting prices, see <a href="/blog/business-finance/how-to-price-your-services/">how to price your services</a>, because the same thinking about costs and margin applies to products.</p>
 
 <h2 id="try-it-the-thrift-stock-profit-calculator">Try it: the thrift stock profit calculator</h2>
 <p>Enter what you pay for a lot of stock and what you expect to sell. The tool shows revenue, profit, profit per piece and the monthly sales you need to cover your fixed costs. Use a cautious sellable share, because most beginners overestimate it.</p>
@@ -110,7 +110,7 @@ ids.forEach(function(i){document.getElementById(i).addEventListener('input',calc
 <li><strong>Drop days:</strong> announce a weekly day when new stock goes live. Scarcity is natural in thrift and it brings people back.</li>
 <li><strong>Sell-your-clothes service:</strong> let customers bring clothes to you for credit or a share of the sale. It brings stock and customers together.</li>
 </ul>
-<p>When you want a more systematic approach, use the planner in <a href="/blog/business/find-your-first-10-customers/">find your first 10 customers</a>.</p>
+<p>When you want a more systematic approach, use the planner in <a href="/blog/business-finance/find-your-first-10-customers/">find your first 10 customers</a>.</p>
 
 <h2 id="common-mistakes">Common mistakes</h2>
 <ul>
@@ -129,7 +129,7 @@ ids.forEach(function(i){document.getElementById(i).addEventListener('input',calc
 <li>Get a quote for one small lot and run the calculator with real numbers.</li>
 <li>Write a stop rule: how long you will test and what profit you need to continue.</li>
 </ol>
-<p>Then use the <a href="/blog/business/checklist-before-starting-a-new-venture/">checklist before starting a new venture</a> to make sure nothing obvious is missing.</p>
+<p>Then use the <a href="/blog/business-finance/checklist-before-starting-a-new-venture/">checklist before starting a new venture</a> to make sure nothing obvious is missing.</p>
 <section class="faq" aria-labelledby="faq"><h2 id="faq">Frequently asked questions</h2>
 <details><summary>What is ukay-ukay?</summary><p>Ukay-ukay is a Filipino term for second-hand clothing shops where items are sorted and sold cheaply. In the UAE the same type of business is usually called a thrift shop, a preloved store or second-hand clothing trading.</p></details>
 <details><summary>Do I need a licence to sell second-hand clothes in the UAE?</summary><p>Yes, selling to the public needs a licence with the right activity, issued by the emirate's licensing authority or a free zone. Confirm the exact activity, because some activities only allow collection and export, not selling to customers inside the emirate.</p></details>

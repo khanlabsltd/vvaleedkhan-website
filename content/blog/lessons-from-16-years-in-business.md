@@ -4,7 +4,7 @@ description: 'Eight lessons from sixteen years in business, from an English acad
   in 2010 to an agency: cash, people, records and patience, plus a free habits check.'
 slug: lessons-from-16-years-in-business
 type: guide
-topic: business
+topic: business-finance
 tags:
 - lessons
 date: '2026-11-03'
@@ -27,7 +27,7 @@ html: true
 
 <h2 id="lesson-1-cash-matters-more-than-profit-on-paper">Lesson 1: Cash matters more than profit on paper</h2>
 <p>A business can look profitable and still run out of money, because customers pay late and bills arrive early. Watch what is in the bank, not only what the books say. It is very important to keep cash, or readily available money. Expenses and bills should not come before revenue. When you make a profit, then decide which services to sign up for or what to improve. And for most things, never pay in advance: pay afterwards, if the product or service allows it.</p>
-<p>A practical habit is to look at your cash every week and write down what you expect to receive and pay over the next three months. The <a href="/blog/business/cash-flow-for-small-businesses/">13-week cash flow forecast</a> shows how.</p>
+<p>A practical habit is to look at your cash every week and write down what you expect to receive and pay over the next three months. The <a href="/blog/business-finance/cash-flow-for-small-businesses/">13-week cash flow forecast</a> shows how.</p>
 
 <h2 id="lesson-2-choose-people-slowly-and-let-go-of-the-wrong-ones-e">Lesson 2: Choose people slowly, and let go of the wrong ones early</h2>
 <p>The wrong hire or partner costs more than an empty chair. Over the years I have worked with many people as partners. You never know who is worth keeping and who is worth letting go. Time decides, and time teaches. You cannot judge someone by the cover, and you will find some extraordinary people hiding among simple, straightforward employees.</p>
@@ -50,7 +50,7 @@ html: true
 </ul>
 
 <h2 id="lesson-6-start-small-and-test-before-you-commit">Lesson 6: Start small and test before you commit</h2>
-<p>You learn more from a small first version than from months of planning. One of the most common things I hear from people is that you need a lot of money to start. They think that with plenty of money you can open a bigger store or business and quickly become successful. That is wrong. You have to do one of two things: test the market by doing business, or do such thorough research that you believe the business will succeed whatever the cost. For a step-by-step way to test, see <a href="/blog/business/how-to-validate-a-business-idea/">how to validate a business idea</a>.</p>
+<p>You learn more from a small first version than from months of planning. One of the most common things I hear from people is that you need a lot of money to start. They think that with plenty of money you can open a bigger store or business and quickly become successful. That is wrong. You have to do one of two things: test the market by doing business, or do such thorough research that you believe the business will succeed whatever the cost. For a step-by-step way to test, see <a href="/blog/business-finance/how-to-validate-a-business-idea/">how to validate a business idea</a>.</p>
 
 <h2 id="lesson-7-keep-learning-the-tools">Lesson 7: Keep learning the tools</h2>
 <p>Technology changes how every business works, from printing to apps to websites. Be an early adopter to stay ahead in the game. Test the new tools that could work for you and use them. They will help you and increase your efficiency in the long run.</p>
@@ -106,7 +106,7 @@ document.getElementById('hb-reset').addEventListener('click',function(){ans={};W
 <p>Stick to one business that you can do well, even if it is small or you are short on capital. For example, I started a fruit and vegetable business twice. If I had stuck to it, maybe it would have become a superstore for fruit and vegetables. Stay focused, work smart, and keep going.</p>
 
 <h2 id="looking-ahead">Looking ahead</h2>
-<p>After sixteen years, my advice is the same as what I would tell myself in 2010: stay focused, work smart and keep going. I plan to start a printing business again, this time with better records, more patience and a clearer focus. Skills and experience build up with every business, and that is worth more than money. If you are planning something new, run through the <a href="/blog/business/checklist-before-starting-a-new-venture/">checklist before starting a new venture</a> first.</p>
+<p>After sixteen years, my advice is the same as what I would tell myself in 2010: stay focused, work smart and keep going. I plan to start a printing business again, this time with better records, more patience and a clearer focus. Skills and experience build up with every business, and that is worth more than money. If you are planning something new, run through the <a href="/blog/business-finance/checklist-before-starting-a-new-venture/">checklist before starting a new venture</a> first.</p>
 <section class="faq" aria-labelledby="faq"><h2 id="faq">Frequently asked questions</h2>
 <details><summary>What is the most important lesson in business?</summary><p>Many owners say cash. Profit on paper means little if customers pay late and bills arrive early, so check your bank balance and the next three months every week.</p></details>
 <details><summary>How long should I give a new business before deciding if it works?</summary><p>In my experience at least a year, unless it is losing money you cannot afford. Closing too early was one of my biggest mistakes.</p></details>

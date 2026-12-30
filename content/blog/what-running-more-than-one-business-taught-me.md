@@ -4,7 +4,7 @@ description: 'Lessons from running several businesses at once: hiring, time, mon
   priorities and knowing when to stop, with a free attention budget planner.'
 slug: what-running-more-than-one-business-taught-me
 type: guide
-topic: business
+topic: business-finance
 tags:
 - lessons
 date: '2026-11-01'
@@ -23,7 +23,7 @@ html: true
 
 <h2 id="1-you-stop-being-the-person-who-does-the-work">1. You stop being the person who does the work</h2>
 <p>With one business you can do everything yourself. With several you cannot be in every one of them, so your job becomes setting direction, choosing people and checking results. For most of my life I have been a one-man show, but running multiple businesses makes that impossible: you have to hire people. You will not hire the right people on the first try. You will make mistakes, and it takes time to learn who is good, who is best, and what kind of person or talent works best for which task or business.</p>
-<p>A practical way to make this shift is to write down, for each business, the three things only you can do (for example, deciding prices, approving big spending, meeting key customers) and hand over everything else. If you are not sure when to bring in help, read <a href="/blog/business/when-to-hire-your-first-employee/">when to hire your first employee</a>.</p>
+<p>A practical way to make this shift is to write down, for each business, the three things only you can do (for example, deciding prices, approving big spending, meeting key customers) and hand over everything else. If you are not sure when to bring in help, read <a href="/blog/business-finance/when-to-hire-your-first-employee/">when to hire your first employee</a>.</p>
 
 <h2 id="2-attention-is-the-real-budget-not-money">2. Attention is the real budget, not money</h2>
 <p>Money can be borrowed or earned back. A day cannot. Every new venture takes attention from the others, so the question is not "can I afford it?" but "what will get less of me if I do this?" Time is a rare resource: you have only one mind and a few hours a day, and you cannot give them to every business. A fruit and vegetable business I ran alongside my agency needed me there in person, which left little attention for anything else. The business that gets most of your time will be the most polished and the one most likely to succeed.</p>
@@ -31,7 +31,7 @@ html: true
 
 <h2 id="3-each-business-needs-its-own-numbers">3. Each business needs its own numbers</h2>
 <p>When the money of several businesses blends together, a weak one hides behind a strong one. Keep separate accounts, separate reports and a separate yes-or-no on whether each one is earning its place. Never run a business on another business's money. Let each one stand on its own. Pay yourself a salary from the business, and do not take all the profit out as pocket money.</p>
-<p>A simple monthly page per business is enough: money in, money out, what is owed to you, what you owe, and the hours you spent. If a business cannot show those five numbers, you are running it by feel. For the cash side, the <a href="/blog/business/cash-flow-for-small-businesses/">13-week cash flow forecast</a> works well for each business separately.</p>
+<p>A simple monthly page per business is enough: money in, money out, what is owed to you, what you owe, and the hours you spent. If a business cannot show those five numbers, you are running it by feel. For the cash side, the <a href="/blog/business-finance/cash-flow-for-small-businesses/">13-week cash flow forecast</a> works well for each business separately.</p>
 
 <h2 id="4-something-is-always-neglected-so-choose-it-on-purpose">4. Something is always neglected, so choose it on purpose</h2>
 <p>You cannot give equal time to everything. Decide which business gets your best hours this quarter, and accept that another will run on the minimum. Even when you manage several businesses, you have to run on priorities. Without them you end up with one successful business and the others left behind.</p>
@@ -43,7 +43,7 @@ html: true
 
 <h2 id="6-knowing-when-to-stop-is-a-skill">6. Knowing when to stop is a skill</h2>
 <p>Starting is exciting and stopping is not, but a business that drains time and gives nothing back costs more than it shows. If something is not working for the time being, it is important to stop. I stopped my printing business because it was taking too much time and needed more capital to earn good revenue. If I had kept running it, it would still have survived, but the revenue it generated was not enough and it was slowing me down. The opposite mistake is just as real. I closed several early businesses before they had a fair test, sometimes before six months or a year, and that was my biggest mistake. Stop when a business has had a fair chance and still does not work. I plan to start a printing business again, with what I have learned since.</p>
-<p>Write your stop rule when you start, not when you are tired: how long you will give it, what number you need to see, and how much you are willing to lose. Our <a href="/blog/business/checklist-before-starting-a-new-venture/">checklist before starting a new venture</a> includes the exit question for exactly this reason.</p>
+<p>Write your stop rule when you start, not when you are tired: how long you will give it, what number you need to see, and how much you are willing to lose. Our <a href="/blog/business-finance/checklist-before-starting-a-new-venture/">checklist before starting a new venture</a> includes the exit question for exactly this reason.</p>
 
 <h2 id="try-it-the-attention-budget-planner">Try it: the attention budget planner</h2>
 <p>Enter the hours you can really give each week and up to four businesses. The planner shows how much of your time each one takes, what each hour earns, and whether you are overbooked. Your numbers stay in your browser.</p>

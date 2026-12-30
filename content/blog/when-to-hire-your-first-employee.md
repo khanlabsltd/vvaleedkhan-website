@@ -4,7 +4,7 @@ description: Know when to hire, what the real monthly cost is and which role com
   first. Includes a readiness check and a true-cost calculator.
 slug: when-to-hire-your-first-employee
 type: guide
-topic: business
+topic: business-finance
 tags:
 - grow
 date: '2026-11-12'
@@ -22,7 +22,7 @@ html: true
 <p>For many owners, the first hire feels like a leap. Payroll is a fixed cost, the wrong person can cost months, and you have never done it before. Yet staying a one-person business forever caps what you can earn and how much you can rest. This guide explains how to know when you are ready, what the first hire really costs, which role to choose, and how to do it carefully. Use the readiness check and the calculator on this page to put your own numbers on the decision.</p>
 
 <h2 id="the-shift-from-doing-to-directing">The shift from doing to directing</h2>
-<p>When you are alone, you do the work, sell it, invoice it and fix it. When you hire, your job changes. You become someone who explains, checks and corrects, and for a while you may be slower because teaching takes time. For most of my life I was a one-man show, and running several businesses made that impossible: you have to hire people, which I describe in <a href="/blog/business/what-running-more-than-one-business-taught-me/">what running more than one business taught me</a>. You will not choose perfectly on the first try. That is normal, and it is why you should plan your first hire as a test, not a marriage.</p>
+<p>When you are alone, you do the work, sell it, invoice it and fix it. When you hire, your job changes. You become someone who explains, checks and corrects, and for a while you may be slower because teaching takes time. For most of my life I was a one-man show, and running several businesses made that impossible: you have to hire people, which I describe in <a href="/blog/business-finance/what-running-more-than-one-business-taught-me/">what running more than one business taught me</a>. You will not choose perfectly on the first try. That is normal, and it is why you should plan your first hire as a test, not a marriage.</p>
 
 <h2 id="signs-you-are-ready">Signs you are ready</h2>
 <ul>
@@ -50,7 +50,7 @@ html: true
 <ul>
 <li><strong>A delivery assistant,</strong> who does the repeatable production work so you can sell and manage.</li>
 <li><strong>An administrator or virtual assistant,</strong> for scheduling, invoicing, follow-ups and customer messages.</li>
-<li><strong>A salesperson or business developer,</strong> if you are good at delivery but have too few leads. See our guide to <a href="/blog/business/business-development-for-small-companies/">business development for small companies</a>.</li>
+<li><strong>A salesperson or business developer,</strong> if you are good at delivery but have too few leads. See our guide to <a href="/blog/business-finance/business-development-for-small-companies/">business development for small companies</a>.</li>
 <li><strong>A specialist,</strong> such as a designer or developer, when a skill gap limits what you can sell.</li>
 </ul>
 <p>Hire for the bottleneck, not for a title. Also hire to complement yourself: if you are creative and disorganised, find someone who is calm and structured.</p>
@@ -127,7 +127,7 @@ cost();
 <p>They may be excellent, but mixing friendship and management can be difficult. If you do it, agree on expectations in writing and treat them like any other employee.</p>
 
 <h2 id="contracts-and-legal-basics">Contracts and legal basics</h2>
-<p>Every country has its own rules on employment contracts, probation periods, working hours, leave, termination and benefits. In the UAE, work permits and contracts are tied to the licensed company and follow labour regulations, and in Pakistan, labour laws and social security or old-age benefit schemes can apply depending on size and location. These are examples, not advice. Before the first hire, ask a local lawyer or accountant for a basic contract template and a checklist of registrations. It is cheaper to get this right at the start than to fix it later. If you are still deciding on your company structure, read our guides on <a href="/blog/business/register-a-business-in-pakistan/">registering in Pakistan</a> and <a href="/blog/business/start-a-business-in-the-uae-as-a-foreigner/">starting in the UAE</a>.</p>
+<p>Every country has its own rules on employment contracts, probation periods, working hours, leave, termination and benefits. In the UAE, work permits and contracts are tied to the licensed company and follow labour regulations, and in Pakistan, labour laws and social security or old-age benefit schemes can apply depending on size and location. These are examples, not advice. Before the first hire, ask a local lawyer or accountant for a basic contract template and a checklist of registrations. It is cheaper to get this right at the start than to fix it later. If you are still deciding on your company structure, read our guides on <a href="/blog/business-finance/register-a-business-in-pakistan/">registering in Pakistan</a> and <a href="/blog/business-finance/start-a-business-in-the-uae-as-a-foreigner/">starting in the UAE</a>.</p>
 
 <h2 id="the-first-30-days">The first 30 days</h2>
 <ul>
@@ -148,7 +148,7 @@ cost();
 </ul>
 
 <h2 id="next-steps">Next steps</h2>
-<p>Put the hire into your cash plan with the <a href="/blog/business/cash-flow-for-small-businesses/">cash flow forecast</a>, and make sure your prices can support the cost with the <a href="/blog/business/how-to-price-your-services/">pricing calculator</a>. If you want to talk through whether, when and who to hire, that is the kind of problem I work on with founders through <a href="/blog/work-with-me/">consultancy sessions</a>.</p>
+<p>Put the hire into your cash plan with the <a href="/blog/business-finance/cash-flow-for-small-businesses/">cash flow forecast</a>, and make sure your prices can support the cost with the <a href="/blog/business-finance/how-to-price-your-services/">pricing calculator</a>. If you want to talk through whether, when and who to hire, that is the kind of problem I work on with founders through <a href="/blog/work-with-me/">consultancy sessions</a>.</p>
 <section class="faq" aria-labelledby="faq"><h2 id="faq">Frequently asked questions</h2>
 <details><summary>How do I know I am ready to hire my first employee?</summary><p>You are likely ready when demand exceeds your capacity, your income has been steady for several months, you can describe the work in writing, and you have enough cash to carry the cost through the ramp-up period.</p></details>
 <details><summary>Should my first hire be full-time or part-time?</summary><p>If you are unsure of demand, start with a freelancer or part-time help. Move to full-time when there is enough regular work to keep the person productive.</p></details>

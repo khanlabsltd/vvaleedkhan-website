@@ -4,7 +4,7 @@ description: The two approvals you need in Dubai, realistic cost ranges, the ord
   of steps and a free restaurant startup budget calculator.
 slug: how-to-start-a-restaurant-in-the-uae
 type: guide
-topic: business
+topic: business-finance
 tags:
 - start
 date: '2026-11-17'
@@ -35,7 +35,7 @@ html: true
 <h2 id="step-by-step-in-the-right-order">Step by step, in the right order</h2>
 <ol>
 <li><strong>Define the concept.</strong> Cuisine, size, dine-in or delivery, price level, who you serve. This decides the licence activity, the space and the budget.</li>
-<li><strong>Choose mainland or free zone.</strong> A restaurant open to the public usually needs a mainland licence so you can lease space in any commercial area. Free zones can suit delivery-only or specific locations. Read <a href="/blog/business/start-a-business-in-the-uae-as-a-foreigner/">how to start a business in the UAE as a foreigner</a> for the comparison.</li>
+<li><strong>Choose mainland or free zone.</strong> A restaurant open to the public usually needs a mainland licence so you can lease space in any commercial area. Free zones can suit delivery-only or specific locations. Read <a href="/blog/business-finance/start-a-business-in-the-uae-as-a-foreigner/">how to start a business in the UAE as a foreigner</a> for the comparison.</li>
 <li><strong>Reserve a trade name and get initial approval</strong> from the licensing authority.</li>
 <li><strong>Find premises before you commit.</strong> Check that the unit can take the kitchen you need: extraction and ventilation, grease trap, water, gas and electricity, storage, and any restrictions in the building.</li>
 <li><strong>Submit the layout to Dubai Municipality for approval before fit-out.</strong> A plan rejected at this stage saves you building a non-compliant kitchen.</li>
@@ -111,12 +111,12 @@ ids.forEach(function(i){document.getElementById(i).addEventListener('input',calc
 <ul>
 <li><strong>Keep the menu small.</strong> Fewer dishes mean less waste, faster service and easier training.</li>
 <li><strong>Cost every dish.</strong> Food cost as a share of the selling price is often aimed at about a third, but it depends on your concept. Work it out dish by dish.</li>
-<li><strong>Staff are your largest controllable cost.</strong> Plan shifts around busy hours, and read <a href="/blog/business/when-to-hire-your-first-employee/">when to hire your first employee</a> for how to count true hiring costs.</li>
+<li><strong>Staff are your largest controllable cost.</strong> Plan shifts around busy hours, and read <a href="/blog/business-finance/when-to-hire-your-first-employee/">when to hire your first employee</a> for how to count true hiring costs.</li>
 <li><strong>Delivery apps</strong> bring orders but take commission, so price delivery items accordingly.</li>
 </ul>
 
 <h2 id="cash-flow-the-quiet-killer">Cash flow: the quiet killer</h2>
-<p>Restaurants pay rent, salaries and suppliers on fixed dates while sales build slowly. Build a <a href="/blog/business/cash-flow-for-small-businesses/">13-week cash flow forecast</a> before you open and update it weekly. The month when you cannot pay a supplier is usually the month you discovered the plan was too optimistic.</p>
+<p>Restaurants pay rent, salaries and suppliers on fixed dates while sales build slowly. Build a <a href="/blog/business-finance/cash-flow-for-small-businesses/">13-week cash flow forecast</a> before you open and update it weekly. The month when you cannot pay a supplier is usually the month you discovered the plan was too optimistic.</p>
 
 <h2 id="common-mistakes">Common mistakes</h2>
 <ul>
@@ -133,7 +133,7 @@ ids.forEach(function(i){document.getElementById(i).addEventListener('input',calc
 <li>Write the concept in one page: customer, menu, price level, size.</li>
 <li>Ask the licensing authority and Dubai Municipality for the current requirements and fees for your activity.</li>
 <li>Collect three quotes for fit-out and equipment for a real unit and put them into the calculator.</li>
-<li>Run the <a href="/blog/business/checklist-before-starting-a-new-venture/">new venture checklist</a> and write your stop rule.</li>
+<li>Run the <a href="/blog/business-finance/checklist-before-starting-a-new-venture/">new venture checklist</a> and write your stop rule.</li>
 </ol>
 <p>Official information is available from <a href="https://www.dm.gov.ae" rel="noopener" target="_blank">Dubai Municipality</a> and the UAE government portal <a href="https://u.ae" rel="noopener" target="_blank">u.ae</a>.</p>
 <section class="faq" aria-labelledby="faq"><h2 id="faq">Frequently asked questions</h2>

@@ -4,7 +4,7 @@ description: Work out your hourly rate, quote projects with confidence and build
   packages. Includes a free pricing calculator.
 slug: how-to-price-your-services
 type: guide
-topic: business
+topic: business-finance
 tags:
 - money
 date: '2026-11-08'
@@ -57,7 +57,7 @@ html: true
 <tr><td>Retainer</td><td>Monthly fee for a set amount of work or availability.</td><td>Ongoing support, marketing, bookkeeping, consulting.</td><td>Unused hours and unlimited requests. Cap both.</td></tr>
 <tr><td>Value-based</td><td>Price relates to the benefit to the client.</td><td>When you clearly increase revenue or reduce cost.</td><td>You must be able to show the value and agree on how to measure it.</td></tr>
 </tbody></table></div>
-<p>Most small agencies and consultants do best with fixed prices and retainers, using the hourly rate as an internal check. That is the structure I describe in <a href="/blog/business/set-up-a-small-agency-from-zero/">how to set up a small agency from zero</a>: clear packages, a deposit, and a defined scope.</p>
+<p>Most small agencies and consultants do best with fixed prices and retainers, using the hourly rate as an internal check. That is the structure I describe in <a href="/blog/business-finance/set-up-a-small-agency-from-zero/">how to set up a small agency from zero</a>: clear packages, a deposit, and a defined scope.</p>
 
 <h2 id="step-4-quote-a-project-with-a-buffer">Step 4: Quote a project with a buffer</h2>
 <p>To quote a fixed price, estimate the hours for each part of the work: discovery, production, review rounds, project management and delivery. Then add a buffer. Experienced providers add 15 to 30 percent because projects almost always take longer than planned: clients are slow to reply, requirements change, and feedback arrives late.</p>
@@ -139,7 +139,7 @@ calc();
 <p>If these sound familiar, raise prices for new customers first, then for existing ones with notice. Most clients accept reasonable increases when the relationship is good and the work is reliable. A few will leave, and that is usually a smaller loss than it feels.</p>
 
 <h2 id="what-to-do-next">What to do next</h2>
-<p>Put your prices into your <a href="/blog/business/one-page-business-plan/">one-page business plan</a>, then test them with real prospects as part of <a href="/blog/business/find-your-first-10-customers/">finding your first ten customers</a>. Track what happens to cash with the <a href="/blog/business/cash-flow-for-small-businesses/">cash flow calculator</a>. If you want help pricing a consultancy, agency or advisory offer, <a href="/blog/work-with-me/">get in touch</a>.</p>
+<p>Put your prices into your <a href="/blog/business-finance/one-page-business-plan/">one-page business plan</a>, then test them with real prospects as part of <a href="/blog/business-finance/find-your-first-10-customers/">finding your first ten customers</a>. Track what happens to cash with the <a href="/blog/business-finance/cash-flow-for-small-businesses/">cash flow calculator</a>. If you want help pricing a consultancy, agency or advisory offer, <a href="/blog/work-with-me/">get in touch</a>.</p>
 <section class="faq" aria-labelledby="faq"><h2 id="faq">Frequently asked questions</h2>
 <details><summary>How do I calculate my hourly rate?</summary><p>Add the monthly take-home pay you want and your monthly business costs, divide by one minus your tax and savings rate, then divide by the number of hours you can bill each month. The calculator on this page does it for you.</p></details>
 <details><summary>Should I charge hourly or per project?</summary><p>Use hourly pricing when the scope is unclear or the work is ongoing support. Use fixed prices for defined projects and retainers for continuing work. Always check fixed prices against your hourly rate to make sure the job pays.</p></details>

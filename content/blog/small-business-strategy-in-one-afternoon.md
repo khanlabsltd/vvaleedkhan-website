@@ -4,7 +4,7 @@ description: 'A four-hour method to set a clear strategy: review the facts, choo
   a focus, decide what to stop and set 90-day goals, with a free worksheet.'
 slug: small-business-strategy-in-one-afternoon
 type: guide
-topic: business
+topic: business-finance
 tags:
 - plan
 date: '2026-11-15'
@@ -31,7 +31,7 @@ html: true
 <li><strong>What will we stop?</strong> The things that drain time and money.</li>
 <li><strong>What are the next 90 days?</strong> Three goals with numbers and owners.</li>
 </ol>
-<p>If you have not yet written a basic plan, start with the <a href="/blog/business/one-page-business-plan/">one-page business plan</a>, then come back. The plan describes the business. The strategy chooses where to push.</p>
+<p>If you have not yet written a basic plan, start with the <a href="/blog/business-finance/one-page-business-plan/">one-page business plan</a>, then come back. The plan describes the business. The strategy chooses where to push.</p>
 
 <h2 id="prepare-before-you-sit-down-30-minutes">Prepare before you sit down (30 minutes)</h2>
 <p>A good afternoon starts with good inputs. Gather, in one place:</p>
@@ -66,7 +66,7 @@ html: true
 <li>What do customers praise, and what do they complain about?</li>
 <li>What are we afraid to look at?</li>
 </ul>
-<p>Write down three things that are working and three that are not. If you have no numbers, that is a finding: your first goal may be to start tracking them. The <a href="/blog/business/cash-flow-for-small-businesses/">cash flow guide</a> shows a simple way to start.</p>
+<p>Write down three things that are working and three that are not. If you have no numbers, that is a finding: your first goal may be to start tracking them. The <a href="/blog/business-finance/cash-flow-for-small-businesses/">cash flow guide</a> shows a simple way to start.</p>
 
 <h3>Step 2: Choose where to play</h3>
 <p>You cannot be everything to everyone. Use your facts to answer:</p>
@@ -90,7 +90,7 @@ html: true
 <li>Tasks that someone else could do better or cheaper.</li>
 <li>Meetings, reports and tools that nobody uses.</li>
 </ul>
-<p>I learned the value of focus by running several businesses: attention is the real budget, as I wrote in <a href="/blog/business/what-running-more-than-one-business-taught-me/">what running more than one business taught me</a>. Stopping something does not mean failing. It frees capacity for what matters. A word of caution from the same experience: give things a fair test before you stop them, and do not abandon something just because it is slow.</p>
+<p>I learned the value of focus by running several businesses: attention is the real budget, as I wrote in <a href="/blog/business-finance/what-running-more-than-one-business-taught-me/">what running more than one business taught me</a>. Stopping something does not mean failing. It frees capacity for what matters. A word of caution from the same experience: give things a fair test before you stop them, and do not abandon something just because it is slow.</p>
 
 <h3>Step 5: Set three goals for 90 days</h3>
 <p>Choose no more than three. Each goal should have a number, a date and a first action. Compare:</p>
@@ -98,7 +98,7 @@ html: true
 <li>Weak: "Get more clients."</li>
 <li>Strong: "Sign five new clinics at an average of AED 6,000 by 15 March. First action: send 40 personalised messages by Friday."</li>
 </ul>
-<p>Make sure the goals follow from your strategy. They should move you towards the chosen customers and offers, increase revenue or margin, or remove a clear risk. If you want a hand with the numbers, use the <a href="/blog/business/business-development-for-small-companies/">pipeline calculator</a> to size your lead target and the <a href="/blog/business/how-to-price-your-services/">pricing calculator</a> to check your prices.</p>
+<p>Make sure the goals follow from your strategy. They should move you towards the chosen customers and offers, increase revenue or margin, or remove a clear risk. If you want a hand with the numbers, use the <a href="/blog/business-finance/business-development-for-small-companies/">pipeline calculator</a> to size your lead target and the <a href="/blog/business-finance/how-to-price-your-services/">pricing calculator</a> to check your prices.</p>
 
 <h3>Step 6: Set the rhythm</h3>
 <p>A strategy dies when nobody looks at it. Decide:</p>
@@ -164,7 +164,7 @@ document.getElementById('s-clear').addEventListener('click',function(){if(!confi
 </ul>
 
 <h2 id="what-to-do-after-the-afternoon">What to do after the afternoon</h2>
-<p>Within 24 hours, do the first action for each goal, even if it is small. Share the one-page summary with the people who need to know. Then run your first weekly review. If you want help running this session for your company, challenging your choices and building the 90-day plan, that is a core part of my <a href="/blog/work-with-me/">consultancy and strategy work</a>. You can also look at the first article in this series, <a href="/blog/business/how-to-validate-a-business-idea/">how to validate a business idea</a>, if you are still choosing what to build.</p>
+<p>Within 24 hours, do the first action for each goal, even if it is small. Share the one-page summary with the people who need to know. Then run your first weekly review. If you want help running this session for your company, challenging your choices and building the 90-day plan, that is a core part of my <a href="/blog/work-with-me/">consultancy and strategy work</a>. You can also look at the first article in this series, <a href="/blog/business-finance/how-to-validate-a-business-idea/">how to validate a business idea</a>, if you are still choosing what to build.</p>
 <section class="faq" aria-labelledby="faq"><h2 id="faq">Frequently asked questions</h2>
 <details><summary>What is a business strategy in simple terms?</summary><p>A set of choices about which customers you serve, what you offer, how you win against alternatives, and what you will not do. It guides how you use limited time, money and attention.</p></details>
 <details><summary>How long does it take to create a small business strategy?</summary><p>A useful first version takes about four hours if you have your numbers ready. You then refine it through weekly and monthly reviews and a fuller reset every quarter.</p></details>

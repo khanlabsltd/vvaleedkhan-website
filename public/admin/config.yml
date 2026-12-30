@@ -39,6 +39,7 @@ collections:
           - {label: Travel, value: travel}
           - {label: Food and drink, value: food-and-drink}
           - {label: Technology, value: technology}
+          - {label: Business & Finance, value: business-finance}
           - {label: Lifestyle, value: lifestyle}
       - label: Type
         name: type

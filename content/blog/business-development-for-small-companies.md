@@ -4,7 +4,7 @@ description: Learn what business development is, build a target list and pipelin
   and size your leads with a free pipeline coverage calculator.
 slug: business-development-for-small-companies
 type: guide
-topic: business
+topic: business-finance
 tags:
 - grow
 date: '2026-11-13'
@@ -31,7 +31,7 @@ html: true
 <tr><td>Business development</td><td>Where will our next opportunities and relationships come from?</td><td>Partnerships, referral programmes, new segments, key accounts, new offers.</td></tr>
 </tbody></table></div>
 <p>In a small company, one person often does all three. That is fine, as long as you know which hat you are wearing. Business development is the long game. It builds the channels that bring qualified conversations, so selling does not start from zero every month.</p>
-<p>If you have no customers yet, begin with <a href="/blog/business/find-your-first-10-customers/">finding your first ten customers</a>, which is the hands-on version of this topic. This article is for when you have a few customers and want a repeatable way to get more.</p>
+<p>If you have no customers yet, begin with <a href="/blog/business-finance/find-your-first-10-customers/">finding your first ten customers</a>, which is the hands-on version of this topic. This article is for when you have a few customers and want a repeatable way to get more.</p>
 
 <h2 id="step-1-define-your-ideal-customer">Step 1: Define your ideal customer</h2>
 <p>Look at the customers you already have and ask which ones you want more of. Score them on three questions: Did they pay well and on time? Was the work a good fit for your skills? Are they easy to work with and likely to buy again or refer others? The best customers share patterns: industry, size, role of the buyer, problem, location. Write those patterns down as your <strong>ideal customer profile</strong>.</p>
@@ -67,7 +67,7 @@ html: true
 <p>Not every enquiry deserves a long proposal. Before you write one, check four things: need (is it real?), money (is there a budget?), authority (am I talking to the decision-maker?), and timing (when do they want to start?). A prospect who fails two of these is not ready, and you can politely park them.</p>
 
 <h3>Write proposals that are easy to approve</h3>
-<p>A good proposal is one or two pages: a summary of their problem in their words, what you will do, what is included and excluded, the timeline, the price and the next step. Offer two or three options if possible, as described in our <a href="/blog/business/how-to-price-your-services/">pricing guide</a>. Follow up within two working days. Many deals are lost not because of price but because nobody followed up.</p>
+<p>A good proposal is one or two pages: a summary of their problem in their words, what you will do, what is included and excluded, the timeline, the price and the next step. Offer two or three options if possible, as described in our <a href="/blog/business-finance/how-to-price-your-services/">pricing guide</a>. Follow up within two working days. Many deals are lost not because of price but because nobody followed up.</p>
 
 <h2 id="step-5-grow-existing-accounts">Step 5: Grow existing accounts</h2>
 <p>New customers are expensive to win. Existing customers already trust you. Once a project is delivered, ask:</p>
@@ -152,7 +152,7 @@ calc();
 </ul>
 
 <h2 id="what-to-do-next">What to do next</h2>
-<p>Write your ideal customer profile and a first list of 50 names this week. Add your numbers to your <a href="/blog/business/one-page-business-plan/">one-page plan</a>. When your pipeline starts to work and demand grows beyond what you can handle, read <a href="/blog/business/when-to-hire-your-first-employee/">when to hire your first employee</a>. And if you would like help building a business development system for your company, that is what I do through <a href="/blog/work-with-me/">consultancy and strategy work</a>.</p>
+<p>Write your ideal customer profile and a first list of 50 names this week. Add your numbers to your <a href="/blog/business-finance/one-page-business-plan/">one-page plan</a>. When your pipeline starts to work and demand grows beyond what you can handle, read <a href="/blog/business-finance/when-to-hire-your-first-employee/">when to hire your first employee</a>. And if you would like help building a business development system for your company, that is what I do through <a href="/blog/work-with-me/">consultancy and strategy work</a>.</p>
 <section class="faq" aria-labelledby="faq"><h2 id="faq">Frequently asked questions</h2>
 <details><summary>What is the difference between business development and sales?</summary><p>Sales focuses on turning specific opportunities into customers. Business development focuses on creating the opportunities and relationships that sales will later close, such as partnerships, new segments and referral channels.</p></details>
 <details><summary>How much time should a small business owner spend on business development?</summary><p>A common starting point is three to five focused hours a week. The exact amount depends on your pipeline. If it is thin, spend more time on it until it recovers.</p></details>

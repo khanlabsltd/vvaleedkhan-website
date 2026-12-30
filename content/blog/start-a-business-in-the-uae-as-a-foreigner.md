@@ -4,7 +4,7 @@ description: Mainland or free zone? Compare costs, licences, visas, corporate ta
   and VAT, then use a free tool to pick a route and estimate year-one costs.
 slug: start-a-business-in-the-uae-as-a-foreigner
 type: guide
-topic: business
+topic: business-finance
 tags:
 - start
 date: '2026-11-10'
@@ -141,11 +141,11 @@ tot();
 <li><strong>Underestimating the bank.</strong> Account opening can take weeks and needs paperwork.</li>
 <li><strong>Missing tax deadlines.</strong> Penalties apply for late corporate tax or VAT registration.</li>
 <li><strong>Forgetting renewal costs.</strong> Ask for the second-year price upfront.</li>
-<li><strong>Not testing demand first.</strong> A licence and an office are expensive ways to learn nobody wants your service. Use a <a href="/blog/business/how-to-validate-a-business-idea/">small paid test</a> before you commit.</li>
+<li><strong>Not testing demand first.</strong> A licence and an office are expensive ways to learn nobody wants your service. Use a <a href="/blog/business-finance/how-to-validate-a-business-idea/">small paid test</a> before you commit.</li>
 </ul>
 
 <h2 id="where-to-go-next">Where to go next</h2>
-<p>Write your plan on one page with our <a href="/blog/business/one-page-business-plan/">business plan builder</a>, work out your prices using the <a href="/blog/business/how-to-price-your-services/">pricing calculator</a>, and plan your first months of money with the <a href="/blog/business/cash-flow-for-small-businesses/">cash flow forecast</a>. If your business is based in Pakistan instead, read <a href="/blog/business/register-a-business-in-pakistan/">how to register a business in Pakistan</a>.</p>
+<p>Write your plan on one page with our <a href="/blog/business-finance/one-page-business-plan/">business plan builder</a>, work out your prices using the <a href="/blog/business-finance/how-to-price-your-services/">pricing calculator</a>, and plan your first months of money with the <a href="/blog/business-finance/cash-flow-for-small-businesses/">cash flow forecast</a>. If your business is based in Pakistan instead, read <a href="/blog/business-finance/register-a-business-in-pakistan/">how to register a business in Pakistan</a>.</p>
 <section class="faq" aria-labelledby="faq"><h2 id="faq">Frequently asked questions</h2>
 <details><summary>Can a foreigner start a business in the UAE without a local partner?</summary><p>Yes, in many cases. Free zones allow 100% foreign ownership, and the mainland allows it for most commercial and industrial activities since 2021. Some strategic or regulated activities have extra rules.</p></details>
 <details><summary>What is cheaper, mainland or free zone?</summary><p>Free zone packages are usually cheaper for the first year, especially in the northern emirates and for no-visa packages. Mainland costs more but allows direct trading across the UAE. Compare total costs, including renewal.</p></details>

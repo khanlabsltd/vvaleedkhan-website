@@ -4,8 +4,9 @@ description: "Etisalat money (e& money) review from a UAE user since 2024: fees,
 slug: etisalat-money-review
 redirect_from:
   - /blog/lifestyle/e-and-money-review/
+  - /blog/lifestyle/etisalat-money-review/
 type: review
-topic: lifestyle
+topic: business-finance
 tags: [uae, money]
 date: 2026-12-30
 updated: 2026-12-30
