@@ -5,7 +5,7 @@ SITE=os.path.join(ROOT,'public')
 OUT=SITE
 BASE='https://vvaleedkhan.com'
 SAMEAS=['https://www.instagram.com/vvaleedkhan/','https://www.youtube.com/@vvaleedkhan','https://www.facebook.com/Vvaleedkhan/','https://medium.com/@vvaleedkhan','https://x.com/vvaleedkhan']
-TOPICS={'guides':('Guides','Visas, Emirates ID, UAE PASS, driving, passports and bills.'),
+TOPICS={'guides':('Guides','Practical, step-by-step guides on living, working and getting things done in the UAE and Pakistan, written from real experience.'),
 'travel':('Travel','Trips, places, things to do and getting around.'),
 'food-and-drink':('Food and drink','Restaurants, street food, juices and what to order.'),
 'technology':('Technology','Apps, phones, gadgets and digital services.'),
@@ -295,7 +295,7 @@ def main():
     paginate('/blog/archive/','All posts | Waleed Khan','Every post on the blog, newest first.','<p class="eyebrow">Archive</p><h1>All posts</h1>',posts,[('/blog/','Blog'),'All posts'])
     for k,(name,desc) in tl():
         ps=[p for p in posts if p['topic']==k]
-        paginate('/blog/%s/'%k,name+' | Waleed Khan',desc,'<p class="eyebrow">Topic</p><h1>%s</h1><p class="lede">%s</p>'%(name,desc),ps,[('/blog/','Blog'),name])
+        paginate('/blog/%s/'%k,name+' | Waleed Khan',desc,'<p class="eyebrow">Topic</p><h1>%s</h1>%s'%(name,'' if k=='guides' else '<p class="lede">%s</p>'%desc),ps,[('/blog/','Blog'),name])
     rv=[p for p in posts if p['type']=='review']
     paginate('/blog/reviews/','Reviews | Waleed Khan','Every restaurant, service and product review on the blog.','<p class="eyebrow">Collection</p><h1>Reviews</h1><p class="lede">Every review in one place.</p>',rv,[('/blog/','Blog'),'Reviews'])
     for t,ps in tags.items():
