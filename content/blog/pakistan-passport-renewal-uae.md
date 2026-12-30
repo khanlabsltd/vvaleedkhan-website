@@ -1,12 +1,12 @@
 ---
-title: "Pakistan Passport Renewal in UAE: Step by Step (2026)"
-description: "How to renew a Pakistani passport in the UAE in 2026: online or at the Dubai consulate or Abu Dhabi embassy, with fees and steps."
+title: "Pakistan Passport Renewal in UAE 2026: Fees & Steps"
+description: "Renew a Pakistani passport in the UAE in 2026: e-Passport fees from AED 145, online or at the Dubai consulate or Abu Dhabi embassy, documents, timing."
 slug: pakistan-passport-renewal-uae
 type: guide
 topic: guides
 tags: [uae]
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-30
 author: waleed-khan
 image: ""
 image_alt: ""
@@ -29,7 +29,7 @@ You can renew a Pakistani passport from the UAE online through the DGIP portal o
 
 This guide is for Pakistani citizens living in the UAE who need to renew an expiring or expired passport. By the end you will know which route to use, what it costs in AED, which documents to bring and how long to wait.
 
-*Last updated: November 2026. Checked against the Consulate General of Pakistan in Dubai, the DGIP website and the embassy's e-Passport notice as reported by Khaleej Times.*
+*Last updated: 30 December 2026. Checked against the Consulate General of Pakistan in Dubai's website, the DGIP website and the e-Passport fee notice for the UAE missions as reported by ProPakistani and Khaleej Times. General information, not legal advice.*
 
 ## In this guide
 
@@ -39,6 +39,8 @@ This guide is for Pakistani citizens living in the UAE who need to renew an expi
 - [Fees in AED and PKR](#pakistan-passport-renewal-fees-in-the-uae-aed-and-pkr)
 - [What to bring](#what-to-bring-checklist)
 - [How long it takes](#how-long-it-takes-and-how-you-get-the-passport)
+- [Track your application](#how-to-track-your-passport-application)
+- [Consulate timings and appointments](#dubai-consulate-timings-and-appointments)
 - [Do you need a police clearance?](#do-you-need-a-police-clearance-to-renew)
 - [Mistakes to avoid](#mistakes-to-avoid)
 - [FAQ](#frequently-asked-questions)
@@ -78,7 +80,7 @@ Use the email address you gave to get updates, or track the application on the D
 
 ### Step 1: Pick your mission and check its booking rules
 
-Use the Consulate General of Pakistan in Dubai ([pakistanconsulatedubai.ae](https://pakistanconsulatedubai.ae)) or the Embassy of Pakistan in Abu Dhabi. Look for the mission's own notice on appointments or tokens before you go. The full list of missions is on the [Ministry of Foreign Affairs site](https://www.mofa.gov.pk/overseas-missions).
+Use the Consulate General of Pakistan in Dubai ([pakistanconsulatedubai.ae](https://pakistanconsulatedubai.ae)) or the Embassy of Pakistan in Abu Dhabi. Check the mission's own notice on timings and tokens before you go (see the timings section below). The full list of missions is on the [Ministry of Foreign Affairs site](https://www.mofa.gov.pk/overseas-missions).
 
 ### Step 2: Gather your documents
 
@@ -103,7 +105,17 @@ The AED column below is the e-Passport fee schedule announced by the Embassy of 
 | 72 pages, 5 years | 260 | 425 | 16,500 | 27,000 |
 | 72 pages, 10 years | 390 | 635 | 24,750 | 40,500 |
 
-Some websites still show older machine-readable passport fees, such as AED 110 for the cheapest option. Use the e-Passport figures above and confirm at the mission. A lost passport costs double on the first loss, for example AED 290 for a 36-page, 5-year passport on normal processing. The online portal shows its own total, including delivery, at checkout.
+Some pages still show older machine-readable passport fees, such as AED 110 for the cheapest option. At the time of checking, the fee page on the embassy's own website still listed those older figures, so use the e-Passport table above and confirm the amount at the counter or call the mission before you go. A lost passport costs double on the first loss, for example AED 290 for a 36-page, 5-year passport on normal processing. The online portal shows its own total, including delivery, at checkout.
+
+## Dubai consulate timings and appointments
+
+The Consulate General of Pakistan in Dubai is at Umm Hurair One, Dubai (phone 04 397 3600). According to its website when I checked on 29 December 2026:
+
+- **Passport services:** Monday to Thursday, 7 AM to 1 PM, and Friday, 7 AM to 11 AM.
+- **Appointments:** the appointments page says an appointment is not required for passport services and walk-ins are accepted. NADRA services (such as NICOP) are by prior appointment only.
+- **Booking page:** [pakistanconsulatedubai.ae/pages/appointments](https://pakistanconsulatedubai.ae/pages/appointments).
+
+Timings and rules can change, so check the page or call before you travel. For the Abu Dhabi embassy, check the [embassy website](https://pakistanembassyuae.org) for its own hours and token rules.
 
 ## What to bring (checklist)
 
@@ -139,6 +151,10 @@ DGIP's stated processing times are below. For missions abroad, the courier time 
 
 Plan for the longer end if you have a flight booked. Online applications are sent by courier from Pakistan, and one report puts that at 10 to 12 working days. In-person applications are collected at the mission.
 
+## How to track your passport application
+
+The Dubai consulate has a document tracking page for passports, NICOP and attestation at [pakistanconsulatedubai.ae/document-track](https://pakistanconsulatedubai.ae/document-track). For the Abu Dhabi embassy, use the tracking option on the [embassy website](https://pakistanembassyuae.org). For online applications, track on the DGIP portal or through the email updates it sends. Keep your receipt or tracking number safe, because you will need it to collect the passport.
+
 ## Do you need a police clearance to renew?
 
 No. A police clearance certificate is not on DGIP's list of documents for a passport renewal. A police report is only needed when the passport has been lost. A Pakistani police clearance certificate is a separate document that people need for other purposes; see my guide to the [Police Clearance Certificate in Pakistan](https://vvaleedkhan.com/blog/guides/police-clearance-certificate-pakistan/).
@@ -163,7 +179,15 @@ Yes. DGIP's online renewal service is open to overseas Pakistanis through [onlin
 
 ### Do I need an appointment at the consulate or embassy?
 
-Check the mission's website. The Dubai consulate has used an online appointment system, so confirm the current rule before you go.
+For passports, the Dubai consulate's appointments page says no appointment is needed and walk-ins are accepted during counter hours. NADRA services need an appointment. Rules can change, so check the mission's website first.
+
+### Can I renew my Pakistani passport in Sharjah or Ajman?
+
+The missions are in Dubai and Abu Dhabi. I could not confirm an official passport counter in Sharjah, so apply online through DGIP or visit the Dubai consulate, and confirm with the mission if you have been told about another centre.
+
+### How do I track my Pakistani passport from the UAE?
+
+Use the document tracking page on the Dubai consulate website, the embassy website for Abu Dhabi, or the DGIP portal for online applications.
 
 ### Can I renew before my passport expires?
 
@@ -188,6 +212,8 @@ Which emirate do you live in, and did you renew online or at the mission? Leave 
 - [Pakistan missions abroad (Ministry of Foreign Affairs)](https://www.mofa.gov.pk/overseas-missions)
 - [DGIP: general requirements, fees and timelines](https://dgip.gov.pk/passport/ordinary-passport.php)
 - [DGIP online passport renewal portal](https://onlinemrp.dgip.gov.pk)
+- [Dubai consulate: appointments and timings](https://pakistanconsulatedubai.ae/pages/appointments)
+- [ProPakistani: e-Passport fees for the UAE missions (23 October 2026)](https://propakistani.pk/2026/10/23/get-pakistani-e-passport-in-uae-for-just-rs-11000/)
 
 ## Related posts
 
