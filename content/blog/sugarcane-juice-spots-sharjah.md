@@ -3,7 +3,7 @@ title: "My Favourite Sugarcane Juice Spots in Sharjah: Golden Sugar Cane Juices,
 description: "My favourite sugarcane juice spots in Sharjah, including Golden Sugar Cane Juices and Qasabsab. Where to go for a fresh glass."
 slug: sugarcane-juice-spots-sharjah
 type: roundup
-topic: food-and-drink
+topic: food-drink
 tags: [juice, sharjah, uae]
 date: 2025-03-19
 updated: 2026-11-18

@@ -1,6 +1,6 @@
 /* Blog design v2: warm paper, script logo, magazine cards */
 body.blog{--bg:#fffefc;--ink:#1a1a1a;--red:#c8321f;--line:#ece8e0;--muted:#6b6358;--hl:#fff200;--accent:var(--red);background:var(--bg);color:var(--ink);font-size:18px}
-body.blog.topic-guides{--accent:#2f6f8f}body.blog.topic-travel{--accent:#3f8a5a}body.blog.topic-food-and-drink{--accent:#c8502a}body.blog.topic-technology{--accent:#3b5bdb}body.blog.topic-lifestyle{--accent:#8a4fb0}
+body.blog.topic-guides{--accent:#2f6f8f}body.blog.topic-travel{--accent:#3f8a5a}body.blog.topic-food-drink{--accent:#c8502a}body.blog.topic-technology{--accent:#3b5bdb}body.blog.topic-lifestyle{--accent:#8a4fb0}
 .blog a{color:var(--ink)}
 .blog a:hover{background:var(--hl);color:var(--ink);text-decoration:none}
 .sitehead{text-align:center;padding:34px 20px 0}
@@ -36,11 +36,11 @@ body.blog.topic-guides{--accent:#2f6f8f}body.blog.topic-travel{--accent:#3f8a5a}
 .card p{font-size:15.5px;line-height:1.55;color:#4a443a;margin:8px 0 8px}
 .card .date{font:500 12px var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .k{display:block;font:700 11px var(--display);letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin:14px 0 2px}
-.card.topic-guides .k,.feature.topic-guides .k{color:#2f6f8f}.card.topic-travel .k,.feature.topic-travel .k{color:#3f8a5a}.card.topic-food-and-drink .k,.feature.topic-food-and-drink .k{color:#c8502a}.card.topic-technology .k,.feature.topic-technology .k{color:#3b5bdb}.card.topic-lifestyle .k,.feature.topic-lifestyle .k{color:#8a4fb0}
+.card.topic-guides .k,.feature.topic-guides .k{color:#2f6f8f}.card.topic-travel .k,.feature.topic-travel .k{color:#3f8a5a}.card.topic-food-drink .k,.feature.topic-food-drink .k{color:#c8502a}.card.topic-technology .k,.feature.topic-technology .k{color:#3b5bdb}.card.topic-lifestyle .k,.feature.topic-lifestyle .k{color:#8a4fb0}
 .media{display:block;aspect-ratio:4/3;overflow:hidden;background:#e9e0d2}
 .media img{width:100%;height:100%;object-fit:cover;display:block;margin:0}
 .media.ph{display:flex;align-items:flex-end;padding:14px;color:#fff;font:700 12px var(--display);letter-spacing:.16em;text-transform:uppercase}
-.ph.topic-guides{background:linear-gradient(135deg,#a9c8d8,#2f6f8f)}.ph.topic-travel{background:linear-gradient(135deg,#bfdcc6,#3f8a5a)}.ph.topic-food-and-drink{background:linear-gradient(135deg,#f3cdb8,#c8502a)}.ph.topic-technology{background:linear-gradient(135deg,#c3cdf2,#3b5bdb)}.ph.topic-lifestyle{background:linear-gradient(135deg,#dcc6ea,#8a4fb0)}
+.ph.topic-guides{background:linear-gradient(135deg,#a9c8d8,#2f6f8f)}.ph.topic-travel{background:linear-gradient(135deg,#bfdcc6,#3f8a5a)}.ph.topic-food-drink{background:linear-gradient(135deg,#f3cdb8,#c8502a)}.ph.topic-technology{background:linear-gradient(135deg,#c3cdf2,#3b5bdb)}.ph.topic-lifestyle{background:linear-gradient(135deg,#dcc6ea,#8a4fb0)}
 .feature{display:grid;grid-template-columns:1.3fr 1fr;gap:36px;align-items:center;margin:0 0 54px}
 .fmedia{display:block;text-decoration:none}.fmedia:hover{background:none}.feature .media{aspect-ratio:3/2}
 .feature h2{font:700 clamp(28px,3.4vw,40px)/1.1 var(--display);letter-spacing:-.02em;margin:10px 0 14px}
@@ -118,12 +118,12 @@ body.blog.topic-travel .card .media{outline:6px solid #fff;box-shadow:0 2px 10px
 body.blog.topic-travel .k::before{content:"\2708\FE0E  "}
 
 /* Food and drink: menu card. DM Serif, warm cream, awning stripes */
-body.blog.topic-food-and-drink{--bg:#fff9f1;--display:'DM Serif Display',Georgia,serif;--line:#f0ddc8;--hl:#ffd9b8;--accent:#c8502a}
-body.blog.topic-food-and-drink .menu a,body.blog.topic-food-and-drink .tagline,body.blog.topic-food-and-drink .subnav,body.blog.topic-food-and-drink .byline,body.blog.topic-food-and-drink .k,body.blog.topic-food-and-drink .date{font-family:'Nunito Sans',sans-serif;font-weight:800}
-body.blog.topic-food-and-drink h1,body.blog.topic-food-and-drink h2,body.blog.topic-food-and-drink h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;letter-spacing:0}
-body.blog.topic-food-and-drink .subnav{background:#fff1e0;border-top:10px solid transparent;border-image:repeating-linear-gradient(90deg,#c8502a 0 22px,#fff9f1 22px 44px) 10;border-bottom:1px solid #f0ddc8}
-body.blog.topic-food-and-drink .card{border:2px dashed #e7c9a8;padding:12px;background:#fffdf9}
-body.blog.topic-food-and-drink .k::before{content:"\2022  "}
+body.blog.topic-food-drink{--bg:#fff9f1;--display:'DM Serif Display',Georgia,serif;--line:#f0ddc8;--hl:#ffd9b8;--accent:#c8502a}
+body.blog.topic-food-drink .menu a,body.blog.topic-food-drink .tagline,body.blog.topic-food-drink .subnav,body.blog.topic-food-drink .byline,body.blog.topic-food-drink .k,body.blog.topic-food-drink .date{font-family:'Nunito Sans',sans-serif;font-weight:800}
+body.blog.topic-food-drink h1,body.blog.topic-food-drink h2,body.blog.topic-food-drink h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;letter-spacing:0}
+body.blog.topic-food-drink .subnav{background:#fff1e0;border-top:10px solid transparent;border-image:repeating-linear-gradient(90deg,#c8502a 0 22px,#fff9f1 22px 44px) 10;border-bottom:1px solid #f0ddc8}
+body.blog.topic-food-drink .card{border:2px dashed #e7c9a8;padding:12px;background:#fffdf9}
+body.blog.topic-food-drink .k::before{content:"\2022  "}
 
 /* Tech and gadgets: spec sheet. Mono labels, cool white, blueprint grid */
 body.blog.topic-technology{--bg:#f8faff;--display:'JetBrains Mono',monospace;--line:#dbe3fb;--hl:#d6e0ff;--accent:#3b5bdb}
@@ -260,7 +260,7 @@ body.blog.topic-lifestyle #progress{background:#9a7b4f}
 .blog section.more{font:inherit;letter-spacing:normal;text-transform:none;border-bottom:0;padding-bottom:0}
 
 /* Food: Fraunces soft bold titles */
-body.blog.topic-food-and-drink h1,body.blog.topic-food-and-drink h2,body.blog.topic-food-and-drink h3{font-family:'Fraunces',Georgia,serif;font-weight:600;font-variation-settings:'SOFT' 100;letter-spacing:-.01em}
+body.blog.topic-food-drink h1,body.blog.topic-food-drink h2,body.blog.topic-food-drink h3{font-family:'Fraunces',Georgia,serif;font-weight:600;font-variation-settings:'SOFT' 100;letter-spacing:-.01em}
 .blog .crumbs,.blog .crumbs a,.blog .crumbs span{font-family:'Space Grotesk',Arial,sans-serif!important;font-weight:500;font-size:13px;letter-spacing:.01em}
 .blog a.cta{color:#fff;background:#111;text-decoration:none}
 .blog a.cta:hover{background:var(--accent);color:#fff}
@@ -327,8 +327,8 @@ body.blog.topic-business-finance a.cta:hover{background:#0b5a54}
 .foot2,.foot2 .frow,.foot2 .fsoc a,.foot2 .fbar{--display:'Space Grotesk',Arial,sans-serif;font-family:'Space Grotesk',Arial,sans-serif}
 
 /* Food sub-topic row: simple */
-body.blog.topic-food-and-drink .subnav{background:var(--bg);border-top:0;border-image:none;border-bottom:1px solid var(--line)}
-body.blog.topic-food-and-drink .subnav a{text-decoration:none;border:0;background:none}
+body.blog.topic-food-drink .subnav{background:var(--bg);border-top:0;border-image:none;border-bottom:1px solid var(--line)}
+body.blog.topic-food-drink .subnav a{text-decoration:none;border:0;background:none}
 
 /* Side ads pinned to the bottom corners of the screen */
 @media(min-width:1480px){
@@ -373,12 +373,12 @@ body.topic-travel .answer p.f{border-top:1px dashed var(--accent);padding-top:10
 body.topic-travel .answer p.f:first-of-type{border-top:0;padding-top:0}
 
 /* Food & Drink: menu card */
-body.topic-food-and-drink .answer{background:#fffdf8;border:1px solid var(--accent);border-radius:4px;outline:1px solid var(--accent);outline-offset:-7px;padding:26px 30px 14px;text-align:left}
-body.topic-food-and-drink .answer .answer-k{text-align:center;font:400 22px/1.2 var(--display);letter-spacing:.04em;text-transform:none;color:var(--ink);display:flex;align-items:center;gap:14px;margin-bottom:18px}
-body.topic-food-and-drink .answer .answer-k:before,body.topic-food-and-drink .answer .answer-k:after{content:"";flex:1;border-top:1px solid var(--accent);border-bottom:1px solid var(--accent);height:4px}
-body.topic-food-and-drink .answer .answer-k strong{font-weight:400}
-body.topic-food-and-drink .answer p.f{border-bottom:1px dotted var(--accent);padding-bottom:10px}
-body.topic-food-and-drink .answer p.f>strong:first-child{font:400 italic 17px/1.3 var(--display);letter-spacing:.02em;text-transform:none;color:var(--accent)}
+body.topic-food-drink .answer{background:#fffdf8;border:1px solid var(--accent);border-radius:4px;outline:1px solid var(--accent);outline-offset:-7px;padding:26px 30px 14px;text-align:left}
+body.topic-food-drink .answer .answer-k{text-align:center;font:400 22px/1.2 var(--display);letter-spacing:.04em;text-transform:none;color:var(--ink);display:flex;align-items:center;gap:14px;margin-bottom:18px}
+body.topic-food-drink .answer .answer-k:before,body.topic-food-drink .answer .answer-k:after{content:"";flex:1;border-top:1px solid var(--accent);border-bottom:1px solid var(--accent);height:4px}
+body.topic-food-drink .answer .answer-k strong{font-weight:400}
+body.topic-food-drink .answer p.f{border-bottom:1px dotted var(--accent);padding-bottom:10px}
+body.topic-food-drink .answer p.f>strong:first-child{font:400 italic 17px/1.3 var(--display);letter-spacing:.02em;text-transform:none;color:var(--accent)}
 
 /* Business: key takeaway */
 body.topic-business-finance .answer,body.topic-business-finance .takeaways{background:#fffdf5;border:1px solid var(--line);border-left:6px solid var(--accent);border-radius:6px;padding:18px 24px 8px}
@@ -415,7 +415,7 @@ body.topic-lifestyle .answer-k:before,body.topic-culture .answer-k:before,body.t
 @media (max-width:600px){
  .answer,.takeaways{padding-left:16px;padding-right:16px;font-size:16px}
  body.topic-travel .answer>*{margin-left:16px;margin-right:16px}body.topic-travel .answer .answer-k{padding-left:16px;padding-right:16px}
- body.topic-food-and-drink .answer{padding:22px 20px 10px}
+ body.topic-food-drink .answer{padding:22px 20px 10px}
  body.topic-technology .answer>*{margin-left:16px;margin-right:16px}body.topic-technology .answer{font-size:14px}
  body.topic-lifestyle .answer{padding:20px 20px 8px}
 }

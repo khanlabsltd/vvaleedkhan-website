@@ -97,7 +97,7 @@ Mleiha announced a new season of glamping, overnight camping and stargazing in D
 
 ## Food and drink stops
 
-Cooler evenings suit street food and long dinners. Two of my own lists to start with: [My Favourite Sugarcane Juice Spots in Sharjah: Golden Sugar Cane Juices, Qasabsab & More…](https://vvaleedkhan.com/blog/food-and-drink/sugarcane-juice-spots-sharjah/) and [My Favourite Shawarma Restaurants in Sharjah](https://vvaleedkhan.com/blog/food-and-drink/shawarma-restaurants-sharjah/). For more food ideas, see [My Favourite Chapli Kabab Restaurants in UAE](https://vvaleedkhan.com/blog/food-and-drink/chapli-kabab-restaurants-uae/).
+Cooler evenings suit street food and long dinners. Two of my own lists to start with: [My Favourite Sugarcane Juice Spots in Sharjah: Golden Sugar Cane Juices, Qasabsab & More…](https://vvaleedkhan.com/blog/food-drink/sugarcane-juice-spots-sharjah/) and [My Favourite Shawarma Restaurants in Sharjah](https://vvaleedkhan.com/blog/food-drink/shawarma-restaurants-sharjah/). For more food ideas, see [My Favourite Chapli Kabab Restaurants in UAE](https://vvaleedkhan.com/blog/food-drink/chapli-kabab-restaurants-uae/).
 
 ## How to plan your days
 
@@ -151,6 +151,6 @@ What is your favourite winter spot in Sharjah? Leave a comment and I will add th
 - [Sharjah: Najd Al Maqsar Village – History on Top of a Mountain](https://vvaleedkhan.com/blog/travel/najd-al-maqsar-village-sharjah/)
 - [UAE National Day 2026: Plans and Free Events](https://vvaleedkhan.com/blog/travel/uae-national-day/)
 - [Top Places to Visit in Al Ain — The Garden City of the UAE](https://vvaleedkhan.com/blog/travel/places-to-visit-in-al-ain/)
-- [My Favourite Chapli Kabab Restaurants in UAE](https://vvaleedkhan.com/blog/food-and-drink/chapli-kabab-restaurants-uae/)
+- [My Favourite Chapli Kabab Restaurants in UAE](https://vvaleedkhan.com/blog/food-drink/chapli-kabab-restaurants-uae/)
 
 ![Shees Park - Sharjah](/assets/blog/winter-things-to-do-in-sharjah/shees-park-sharjah.webp)

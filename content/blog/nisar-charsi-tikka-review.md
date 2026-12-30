@@ -3,7 +3,7 @@ title: "Nisar Charsi Tikka Review: A Taste of Tradition and the Best Lamb You’
 description: "Nisar Charsi Tikka review: the legendary Peshawar restaurant in Namak Mandi, what to order and why its lamb is so well loved."
 slug: nisar-charsi-tikka-review
 type: review
-topic: food-and-drink
+topic: food-drink
 tags: [pakistani, grilled, peshawar, reviews]
 date: 2025-03-02
 updated: 2026-11-18

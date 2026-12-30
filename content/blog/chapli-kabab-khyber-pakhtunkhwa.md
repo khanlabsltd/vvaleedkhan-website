@@ -3,7 +3,7 @@ title: "My Favourite Chapli Kabab Restaurants in Khyber Pakhtunkhwa"
 description: "My favourite chapli kabab spots in Khyber Pakhtunkhwa, from a lifelong fan: where to go and what makes a proper Peshawari chapli."
 slug: chapli-kabab-khyber-pakhtunkhwa
 type: roundup
-topic: food-and-drink
+topic: food-drink
 tags: [pakistani, chapli-kabab, peshawar, reviews]
 date: 2025-03-19
 updated: 2025-04-18

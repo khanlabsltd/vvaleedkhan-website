@@ -3,7 +3,7 @@ title: "Chief Burgers Peshawar Review: Peshawarites’ Favourite Fast Food Resta
 description: "Chief Burgers Peshawar review: the menu, my zinger steak burger, parking, timings and whether this University Road favourite is worth it."
 slug: chief-burgers-peshawar-review
 type: review
-topic: food-and-drink
+topic: food-drink
 tags: [burgers, peshawar, reviews]
 date: 2020-06-19
 updated: 2026-12-04
@@ -128,5 +128,5 @@ Have you eaten at Chief Burgers in Peshawar? Tell me your favourite dish in the 
 ## Related posts
 
 - [A Travel Guide of Peshawar: An Old Historical City & My Hometown](https://vvaleedkhan.com/blog/travel/peshawar-travel-guide/)
-- [My Favourite Chapli Kabab Restaurants in Khyber Pakhtunkhwa](https://vvaleedkhan.com/blog/food-and-drink/chapli-kabab-khyber-pakhtunkhwa/)
-- [Nisar Charsi Tikka Review: A Taste of Tradition and the Best Lamb You'll Ever Have](https://vvaleedkhan.com/blog/food-and-drink/nisar-charsi-tikka-review/)
+- [My Favourite Chapli Kabab Restaurants in Khyber Pakhtunkhwa](https://vvaleedkhan.com/blog/food-drink/chapli-kabab-khyber-pakhtunkhwa/)
+- [Nisar Charsi Tikka Review: A Taste of Tradition and the Best Lamb You'll Ever Have](https://vvaleedkhan.com/blog/food-drink/nisar-charsi-tikka-review/)

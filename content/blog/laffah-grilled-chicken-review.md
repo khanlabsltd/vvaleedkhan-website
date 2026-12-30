@@ -3,7 +3,7 @@ title: "Laffah Grilled Chicken Review: Is 53 AED Worth It?"
 description: "Laffah grilled chicken review: is 53 AED for a whole chicken worth it? Taste, portion size, what to order and who it is for."
 slug: laffah-grilled-chicken-review
 type: review
-topic: food-and-drink
+topic: food-drink
 tags: [grilled, uae, reviews]
 date: 2025-04-15
 updated: 2026-12-04
@@ -133,7 +133,7 @@ Have you tried Laffah's grilled chicken? Tell me what you thought in the comment
 
 ## Related posts
 
-- [My Favourite Shawarma Restaurants in Sharjah](https://vvaleedkhan.com/blog/food-and-drink/shawarma-restaurants-sharjah/)
-- [My Favourite Chapli Kabab Restaurants in UAE](https://vvaleedkhan.com/blog/food-and-drink/chapli-kabab-restaurants-uae/)
-- [Nisar Charsi Tikka Review: A Taste of Tradition and the Best Lamb You'll Ever Have](https://vvaleedkhan.com/blog/food-and-drink/nisar-charsi-tikka-review/)
-- [My Favourite Sugarcane Juice Spots in Sharjah: Golden Sugar Cane Juices, Qasabsab & More…](https://vvaleedkhan.com/blog/food-and-drink/sugarcane-juice-spots-sharjah/)
+- [My Favourite Shawarma Restaurants in Sharjah](https://vvaleedkhan.com/blog/food-drink/shawarma-restaurants-sharjah/)
+- [My Favourite Chapli Kabab Restaurants in UAE](https://vvaleedkhan.com/blog/food-drink/chapli-kabab-restaurants-uae/)
+- [Nisar Charsi Tikka Review: A Taste of Tradition and the Best Lamb You'll Ever Have](https://vvaleedkhan.com/blog/food-drink/nisar-charsi-tikka-review/)
+- [My Favourite Sugarcane Juice Spots in Sharjah: Golden Sugar Cane Juices, Qasabsab & More…](https://vvaleedkhan.com/blog/food-drink/sugarcane-juice-spots-sharjah/)

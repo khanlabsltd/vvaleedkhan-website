@@ -3,7 +3,7 @@ title: "My Favourite Chapli Kabab Restaurants in UAE"
 description: "Where to eat the best chapli kabab in the UAE: my favourite restaurants for juicy Peshawari chapli kababs, with what to order."
 slug: chapli-kabab-restaurants-uae
 type: roundup
-topic: food-and-drink
+topic: food-drink
 tags: [pakistani, chapli-kabab, uae, reviews]
 date: 2025-03-02
 updated: 2026-11-18

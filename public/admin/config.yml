@@ -37,7 +37,7 @@ collections:
         options:
           - {label: Guides, value: guides}
           - {label: Travel, value: travel}
-          - {label: Food and drink, value: food-and-drink}
+          - {label: Food and drink, value: food-drink}
           - {label: Technology, value: technology}
           - {label: Business & Finance, value: business-finance}
           - {label: Lifestyle, value: lifestyle}

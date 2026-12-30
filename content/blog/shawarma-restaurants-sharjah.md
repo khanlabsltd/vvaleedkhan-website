@@ -3,7 +3,7 @@ title: "My Favourite Shawarma Restaurants in Sharjah"
 description: "The best shawarma in Sharjah: my favourite spots from Al Majaz to Al Nahda, and what to order at each."
 slug: shawarma-restaurants-sharjah
 type: roundup
-topic: food-and-drink
+topic: food-drink
 tags: [shawarma, sharjah, uae]
 date: 2025-03-02
 updated: 2026-12-25
@@ -70,7 +70,7 @@ Opening hours vary, so check before you make the trip.
 
 Laffah started in Sharjah and now has branches in Dubai too. The Al Majaz 3 branch on Entifadah Road is open from 11am to 3am, which makes it a good late-night stop. It is best known for its spicy chicken shawarma, and diners rate it around 4 out of 5 online, at budget prices.
 
-I have also written about a meal there. See [Laffah Grilled Chicken Review: Is 53 AED Worth It?](https://vvaleedkhan.com/blog/food-and-drink/laffah-grilled-chicken-review/)
+I have also written about a meal there. See [Laffah Grilled Chicken Review: Is 53 AED Worth It?](https://vvaleedkhan.com/blog/food-drink/laffah-grilled-chicken-review/)
 
 ## Aroos Damascus
 
@@ -102,7 +102,7 @@ I ordered their chicken shawarma and it was good. It is a simple wrap with chick
 - **Staying in Al Nahda:** Al Arz Automatic Bakery.
 - **Want shawarma and grills from a restaurant:** Amir Al Sham.
 
-If you are not sure how to reach Al Majaz or Al Nahda, see [How to get around Sharjah: A Traveller's Guide](https://vvaleedkhan.com/blog/travel/getting-around-sharjah/). For something cold to go with your meal, try [My Favourite Sugarcane Juice Spots in Sharjah: Golden Sugar Cane Juices, Qasabsab & More…](https://vvaleedkhan.com/blog/food-and-drink/sugarcane-juice-spots-sharjah/)
+If you are not sure how to reach Al Majaz or Al Nahda, see [How to get around Sharjah: A Traveller's Guide](https://vvaleedkhan.com/blog/travel/getting-around-sharjah/). For something cold to go with your meal, try [My Favourite Sugarcane Juice Spots in Sharjah: Golden Sugar Cane Juices, Qasabsab & More…](https://vvaleedkhan.com/blog/food-drink/sugarcane-juice-spots-sharjah/)
 
 ## Mistakes to avoid
 
@@ -137,7 +137,7 @@ Which shawarma place in Sharjah is your favourite, and what do you order? Leave 
 
 ## Related posts
 
-- [Laffah Grilled Chicken Review: Is 53 AED Worth It?](https://vvaleedkhan.com/blog/food-and-drink/laffah-grilled-chicken-review/)
-- [My Favourite Sugarcane Juice Spots in Sharjah: Golden Sugar Cane Juices, Qasabsab & More…](https://vvaleedkhan.com/blog/food-and-drink/sugarcane-juice-spots-sharjah/)
+- [Laffah Grilled Chicken Review: Is 53 AED Worth It?](https://vvaleedkhan.com/blog/food-drink/laffah-grilled-chicken-review/)
+- [My Favourite Sugarcane Juice Spots in Sharjah: Golden Sugar Cane Juices, Qasabsab & More…](https://vvaleedkhan.com/blog/food-drink/sugarcane-juice-spots-sharjah/)
 - [How to get around Sharjah: A Traveller's Guide](https://vvaleedkhan.com/blog/travel/getting-around-sharjah/)
 - [Best Winter Things to Do in Sharjah (2026-27)](https://vvaleedkhan.com/blog/travel/winter-things-to-do-in-sharjah/)
