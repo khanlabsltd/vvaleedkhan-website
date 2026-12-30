@@ -1,12 +1,12 @@
 ---
-title: "UAE Visa for Pakistanis: Types, Fees and How to Apply"
-description: "UAE visa for Pakistanis: visa types, current fees and how to apply through registered travel agents before you fly."
+title: "UAE Visa for Pakistanis (Dec 2026): Status, Fees, How to Apply"
+description: "UAE visa for Pakistanis in December 2026: latest status, government fees, documents and how to apply through registered agents. Sources linked."
 slug: uae-visa-for-pakistanis
 type: guide
 topic: guides
 tags: [uae]
 date: 2026-11-26
-updated: 2026-11-26
+updated: 2026-12-30
 author: waleed-khan
 image: ""
 image_alt: ""
@@ -19,14 +19,26 @@ redirect_from:
 
 **The short answer**
 
-Yes, Pakistani passport holders can visit the UAE, but you must arrange a visa before you fly. Pakistan is not on the visa-free list, and visa on arrival is limited to a few special cases. Visit visas are being issued again through registered travel agents, with government fees of roughly AED 200 to 500 (before VAT) for 30 or 60 days, plus agent charges. Approval is never guaranteed, so complete documents and a clear reason for travel matter most.
+Pakistani passport holders can apply for a UAE visit visa, but you must get the visa before you fly. Pakistan is not on the visa-free list, and visa on arrival is limited to a few special cases. Government fees are listed at AED 200 to 500 (before VAT) for 30 or 60 days, plus agent charges. **Approval is decided case by case, and in December 2026 there are reports of tighter checks**, so check the latest status below before you pay for anything.
 
-This guide is for Pakistanis who want to visit the UAE for tourism, to see family, or for a short business trip. It explains which visa to choose, what it costs, which documents you need, why applications get rejected, and what to expect at the airport in Pakistan. By the end you will know exactly what to prepare before you pay anyone.
+This guide is for Pakistanis who want to visit the UAE for tourism, to see family, or for a short business trip. It explains which visa to choose, what it costs, which documents you need, why applications get rejected, and what to expect at the airport in Pakistan.
 
-*Last updated: November 2026. Checked against UAE government pages (ICP, GDRFA, u.ae), Pakistani and UAE news reports and airline visa pages. Full source list at the end.*
+*Last updated: 30 December 2026. Checked against UAE government pages (ICP, GDRFA, u.ae), Pakistani and UAE news reports and airline visa pages. Full source list at the end. This is general information, not legal or immigration advice.*
+
+## Latest status (December 2026)
+
+Here is what has been reported, and who said it. I have not seen an official UAE announcement of a ban, and neither has the press I checked.
+
+- **Visit visas:** In August 2026, reports quoting travel industry leaders and a UAE embassy official said visit visas had resumed for Pakistanis applying through registered travel agents.
+- **Transit visas:** On 11 December 2026, The Thursday Times reported that Emirates told a Pakistani passenger that a transit visa was not available because of "current UAE immigration restrictions affecting visa issuance for Pakistani nationals". The report says no public announcement of a blanket ban had been seen.
+- **Government comment:** On 10 December 2026, Pakistan's Parliamentary Affairs Minister told the National Assembly that visa difficulty had grown since the regional security situation changed, that the issue is not limited to Pakistanis, and that the Foreign Ministry is in contact with the UAE government. Pakistan's Foreign Ministry has earlier said there is no formal visa ban.
+- **Cancelled visas:** On 28 December 2026, Bloom Pakistan reported that some Pakistani expats said their valid UAE visas had been cancelled. These are social media claims, and neither government had explained them at that time.
+
+**What this means for you:** an application can be approved, delayed or refused, and the situation can change quickly. Before paying an agent, ask them in writing whether they have recently got approvals for your exact visa type, and do not buy non-refundable tickets until the visa is in your inbox. Check the official ICP and GDRFA pages for any notice.
 
 ## In this guide
 
+- [Latest status (December 2026)](#latest-status-december-2026)
 - [Can Pakistanis get a UAE visa in 2026?](#can-pakistanis-get-a-uae-visa-in-2026)
 - [Do Pakistanis get a UAE visa on arrival?](#do-pakistanis-get-a-uae-visa-on-arrival)
 - [UAE visa types for Pakistani passport holders](#uae-visa-types-for-pakistani-passport-holders)
@@ -47,9 +59,9 @@ Yes. There is no official ban on UAE visas for Pakistani citizens. A UAE embassy
 
 The reality for travellers was tougher than the official line. In late 2025, Dawn reported that travel agents were seeing rejection rates of about 70 to 80 per cent for first-time and single-entry applicants, while people with family in the UAE had better odds. Applications were also slower than usual.
 
-Things improved in 2026. In early August 2026, reports quoting travel industry leaders and a UAE embassy official said the UAE had resumed issuing visit visas to Pakistanis who apply through registered travel agents. The embassy official said applicants with complete documents could now apply without major difficulty. In June 2026, Dubai's immigration authority also said 30-day and 60-day single-entry visas were being processed within 48 hours in general.
+Things changed during 2026. In early August 2026, reports quoting travel industry leaders and a UAE embassy official said the UAE had resumed issuing visit visas to Pakistanis who apply through registered travel agents. The embassy official said applicants with complete documents could now apply without major difficulty. In June 2026, Dubai's immigration authority also said 30-day and 60-day single-entry visas were being processed within 48 hours in general.
 
-**What this means for you:** visit visas are open, but your application is checked closely. Treat the visa as something you earn with a clean, complete file, not something you can count on.
+**What this means for you:** visit visas have been reported open to applicants through registered agents, but every application is checked closely and recent reports point to more scrutiny. Treat the visa as something you earn with a clean, complete file, not something you can count on.
 
 ## Do Pakistanis get a UAE visa on arrival?
 
@@ -79,7 +91,7 @@ This visa is open to all nationalities, with no sponsor or host. Dubai's immigra
 
 ### Transit visas
 
-The UAE gives 48-hour and 96-hour transit visas to passengers connecting through its airports. You apply through a UAE-based airline (Emirates, Etihad, flydubai or Air Arabia) and need a confirmed onward ticket to a third country. The official fee is free for 48 hours and AED 50 for 96 hours, but airlines and agents add service charges, so the price you see at checkout is often higher.
+The UAE gives 48-hour and 96-hour transit visas to passengers connecting through its airports. You apply through a UAE-based airline (Emirates, Etihad, flydubai or Air Arabia) and need a confirmed onward ticket to a third country. The official fee is free for 48 hours and AED 50 for 96 hours, but airlines and agents add service charges, so the price you see at checkout is often higher. **Note:** in December 2026 Emirates reportedly told a Pakistani passenger that a transit visa could not be issued (see the latest status above), so confirm with your airline before you plan to leave the airport on a layover.
 
 ### Other visit visas
 
@@ -204,7 +216,7 @@ This guide covers visit and tourist visas. Work visas follow different rules, an
 
 ### Can Pakistanis get a UAE visa?
 
-Yes. Pakistani passport holders can apply for UAE visit and tourist visas. Approval is decided case by case, and there is no official ban.
+Yes. Pakistani passport holders can apply for UAE visit and tourist visas. Approval is decided case by case. I have seen no official UAE announcement of a ban, but December 2026 reports describe tighter checks, so confirm the latest status before you pay.
 
 ### Do Pakistanis need a visa for the UAE?
 
@@ -269,6 +281,9 @@ Have you applied for a UAE visa from Pakistan recently? Tell me which visa you g
 - [KPMG: GDRFA Dubai clarifies requirements for visit visas for relatives and friends (2026)](https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-210.html)
 - [Gulf News: UAE visa overstay fine](https://gulfnews.com/living-in-uae/visa-immigration/uae-visa-overstay-fine-5-ways-to-check-and-pay-for-your-overstay-fine-1.1691419411097)
 - [Gulf News: Why more than 51,000 passengers were offloaded in Pakistan](https://gulfnews.com/world/asia/pakistan/pakistan-why-more-than-51000-passengers-offloaded-from-flights-1.500382842)
+- [The Thursday Times: Emirates says UAE not issuing transit visas to Pakistanis (11 December 2026)](https://thursdaytimes.com/2026/12/11/news/international/uae-not-issuing-transit-visas-to-pakistanis-emirates/)
+- [Bloom Pakistan: Pakistani expats raise alarm over cancelled UAE visas (28 December 2026)](https://bloompakistan.com/pakistani-expats-raise-alarm-uae-visa-cancellations/)
+- [HUM News: Minister comments on UAE visa hurdles for Pakistanis (10 December 2026)](https://www.humenglish.com/news/1000381/tariq-fazal-links-uae-visa-hurdles-for-pakistanis-to-criminal-activities-security-concerns)
 - [Dawn: FIA pre-departure facilitation desks (5 January 2026)](https://www.dawn.com/news/1965192)
 - [Dawn: FIA says only passengers without valid documents are barred from travel](https://www.dawn.com/news/1957800)
 - [Dawn: Pakistan and UAE agree to pursue pre-immigration clearance (14 January 2026)](https://www.dawn.com/news/1966885)
