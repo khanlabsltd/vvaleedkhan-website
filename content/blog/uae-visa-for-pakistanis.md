@@ -32,7 +32,6 @@ Here is what has been reported, and who said it. I have not seen an official UAE
 - **Visit visas:** In August 2026, reports quoting travel industry leaders and a UAE embassy official said visit visas had resumed for Pakistanis applying through registered travel agents.
 - **Transit visas:** On 11 December 2026, The Thursday Times reported that Emirates told a Pakistani passenger that a transit visa was not available because of "current UAE immigration restrictions affecting visa issuance for Pakistani nationals". The report says no public announcement of a blanket ban had been seen.
 - **Government comment:** On 10 December 2026, Pakistan's Parliamentary Affairs Minister told the National Assembly that visa difficulty had grown since the regional security situation changed, that the issue is not limited to Pakistanis, and that the Foreign Ministry is in contact with the UAE government. Pakistan's Foreign Ministry has earlier said there is no formal visa ban.
-- **Cancelled visas:** On 28 December 2026, Bloom Pakistan reported that some Pakistani expats said their valid UAE visas had been cancelled. These are social media claims, and neither government had explained them at that time.
 
 **What this means for you:** an application can be approved, delayed or refused, and the situation can change quickly. Before paying an agent, ask them in writing whether they have recently got approvals for your exact visa type, and do not buy non-refundable tickets until the visa is in your inbox. Check the official ICP and GDRFA pages for any notice.
 
@@ -282,7 +281,6 @@ Have you applied for a UAE visa from Pakistan recently? Tell me which visa you g
 - [Gulf News: UAE visa overstay fine](https://gulfnews.com/living-in-uae/visa-immigration/uae-visa-overstay-fine-5-ways-to-check-and-pay-for-your-overstay-fine-1.1691419411097)
 - [Gulf News: Why more than 51,000 passengers were offloaded in Pakistan](https://gulfnews.com/world/asia/pakistan/pakistan-why-more-than-51000-passengers-offloaded-from-flights-1.500382842)
 - [The Thursday Times: Emirates says UAE not issuing transit visas to Pakistanis (11 December 2026)](https://thursdaytimes.com/2026/12/11/news/international/uae-not-issuing-transit-visas-to-pakistanis-emirates/)
-- [Bloom Pakistan: Pakistani expats raise alarm over cancelled UAE visas (28 December 2026)](https://bloompakistan.com/pakistani-expats-raise-alarm-uae-visa-cancellations/)
 - [HUM News: Minister comments on UAE visa hurdles for Pakistanis (10 December 2026)](https://www.humenglish.com/news/1000381/tariq-fazal-links-uae-visa-hurdles-for-pakistanis-to-criminal-activities-security-concerns)
 - [Dawn: FIA pre-departure facilitation desks (5 January 2026)](https://www.dawn.com/news/1965192)
 - [Dawn: FIA says only passengers without valid documents are barred from travel](https://www.dawn.com/news/1957800)
