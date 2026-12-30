@@ -297,7 +297,7 @@ def main():
         ps=[p for p in posts if p['topic']==k]
         paginate('/blog/%s/'%k,name+' | Waleed Khan',desc,'<p class="eyebrow">Topic</p><h1>%s</h1>%s'%(name,'' if k=='guides' else '<p class="lede">%s</p>'%desc),ps,[('/blog/','Blog'),name])
     rv=[p for p in posts if p['type']=='review']
-    paginate('/blog/reviews/','Reviews | Waleed Khan','Every restaurant, service and product review on the blog.','<p class="eyebrow">Collection</p><h1>Reviews</h1><p class="lede">Every review in one place.</p>',rv,[('/blog/','Blog'),'Reviews'])
+    paginate('/blog/reviews/','Reviews | Waleed Khan','Every restaurant, service and product review on the blog.','<p class="eyebrow">Collection</p><h1>Reviews</h1>',rv,[('/blog/','Blog'),'Reviews'])
     for t,ps in tags.items():
         nm=lbl(t)
         paginate('/blog/tags/%s/'%t,nm+' | Waleed Khan','Posts tagged %s.'%nm,'<p class="eyebrow">Tag</p><h1>%s</h1>'%E_(nm),ps,[('/blog/','Blog'),nm])
