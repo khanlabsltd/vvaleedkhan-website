@@ -27,7 +27,7 @@ It’s peaceful yet full of life — where palm oases whisper stories of centuri
 
 You can’t come to Al Ain and skip Jebel Hafeet. Rising dramatically from the desert, it’s the UAE’s second-highest peak and offers jaw-dropping views of both Al Ain and Oman.
 
-The drive itself is part of the experience — smooth, winding, and known as one of the best mountain roads in the world. At the top, stop by the Mercure Grand Hotel for a quick coffee or a sunset dinner. Trust me, the golden hour here is something else.
+The drive itself is part of the experience — smooth, winding, and known as one of the best mountain roads in the world. At the top, stop by the Mercure Grand Hotel for a quick coffee or a sunset dinner. Trust me, the golden hour here is something else. For the road, hot springs, desert park and camping in detail, see my [Jebel Hafeet guide](https://vvaleedkhan.com/blog/travel/jebel-hafeet-guide/).
 
 ### 🌴 2. Al Ain Oasis
 
