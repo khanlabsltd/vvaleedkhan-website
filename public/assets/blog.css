@@ -498,3 +498,7 @@ body.blog.topic-travel.is-post .menu,body.blog.journal .menu{background:var(--bg
 @media(max-width:640px){.journal .jhero::before{background-image:url(/assets/blog/travel/journal/world-1200.webp)}}
 .journal .jcompass{display:none}
 .journal .jtitle{margin:10px auto 0}
+/* 1949 memorial stamp beside the title card: kept straight and clear of everything else. */
+.journal .jhero{position:relative}
+.journal .jquaid{position:absolute;left:24px;bottom:4px;width:270px;height:auto}
+@media(max-width:1000px){.journal .jquaid{position:static;display:block;margin:22px auto 0;max-width:80%}}
