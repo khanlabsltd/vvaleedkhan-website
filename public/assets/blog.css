@@ -483,10 +483,11 @@ body.blog.journal .sitehead,body.blog.journal .util,body.blog.journal .wrap{back
 body.blog.journal .menu{background:var(--bg);box-shadow:none}
 @media(max-width:640px){.journal .jpath{height:80px}.journal .jpath img{width:80px}}
 
-/* Travel posts only: paper picture behind the post. */
-body.blog.topic-travel.is-post{--bg:#f6f2df;background:url(/assets/blog/travel/paper-tile-1600.webp) top center/100% auto repeat,var(--bg)}
-@media(min-width:1367px),(min-width:701px) and (min-resolution:1.5dppx){body.blog.topic-travel.is-post{background-image:url(/assets/blog/travel/paper-tile-2560.webp)}}
-@media(max-width:700px){body.blog.topic-travel.is-post{background-image:url(/assets/blog/travel/paper-tile-phone.webp)}}
-body.blog.topic-travel.is-post .wrap#main::before{display:none}
-body.blog.topic-travel.is-post .sitehead,body.blog.topic-travel.is-post .util,body.blog.topic-travel.is-post .wrap{background:transparent}
-body.blog.topic-travel.is-post .menu{background:var(--bg);box-shadow:none}
+/* Travel posts and /blog/travel/ page 1: paper picture behind the page. */
+body.blog.topic-travel.is-post{--bg:#f6f2df}
+body.blog.topic-travel.is-post,body.blog.journal{background:url(/assets/blog/travel/paper-tile-1600.webp) top center/100% auto repeat,var(--bg)}
+@media(min-width:1367px),(min-width:701px) and (min-resolution:1.5dppx){body.blog.topic-travel.is-post,body.blog.journal{background-image:url(/assets/blog/travel/paper-tile-2560.webp)}}
+@media(max-width:700px){body.blog.topic-travel.is-post,body.blog.journal{background-image:url(/assets/blog/travel/paper-tile-phone.webp)}}
+body.blog.topic-travel.is-post .wrap#main::before,body.blog.journal .wrap#main::before{display:none}
+body.blog.topic-travel.is-post .sitehead,body.blog.topic-travel.is-post .util,body.blog.topic-travel.is-post .wrap,body.blog.journal .sitehead,body.blog.journal .util,body.blog.journal .wrap{background:transparent}
+body.blog.topic-travel.is-post .menu,body.blog.journal .menu{background:var(--bg);box-shadow:none}
