@@ -3,7 +3,7 @@ title: "Best Free Apps for Small Businesses (2027): What You Get and Where It St
 description: "Six free apps for a small business: invoicing, customer chat, CRM, tasks and Google listing. What each free plan includes and its limits, checked December 2026."
 slug: best-free-apps-for-small-businesses
 type: roundup
-topic: technology
+topic: business-finance
 tags: [small-business, apps, free-tools]
 date: 2026-12-31
 updated: 2026-12-31
@@ -29,7 +29,7 @@ affiliate: false
 
 A small business does not need a stack of paid software on day one. Most of the tools below cost nothing to start, and the free plans are good enough for a one-person shop or a team of two or three. The catch is the limits, so for each app I list what you get and the point where it stops being free. I checked each official page in December 2026. Plans change, so confirm on the company's own page before you build your routine around one.
 
-I have not tested all of these myself, and none of the links here are affiliate links. The details come from each company's own page, listed under Sources.
+This guide is research, not a hands-on test, and none of the links here are affiliate links. The details come from each company's own page, listed under Sources.
 
 ## 1. WhatsApp Business: for talking to customers
 
