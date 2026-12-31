@@ -423,3 +423,61 @@ body.topic-travel .answer{overflow:visible}body.topic-travel .answer .answer-k{b
 
 /* End-of-post sources and news reports: smaller text */
 .post .sources,.post .sources p,.post .sources li{font-size:13px;line-height:1.5;color:#444}.post .sources h2{font-size:15px;margin:40px 0 8px;letter-spacing:.08em;text-transform:uppercase}.post .sources ul{padding-left:18px;margin:6px 0 14px}.post .sources li{margin:0 0 4px}
+
+/* Travel journal: light cream antique. Scoped to the travel topic page and travel posts. */
+body.blog.topic-travel{--bg:#efe5cd;--line:#d5c196;--hl:#f6dfa6;--accent:#a8412a;--muted:#6d5640;color:#3d2b1d;background:#fff}
+body.blog.topic-travel .wrap#main::before{background:url(/assets/blog/travel/journal/paper.webp),var(--bg)}
+body.blog.topic-travel .subnav{background:#e8d8b4;border-bottom:2px dashed #8a6a45}
+body.blog.topic-travel h1,body.blog.topic-travel h2,body.blog.topic-travel h3{color:#3d2b1d}
+body.blog.topic-travel .k,body.blog.topic-travel .card.topic-travel .k,body.blog.topic-travel .head .eyebrow{color:var(--accent)}
+.topic-travel .jhero{position:relative;background:url(/assets/blog/travel/journal/map.webp) center/contain no-repeat;aspect-ratio:900/640;max-width:760px;margin:0 auto;display:flex;align-items:flex-end;justify-content:flex-end}
+.topic-travel .jcompass{position:absolute;right:-20px;top:-6px;width:110px;height:auto;transform:rotate(8deg)}
+.topic-travel .jtitle{position:relative;background:url(/assets/blog/travel/journal/paper.webp),#f8f0dc;padding:16px 26px 14px;margin:0 -10px -34px 0;max-width:420px;text-align:center;transform:rotate(1.2deg);box-shadow:3px 6px 12px rgba(60,40,15,.3)}
+.topic-travel .jtitle .eyebrow{font:700 11px 'Space Grotesk',sans-serif;letter-spacing:.24em;text-transform:uppercase;margin:0 0 8px}
+.topic-travel .jtitle h1{display:flex;justify-content:center;gap:6px;margin:0;font-size:46px;line-height:1.1}
+.topic-travel .jtitle h1 span{display:inline-block;min-width:44px;padding:2px 4px;background:#e8d8b4;color:#1f150c;transform:rotate(-3deg);box-shadow:1px 3px 5px rgba(60,40,15,.3);text-transform:uppercase;font-family:'Playfair Display',Georgia,serif;font-weight:800}
+.topic-travel .jtitle h1 span:nth-child(2n){background:#6d5224;color:#fffaf0;transform:rotate(3deg)}
+.topic-travel .jtitle h1 span:nth-child(3){background:#a8412a;color:#fffaf0}
+.topic-travel .jword{font:700 72px/1 Caveat,cursive;margin:4px 0 6px;color:#4a3322}
+.topic-travel .jtitle .lede{font-size:15px;margin:0;line-height:1.45}
+.topic-travel .jcities{margin:62px auto 0;text-align:center}
+.topic-travel .jlabel{font:700 26px 'Playfair Display',Georgia,serif;margin:0 0 16px}
+.topic-travel .jcities ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:14px;max-width:900px;margin:0 auto}
+.topic-travel .jcities li a{display:block;padding:0;transition:transform .15s}
+.topic-travel .jcities li a:hover{background:none;transform:rotate(-3deg) scale(1.05)}
+.topic-travel .jcities img{width:100%;height:auto;display:block}
+.topic-travel .jextra{font:600 13px 'Space Grotesk',sans-serif;margin:14px 0 0}.topic-travel .jextra a{margin:0 6px}
+.topic-travel .jpath{position:relative;height:90px;max-width:900px;margin:10px auto 22px;border-bottom:3px dashed #6d5640;border-radius:0 0 50% 40%/0 0 100% 70%}
+.topic-travel .jpath img{position:absolute;right:-12px;bottom:6px;width:120px;height:auto}
+body.blog.topic-travel:not(.is-post) .cards{display:grid;grid-template-columns:repeat(3,1fr);column-count:auto;gap:40px 30px;align-items:start}
+body.blog.topic-travel .cards>li{margin:0}
+body.blog.topic-travel .card .media{outline:0;border-radius:0}
+body.blog.topic-travel .card span.media:not(.pass):not(.ph){position:relative;overflow:visible;background:#fffaf0;padding:10px 10px 30px;box-shadow:0 5px 14px rgba(60,40,15,.28);transform:rotate(-1.6deg);aspect-ratio:auto}
+body.blog.topic-travel .cards>li:nth-child(even) .card span.media,body.blog.topic-travel .cards>li:nth-child(even).card span.media{transform:rotate(1.4deg)}
+body.blog.topic-travel .card span.media:not(.pass):not(.ph) img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+body.blog.topic-travel .card span.media:not(.pass):not(.ph)::before{content:"";position:absolute;z-index:2;top:-11px;left:50%;width:96px;height:24px;margin-left:-48px;transform:rotate(-3deg);background:repeating-linear-gradient(45deg,rgba(168,65,42,.78) 0 8px,rgba(206,128,104,.78) 8px 16px)}
+body.blog.topic-travel .media.pass{display:block;background:url(/assets/blog/travel/journal/paper.webp),#fffaf0;box-shadow:0 5px 14px rgba(60,40,15,.28);transform:rotate(-1deg);margin-bottom:14px;color:#3d2b1d}
+.topic-travel .pass .ptop{display:flex;justify-content:space-between;align-items:center;background:#a8412a;color:#fffaf0;padding:9px 14px;font:700 14px 'Playfair Display',Georgia,serif}
+.topic-travel .pass .ptop i{font:600 10px 'Space Grotesk',sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.topic-travel .pass .pbody{display:block;padding:12px 14px 12px}
+.topic-travel .pass small{display:block;font:600 10px 'Space Grotesk',sans-serif;letter-spacing:.2em;text-transform:uppercase;opacity:.7}
+.topic-travel .pass strong{display:block;font:800 26px/1.15 'Playfair Display',Georgia,serif;text-transform:uppercasemargin-bottom:10px}
+.topic-travel .pass em{display:block;font:500 11px 'Space Grotesk',sans-serif;font-style:normal;letter-spacing:.1em;text-transform:uppercase;margin:4px 0 8px}
+.topic-travel .pass .pbar{display:block;height:24px;background:repeating-linear-gradient(90deg,#3d2b1d 0 2px,transparent 2px 5px,#3d2b1d 5px 9px,transparent 9px 11px,#3d2b1d 11px 12px,transparent 12px 17px)}
+body.blog.topic-travel .card span.media:not(.pass):not(.ph){margin-bottom:14px}
+body.blog.topic-travel.is-post .post{background:#fffcf4;padding:40px 34px;position:relative;box-shadow:0 5px 18px rgba(60,40,15,.2);color:#2d2117}
+body.blog.topic-travel.is-post .post::before{content:"";position:absolute;top:-12px;left:50%;width:150px;height:26px;margin-left:-75px;transform:rotate(-2deg);background:repeating-linear-gradient(45deg,rgba(127,156,168,.85) 0 8px,rgba(178,198,205,.85) 8px 16px)}
+body.blog.topic-travel.is-post .jstamp{display:block;width:112px;height:auto;margin:0 auto 10px}
+@media(max-width:900px){body.blog.topic-travel:not(.is-post) .cards{grid-template-columns:repeat(2,1fr)}.topic-travel .jcities ul{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:640px){
+.topic-travel .jhero{display:block;aspect-ratio:auto;background:none;max-width:none}
+.topic-travel .jhero::before{content:"";display:block;aspect-ratio:900/640;background:url(/assets/blog/travel/journal/map.webp) center/contain no-repeat;margin:0 -8px}
+.topic-travel .jcompass{width:72px;right:-8px;top:-18px}
+.topic-travel .jtitle{margin:-14px auto 0;max-width:340px;padding:14px 14px 12px}
+.topic-travel .jtitle h1{font-size:34px;gap:4px}.topic-travel .jtitle h1 span{min-width:32px}
+.topic-travel .jword{font-size:56px}
+.topic-travel .jcities{margin-top:30px}.topic-travel .jcities ul{grid-template-columns:repeat(3,1fr);gap:8px}
+body.blog.topic-travel:not(.is-post) .cards{grid-template-columns:1fr}
+body.blog.topic-travel.is-post .post{padding:28px 16px}
+body.blog.topic-travel.is-post .post img{margin-left:-16px;margin-right:-16px;max-width:calc(100% + 32px);width:calc(100% + 32px)}
+}
