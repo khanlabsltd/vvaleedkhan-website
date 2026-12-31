@@ -423,3 +423,17 @@ body.topic-travel .answer{overflow:visible}body.topic-travel .answer .answer-k{b
 
 /* End-of-post sources and news reports: smaller text */
 .post .sources,.post .sources p,.post .sources li{font-size:13px;line-height:1.5;color:#444}.post .sources h2{font-size:15px;margin:40px 0 8px;letter-spacing:.08em;text-transform:uppercase}.post .sources ul{padding-left:18px;margin:6px 0 14px}.post .sources li{margin:0 0 4px}
+
+/* City circles (Travel) */
+.cities{overflow-x:auto;overflow-y:hidden;padding:18px 0 14px;background:#fff;border-bottom:1px solid var(--line);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.cities::-webkit-scrollbar{display:none}
+.cities .ctrack{display:flex;width:max-content;animation:citymove 70s linear infinite}
+.cities:hover .ctrack,.cities:focus-within .ctrack,.cities:active .ctrack{animation-play-state:paused}
+.cities .cgrp{display:flex;flex:none;gap:26px;padding-right:26px}
+.cities .city{display:flex;flex-direction:column;align-items:center;gap:8px;width:96px;text-decoration:none;color:#111;font:600 14px/1.25 var(--display)}
+.cities .city img,.cities .city .ph{width:96px;height:96px;border-radius:50%;object-fit:cover;display:grid;place-items:center;color:#fff;font:700 32px var(--display);transition:transform .2s}
+.cities .city:hover img,.cities .city:hover .ph{transform:scale(1.05)}
+.cities .nm{text-align:center;text-wrap:balance}
+@keyframes citymove{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.cities .ctrack{animation:none}}
+.is-post .cities{display:none}

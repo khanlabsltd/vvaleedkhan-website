@@ -120,6 +120,21 @@ def answer_card(body):
     return body[:i]+'<div class="answer"><p class="answer-k"><strong>The short answer</strong></p>'+inner+'</div>'+body[pos:]
 
 def nb(t): return _re.sub(r'(\d{2,4}[-\u2013]\d{2,4})',r'<span class="nw">\1</span>',t)
+
+# City circles row on the Travel topic page. photo = file in public/assets/blog/travel/cities/ (None = coloured circle).
+# Credit for any photo that is not Waleed's own goes in content/photo-credits.md.
+CITIES=[('Dubai','/blog/tags/dubai/',None,'#c9892b'),('Abu Dhabi','/blog/tags/abu-dhabi/',None,'#2d7d6f'),
+('Sharjah','/blog/tags/sharjah/','sharjah.webp','#8a5a2b'),('Ras Al Khaimah','/blog/tags/ras-al-khaimah/',None,'#5b6ea8'),
+('Al Ain','/blog/tags/al-ain/','al-ain.webp','#4a7c59'),('Khorfakkan','/blog/tags/khorfakkan/',None,'#2f86a6'),
+('Fujairah','/blog/tags/fujairah/',None,'#a35a4a'),('Kalba','/blog/tags/kalba/','kalba.webp','#3f7a4f'),
+('Hatta','/blog/travel/hatta-day-trip-from-dubai/',None,'#7a8b3c'),('Liwa','/blog/travel/liwa-desert-guide/',None,'#c07a3a'),
+('Peshawar','/blog/tags/peshawar/',None,'#8a4f7d'),('Kaghan Valley','/blog/travel/kaghan-valley-travel-guide/',None,'#4d6f8f')]
+def cityrow(label):
+    def one(n,u,img,col,hid):
+        pic='<img src="/assets/blog/travel/cities/%s" alt="" loading="lazy" width="96" height="96">'%img if img else '<span class="ph" style="background:%s">%s</span>'%(col,E_(n[0]))
+        return '<a class="city" href="%s"%s>%s<span class="nm">%s</span></a>'%(u,' tabindex="-1"' if hid else '',pic,E_(n))
+    g=''.join(one(*c,hid=False) for c in CITIES); g2=''.join(one(*c,hid=True) for c in CITIES)
+    return '<nav class="cities" aria-label="%s places"><div class="ctrack"><div class="cgrp">%s</div><div class="cgrp" aria-hidden="true">%s</div></div></nav>'%(E_(label),g,g2)
 def navhtml(path):
     parts=[x for x in path.strip('/').split('/')]
     top=parts[1] if len(parts)>1 and parts[0]=='blog' else ''
@@ -132,7 +147,8 @@ def navhtml(path):
     logo=open(os.path.join(ROOT,'content','brand','logo.svg'),encoding='utf-8').read()
     more='<details class="mmore"><summary aria-label="More">Menu</summary><div>'+u('/blog/guides/','Guides',top=='guides')*('guides' in ACTIVE)+u('/blog/reviews/','Reviews',top=='reviews')+u('/blog/about/','About',top=='about')+u('/blog/work-with-me/','Work with me',top=='work-with-me')+u('/blog/contact/','Contact',top=='contact')+'</div></details>'
     h=util+'<header class="sitehead"><a class="logo" href="/blog/" aria-label="Waleed Khan, blog home">%s</a>%s<p class="tagline"><i></i>Food &middot; Travel &middot; Tech &middot; Business &amp; Finance &middot; Lifestyle<i></i></p></header><nav class="menu" aria-label="Blog"><ul>%s</ul></nav>'%(logo,more,items)
-    if top in TOPICS and TOPIC_TAGS.get(top):
+    if top=='travel': h+=cityrow(TOPICS[top][0])
+    elif top in TOPICS and TOPIC_TAGS.get(top):
         sub=''.join('<a href="/blog/tags/%s/">%s</a>'%(t,E_(lbl(t))) for t in TOPIC_TAGS[top])
         grp=sub
         chars=sum(len(lbl(t)) for t in TOPIC_TAGS[top])
