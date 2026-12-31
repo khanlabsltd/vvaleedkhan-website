@@ -540,3 +540,11 @@ body.blog.journal #main .jtext{grid-column:1/-1}
 body.blog.journal #main .jquaid{grid-column:1;grid-row:3;margin-top:16px}
 body.blog.journal #main .jbrass{grid-column:2;grid-row:3;width:120px;margin-top:16px}
 }
+/* Travel page: torn paper tape. Behind the two section headings, and one small piece on each card. */
+body.blog.journal #main .jtext h1{display:inline-block;padding:14px 76px 18px;margin:0 0 4px;background:url(/assets/blog/travel/journal/tape-cream.webp) center/100% 100% no-repeat}
+body.blog.journal #main .jlabel{display:table;margin:0 auto 14px;padding:14px 48px 16px;background:url(/assets/blog/travel/journal/tape-gold.webp) center/100% 100% no-repeat}
+body.blog.journal #main .card span.media:not(.ph){position:relative;overflow:visible}
+body.blog.journal #main .card span.media:not(.ph)::before{content:"";position:absolute;z-index:2;top:-19px;left:50%;width:116px;height:38px;margin-left:-58px;transform:rotate(-3deg);background:url(/assets/blog/travel/journal/tape-brown.webp) center/100% 100% no-repeat}
+body.blog.journal #main .cards>li:nth-child(3n+2) .card span.media:not(.ph)::before,body.blog.journal #main .cards>li:nth-child(3n+2).card span.media:not(.ph)::before{background-image:url(/assets/blog/travel/journal/tape-dark.webp);transform:rotate(2deg)}
+body.blog.journal #main .cards>li:nth-child(3n) .card span.media:not(.ph)::before,body.blog.journal #main .cards>li:nth-child(3n).card span.media:not(.ph)::before{background-image:url(/assets/blog/travel/journal/tape-gold.webp);transform:rotate(-1deg)}
+@media(max-width:640px){body.blog.journal #main .jtext h1{padding:10px 56px 14px}}
