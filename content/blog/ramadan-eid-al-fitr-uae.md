@@ -1,7 +1,7 @@
 ---
 title: "Ramadan and Eid Al Fitr 2027 in the UAE: Dates, Holidays, Hours"
 description: "Ramadan 2027 in the UAE is expected to start around 8 February, with Eid Al Fitr around 9 March. Expected holidays, working hours and what to plan."
-slug: ramadan-eid-al-fitr-2027-uae
+slug: ramadan-eid-al-fitr-uae
 type: guide
 topic: guides
 tags: [uae, ramadan, eid, public-holidays, working-hours]
