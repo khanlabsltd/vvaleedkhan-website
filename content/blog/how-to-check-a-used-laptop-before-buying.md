@@ -1,5 +1,5 @@
 ---
-title: "How to Check a Used Laptop Before Buying (2026 Checklist)"
+title: "How to Check a Used Laptop Before Buying: Full Checklist"
 description: "Buying a used laptop? Check the battery, screen, keyboard, camera, mic, speakers, locks and warranty in about 30 minutes, with free online testers."
 slug: how-to-check-a-used-laptop-before-buying
 type: guide
