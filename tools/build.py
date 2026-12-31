@@ -121,13 +121,13 @@ def answer_card(body):
 
 # Travel journal design (travel topic page and travel posts).
 JART='/assets/blog/travel/journal/'
-# post slug -> (city name shown on its boarding pass, stamp file)
+# post slug -> (city name, stamp file) for the card stamp shown when a post has no photo
 JCITY={'abu-dhabi-one-day-plan':('Abu Dhabi','abu-dhabi'),'al-layyah-canal-sharjah':('Sharjah','sharjah'),'dubai-beaches-guide':('Dubai','dubai'),
 'dubai-miracle-garden-guide':('Dubai','dubai'),'dubai-safari-park-guide':('Dubai','dubai'),'dubai-travel-guide':('Dubai','dubai'),
 'getting-around-sharjah':('Sharjah','sharjah'),'global-village-dubai-guide':('Dubai','dubai'),'hanging-gardens-kalba':('Kalba','kalba'),
 'hatta-day-trip-from-dubai':('Hatta','hatta'),'jebel-hafeet-guide':('Al Ain','al-ain'),'jebel-jais-travel-guide':('Ras Al Khaimah','ras-al-khaimah'),
 'kaghan-valley-travel-guide':('Kaghan','kaghan'),'khorfakkan-fujairah-one-day':('Khorfakkan','khorfakkan'),'liwa-desert-guide':('Liwa','liwa'),
-'fly-jinnah-airlines-review':('Fly Jinnah',None),'najd-al-maqsar-village-sharjah':('Sharjah','sharjah'),'peshawar-travel-guide':('Peshawar','peshawar'),'places-like-europe-in-dubai':('Dubai','dubai'),
+'fly-jinnah-airlines-review':('Flights','flights'),'najd-al-maqsar-village-sharjah':('Sharjah','sharjah'),'peshawar-travel-guide':('Peshawar','peshawar'),'places-like-europe-in-dubai':('Dubai','dubai'),
 'places-to-visit-in-al-ain':('Al Ain','al-ain'),'winter-things-to-do-in-sharjah':('Sharjah','sharjah')}
 STAMPS=[('Dubai','/blog/tags/dubai/','dubai'),('Abu Dhabi','/blog/tags/abu-dhabi/','abu-dhabi'),('Sharjah','/blog/tags/sharjah/','sharjah'),
 ('Ras Al Khaimah','/blog/tags/ras-al-khaimah/','ras-al-khaimah'),('Al Ain','/blog/tags/al-ain/','al-ain'),('Khorfakkan','/blog/tags/khorfakkan/','khorfakkan'),
@@ -139,10 +139,9 @@ def journal_head(desc):
     return ('<div class="jhero"><div class="jtext"><h1>Travel</h1><p class="lede">%s</p></div><img class="jquaid" src="%sstamp-quaid-1949.webp" alt="Pakistan 3 annas postage stamp from 1949 in memory of Quaid-e-Azam" width="598" height="408"><img class="jbrass" src="%scompass-brass.webp" alt="" width="480" height="600"></div>'
       '<nav class="jcities" aria-label="Travel places"><p class="jlabel">Browse by city</p><ul>%s</ul><p class="jextra">Also: %s</p></nav>'
       '<div class="jpath" aria-hidden="true"><svg viewBox="0 0 900 100" preserveAspectRatio="none"><path d="M4,30 C170,100 330,100 470,70 S720,20 810,42" fill="none" stroke="#6d5640" stroke-width="3" stroke-dasharray="10 9" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><img src="%splane.webp" alt="" width="210" height="210" loading="lazy"></div>')%(desc,JART,JART,st,extra,JART)
-def boarding(p):
-    city=JCITY.get(p['slug'],('UAE',None))[0]
-    return ('<span class="media pass" aria-hidden="true"><span class="ptop"><b>Wander Air</b><i>Boarding pass</i></span>'
-      '<span class="pbody"><small>To</small><strong>%s</strong><span class="pbar"></span></span></span>')%E_(city)
+def cardstamp(p):
+    f=JCITY.get(p['slug'],('UAE','uae'))[1] or 'uae'
+    return '<span class="media jst" aria-hidden="true"><img src="%sstamp-%s-lg.webp" alt="" width="420" height="520" loading="lazy"></span>'%(JART,f)
 
 def nb(t): return _re.sub(r'(\d{2,4}[-\u2013]\d{2,4})',r'<span class="nw">\1</span>',t)
 def navhtml(path):
@@ -229,7 +228,7 @@ def media(p):
     if p.get('image') and not p.get('image','').startswith('/assets/og/'): return '<span class="media"><img src="%s" alt="%s" loading="lazy"></span>'%(E_(p['image']),E_(p.get('image_alt') or ''))
     return '<span class="media ph topic-%s"><b>%s</b></span>'%(p['topic'],E_(TOPICS[p['topic']][0]))
 def card(p,journal=False):
-    m=boarding(p) if journal and media(p).startswith('<span class="media ph') else media(p)
+    m=cardstamp(p) if journal and media(p).startswith('<span class="media ph') else media(p)
     return '<li class="card topic-%s"><a href="%s">%s<span class="k">%s</span><h3>%s</h3><p>%s</p><span class="date">%s</span></a></li>'%(p['topic'],p['url'],m,E_(TOPICS[p['topic']][0]),E_(p['title']),E_(p['description']),fd(p['date']))
 def listing(ps,top='',journal=False):
     out=[card(p,journal) for p in ps]
