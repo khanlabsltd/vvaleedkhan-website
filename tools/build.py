@@ -309,7 +309,7 @@ def main():
     items=''.join('<item><title>%s</title><link>%s%s</link><guid>%s%s</guid><pubDate>%s</pubDate><description>%s</description></item>'%(E_(p['title']),BASE,p['url'],BASE,p['url'],datetime.date.fromisoformat(p['date']).strftime('%a, %d %b %Y 09:00:00 +0400'),E_(p['description'])) for p in posts[:30])
     write('/blog/feed.xml','<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Waleed Khan: Blog</title><link>%s/blog/</link><description>Guides, travel, food, technology and lifestyle.</description>%s</channel></rss>'%(BASE,items))
     red=[(r,p['url']) for p in posts for r in p.get('redirect_from',[])]
-    local=[(a,b) for a,b in red if a.startswith('/entrepreneurialism')]+[('/entrepreneurialism.html','/blog/business-finance/'),('/entrepreneurialism','/blog/business-finance/'),('/feed.xml','/blog/feed.xml'),('/entrepreneurialism/','/blog/business-finance/'),('/blog/tech-and-gadgets/','/blog/technology/'),('/blog/tech-and-gadgets/*','/blog/technology/:splat'),('/about.html','/about')]
+    local=[(a,b) for a,b in red if a.startswith('/entrepreneurialism')]+[('/entrepreneurialism.html','/blog/business-finance/'),('/entrepreneurialism','/blog/business-finance/'),('/feed.xml','/blog/feed.xml'),('/entrepreneurialism/','/blog/business-finance/'),('/blog/tech-and-gadgets/','/blog/technology/'),('/about.html','/about')]
     local+=[('/blog/business/','/blog/business-finance/'),('/blog/business/page/2/','/blog/business-finance/page/2/')]+[('/blog/business/%s/'%p['slug'],p['url']) for p in posts if p['topic']=='business-finance' and p['slug']!='etisalat-money-review']
     local+=[('/blog/food-and-drink/','/blog/food-drink/')]+[('/blog/food-and-drink/%s/'%p['slug'],p['url']) for p in posts if p['topic']=='food-drink']
     # old blog.vvaleedkhan.com (Blogger) paths: absolute targets so they work from the blog. host too
@@ -319,6 +319,7 @@ def main():
     old+=[(a.lower(),b) for a,b in old if a.lower()!=a]
     old+=[(p,B+t) for p,t in [('/p/about.html','/blog/about/'),('/p/contact.html','/blog/contact/'),('/p/work-with-me.html','/blog/work-with-me/'),('/p/privacy-policy.html','/privacy'),('/p/terms-and-conditions.html','/terms/'),('/p/disclaimer.html','/disclaimer/'),('/p/sitemap.html','/blog/archive/')]]
     seen=set(a for a,_ in local); local+=[x for x in old if x[0] not in seen and not seen.add(x[0])]
+    local.append(('/blog/tech-and-gadgets/*','/blog/technology/:splat'))  # only wildcard rule: keep it last (Cloudflare counts every rule after a wildcard as dynamic, limit 100)
     open(os.path.join(OUT,'_redirects'),'w').write('\n'.join('%s %s 301'%x for x in local)+'\n')
     open(os.path.join(ROOT,'content','redirects.csv'),'w').write('\n'.join('%s,%s,301'%x for x in red)+'\n')
     # check internal links

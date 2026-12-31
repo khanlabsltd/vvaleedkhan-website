@@ -22,7 +22,6 @@
 /feed.xml /blog/feed.xml 301
 /entrepreneurialism/ /blog/business-finance/ 301
 /blog/tech-and-gadgets/ /blog/technology/ 301
-/blog/tech-and-gadgets/* /blog/technology/:splat 301
 /about.html /about 301
 /blog/business/ /blog/business-finance/ 301
 /blog/business/page/2/ /blog/business-finance/page/2/ 301
@@ -124,3 +123,4 @@
 /p/terms-and-conditions.html https://vvaleedkhan.com/terms/ 301
 /p/disclaimer.html https://vvaleedkhan.com/disclaimer/ 301
 /p/sitemap.html https://vvaleedkhan.com/blog/archive/ 301
+/blog/tech-and-gadgets/* /blog/technology/:splat 301
