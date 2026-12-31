@@ -71,7 +71,16 @@ Because the H02 only leaves every two hours, check the timetable in the RTA's S'
 
 ### By car
 
-Hatta is reached by road from Dubai, and the operator says regular cars can reach the dam on paved roads. Dubai Safari Park is on the same Hatta Road corridor, so some people pair the two on separate trips. See my [Dubai Safari Park guide](https://vvaleedkhan.com/blog/travel/dubai-safari-park-guide/) if that interests you. Carry your Emirates ID or passport with you, since this is a border area.
+The operator says regular cars can reach the dam on paved roads. The catch is the route. The direct Dubai to Hatta road (E44) is reported to pass through a short stretch of Omani territory near Al Madam, and drivers on that stretch can reach an Oman checkpoint. A November 2025 guide from a car rental site warns that you may then need your passport, residency, car papers and Oman insurance, and a December 2026 guide says the Al Madam checkpoint has been limited to GCC nationals for several years, with other drivers turned back. Neither guide could confirm the current rules from an official source, so I can't say what is enforced today.
+
+Both guides suggest the same fix: take the Sharjah to Kalba Road (E102) and join the E44 for Hatta from that side, which they say keeps you inside the UAE. They describe the exact turns differently, so don't rely on my summary:
+
+- **Before you leave,** open your map app and check that the route to Hatta stays inside the UAE and never shows a border crossing.
+- **Carry your Emirates ID or passport** in any case, since this is a border area.
+- **In a rental car,** ask the rental company about cross-border rules. A rental car needs a No Objection Certificate and Oman insurance to enter Oman, and driving into Oman by mistake could cause insurance trouble.
+- **Stay on paved roads.** One guide notes that rental insurance may not cover wadis or gravel tracks.
+
+If this feels like too much to check, the H02 bus avoids the question. Dubai Safari Park is on the same Hatta Road corridor, and my [Dubai Safari Park guide](https://vvaleedkhan.com/blog/travel/dubai-safari-park-guide/) covers it separately.
 
 ## Kayaking at Hatta Dam
 
@@ -126,7 +135,7 @@ On a weekday, check the dam and the activity hours first, because some are only 
 - **Follow the dam rules.** Swimming is not allowed, and you must stay in your boat.
 - **Wear the life jacket you are given** and keep children close to the water.
 - **Check the weather.** Mountain areas can have sudden rain, so look at the National Center of Meteorology forecast before you go.
-- **Carry ID.** Keep your Emirates ID or passport with you.
+- **Carry ID and check your route.** Keep your Emirates ID or passport with you, and make sure a drive to Hatta stays inside the UAE.
 - **Leave no waste.** The operator asks visitors not to litter or disturb wildlife.
 
 ## What to bring
@@ -177,4 +186,4 @@ Have you been to Hatta? Tell me in the comments which stop you liked most and wh
 
 ## Sources
 
-Sources: [RTA, Express and tourist bus routes to Hatta](https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/express-and-tourist-bus-routes-to-hatta) (4 January 2023); [Khaleej Times, how to travel from Dubai to Hatta by bus](https://www.khaleejtimes.com/life-and-living/how-to-travel-from-dubai-to-hatta-by-bus-timings-routes-fare-all-you-need-to-know) (July 2024); [Hatta Kayak](https://hattakayak.com) (operator page, checked 30 December 2026); [Visit Hatta, Hatta Wadi Hub](https://www.visithatta.com/en/offer/hatta-wadi-hub) (Dubai Holding, checked 31 December 2026); [Dubai Trip Guide, Hatta Season 9](https://www.dubaitripguide.com/hatta-dubai/) (modified 10 October 2026).
+Sources: [RTA, Express and tourist bus routes to Hatta](https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/express-and-tourist-bus-routes-to-hatta) (4 January 2023); [Khaleej Times, how to travel from Dubai to Hatta by bus](https://www.khaleejtimes.com/life-and-living/how-to-travel-from-dubai-to-hatta-by-bus-timings-routes-fare-all-you-need-to-know) (July 2024); [Hatta Kayak](https://hattakayak.com) (operator page, checked 30 December 2026); [Visit Hatta, Hatta Wadi Hub](https://www.visithatta.com/en/offer/hatta-wadi-hub) (Dubai Holding, checked 31 December 2026); [OneClickDrive, Hatta by car](https://blog.oneclickdrive.com/hatta-by-car-winter-guide/) (10 December 2026); [RentRadar, driving from Dubai to Hatta](https://rentradar.ae/en/blog/driving-from-dubai-to-hatta) (1 November 2025); [Wikipedia, E 44 road](https://en.wikipedia.org/wiki/E_44_road_(United_Arab_Emirates)); [Dubai Trip Guide, Hatta Season 9](https://www.dubaitripguide.com/hatta-dubai/) (modified 10 October 2026).
