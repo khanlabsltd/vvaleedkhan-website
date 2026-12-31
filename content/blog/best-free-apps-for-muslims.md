@@ -15,7 +15,7 @@ sponsored: false
 affiliate: false
 ---
 
-> **Disclosure:** One app in this list, **Istiqamah**, is my own. I put it last and say plainly where it falls short. Nobody paid me to include any of the other apps and there are no referral links here. I have not tested the other apps myself, so their details come from their official Google Play listings (snapshots dated October 2026 and, for Istiqamah, December 2026). Features, prices and ads change, so check the listing before you install.
+> **Disclosure:** One app in this list, **Istiqamah**, is my own. I put it last and say plainly where it falls short. Nobody paid me to include any of the other apps and there are no referral links here. This guide is based on the official store listings, not a hands-on test of each app. Details come from Google Play listings (snapshots from October 2026 and, for Istiqamah, December 2026), and iPhone availability from the App Store. Features, prices and ads change, so check the listing before you install.
 
 Ramadan 2027 is expected to begin around 8 February, depending on the moon sighting, which makes now a good time to sort out the apps on your phone. Most Muslim apps start free, but many show ads or push a paid plan, so it is worth knowing what you are getting before you build a daily habit around one.
 
@@ -68,7 +68,7 @@ I built Istiqamah, so treat this section as a disclosure as much as a descriptio
 
 According to its listing, it lets you log your five daily prayers and see streaks and a history calendar. It also has prayer times, a Qibla compass, a Qada counter, a Hijri date, dhikr counters, a home-screen widget, and backup and CSV export. The listing says it contains no ads. It states that prayer records stay on your phone unless you turn on Google Drive sync, and that basic usage and crash information is sent to Google.
 
-Honest limits: it is Android only, it is a new app (100+ downloads at the time of checking), and it does not replace a full Quran app. It is about tracking and habit, not reading. You can see details and the privacy policy on the [Istiqamah page](https://madebywaleed.com/apps/istiqamah/).
+Honest limits: it is Android only, it is a new app, and it does not replace a full Quran app. It is about tracking and habit, not reading. You can see details and the privacy policy on the [Istiqamah page](https://madebywaleed.com/apps/istiqamah/).
 
 - **Best for:** people who want a quiet, ad-free way to track prayers and build consistency.
 
@@ -84,7 +84,7 @@ Whatever you pick, one or two good apps beat five half-used ones.
 
 ## Sources
 
-Google Play listings (details as shown in the snapshots checked):
+Google Play and App Store listings (details as shown in the snapshots checked):
 
 - [Quran for Android - Quran.com](https://play.google.com/store/apps/details?id=com.quran.labs.androidquran)
 - [Quran for Android on GitHub (licence)](https://github.com/quran/quran_android)
@@ -92,4 +92,7 @@ Google Play listings (details as shown in the snapshots checked):
 - [Athan: Prayer Times, Dua-Azkar](https://play.google.com/store/apps/details?id=com.athan)
 - [Tarteel: AI Quran Memorization](https://play.google.com/store/apps/details?id=com.mmmoussa.iqra)
 - [Istiqamah: Prayer Tracker on Google Play](https://play.google.com/store/apps/details?id=com.madebywaleed.istiqamah)
+- [Muslim Pro on the App Store](https://apps.apple.com/app/id388389451)
+- [Athan: Prayer Times, Dua Azkar on the App Store](https://apps.apple.com/app/id505858403)
+- [Tarteel: AI Quran Memorization on the App Store](https://apps.apple.com/app/id1391009396)
 - [Istiqamah on MadeByWaleed](https://madebywaleed.com/apps/istiqamah/)
