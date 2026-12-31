@@ -1,7 +1,7 @@
 ---
 title: "Khorfakkan and Fujairah in One Day: Route, Times, Costs"
 description: "A realistic one-day UAE east coast route from Dubai or Sharjah: Khorfakkan, Al Bidyah Mosque and Fujairah, with drive times, hours and what to skip."
-slug: khorfakkan-and-fujairah-in-one-day
+slug: khorfakkan-fujairah-one-day
 type: post
 topic: travel
 tags: [khorfakkan, fujairah]
