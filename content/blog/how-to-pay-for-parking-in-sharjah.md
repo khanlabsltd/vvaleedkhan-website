@@ -74,7 +74,7 @@ Each SMS costs a 38 fils transaction fee on top of the parking fee. The Public P
 | 3 hours | AED 8.00 | AED 8.38 |
 | 5 hours | AED 12.00 | AED 12.38 |
 
-The FAQ page is not dated, so compare with the sign and the confirmation SMS. Smart parking zones can charge differently.
+**Check the price before you rely on it:** the official FAQ page shows no date, so these prices may have changed. Compare with the sign at your spot and the confirmation SMS. Smart parking zones can charge differently.
 
 If you park every day, a seasonal subscription may cost less. The municipality sells them for personal and commercial use, with quarterly, six-month and yearly options. After the July 2026 change, news reports say subscription prices stayed the same, and holders get 16 hours of daily exemption instead of 14. Check the current price list on the municipality's website before you buy.
 
@@ -82,7 +82,7 @@ If you park every day, a seasonal subscription may cost less. The municipality s
 
 - **Sharjah Digital app.** News reports name it as a way to pay parking, alongside SMS. It also handles parking fines.
 - **Sharjah City Municipality website (shjmun.gov.ae).** Use the Public Parking Department services for subscriptions and payments.
-- **Mawqef app.** Reported for the newer smart parking system in a few areas such as Al Khan and Al Nad. I haven't confirmed the current locations, so look for the signs on site.
+- **Mawqef app.** Reported for the newer smart parking system in a few areas such as Al Khan and Al Nad. I could not confirm the current locations, so look for the signs on site.
 
 ## The 10-minute grace period
 
@@ -149,4 +149,3 @@ Found a zone where the rules were different from this guide? Tell me in the comm
 
 *General information, not legal advice. Rules and fees change, so confirm with Sharjah City Municipality. This is a personal blog and not an official source.*
 
-<!-- UNCONFIRMED: hourly fees on the FAQ page are undated; Friday-free vs seven-day zone list not checked; Mawqef locations; whether non-Etisalat/du numbers can use SMS; seasonal subscription prices (not quoted); fine list may have changed. -->
