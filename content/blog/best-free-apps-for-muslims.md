@@ -15,8 +15,6 @@ sponsored: false
 affiliate: false
 ---
 
-> *Istiqamah is made by MadeByWaleed, Waleed Khan's app studio. This guide is based on the official store listings, not hands-on tests. Features and prices can change, so check the listing before you install.*
-
 Ramadan 2027 is expected to begin around 8 February, depending on the moon sighting (see my [Ramadan and Eid Al Fitr 2027 guide](https://vvaleedkhan.com/blog/guides/ramadan-eid-al-fitr-uae/) for the expected dates and working hours), which makes now a good time to sort out the apps on your phone. Most Muslim apps start free, but many show ads or push a paid plan, so it is worth knowing what you are getting before you build a daily habit around one.
 
 This is not a ranking and not a religious guide. It is a plain look at what each app does, what it costs and what to watch for. For questions of practice, ask a scholar you trust.
@@ -33,6 +31,8 @@ This is not a ranking and not a religious guide. It is a plain look at what each
 
 ## Quran for Android (Quran.com)
 
+**Made by:** Quran Foundation (quran.com)
+
 A free Quran app from the Quran Foundation. Its Google Play listing mentions Madani-style page images, gapless audio, more than 15 recitations with verse highlighting, search, night mode, bookmarks, and translations and tafsir in over 20 languages. It has 50M+ downloads on Google Play.
 
 - **Cost and ads:** the listing does not flag ads or in-app purchases.
@@ -40,6 +40,8 @@ A free Quran app from the Quran Foundation. Its Google Play listing mentions Mad
 - **Best for:** people who want a clean Quran reader without extras.
 
 ## Muslim Pro
+
+**Made by:** Bitsmedia
 
 The best-known all-rounder, with 100M+ downloads. Its listing mentions prayer times with azan notifications, a full Quran with audio and translations, a Qibla finder, daily duas, a digital tasbih, halal restaurant and mosque finders, and extras such as live classes.
 
@@ -49,12 +51,16 @@ The best-known all-rounder, with 100M+ downloads. Its listing mentions prayer ti
 
 ## Athan: Prayer Times, Dua-Azkar
 
+**Made by:** IslamicFinder.org
+
 From IslamicFinder.org. The listing mentions prayer times with azan alarms, Quran with audio, dua and athkar with a dhikr counter, Qibla, a tasbeeh counter, a Hijri calendar, Hajj and Umrah guides and daily goals. It has 10M+ downloads.
 
 - **Cost and ads:** free with ads and in-app purchases. An ad-free "Athan Pro" is sold as a monthly or yearly subscription. Prices are not on the listing, so check the app.
 - **Best for:** reliable prayer-time alarms plus daily duas.
 
 ## Tarteel: AI Quran Memorization
+
+**Made by:** Tarteel Inc.
 
 Built for memorisation. You recite from memory and the app follows your voice and flags mistakes. The listing also mentions goal planning, streaks, voice search for verses and unlimited free listening to reciters. It has 10M+ downloads.
 
@@ -64,7 +70,9 @@ Built for memorisation. You recite from memory and the app follows your voice an
 
 ## Istiqamah: Prayer Tracker
 
-Istiqamah is a prayer tracker for Android, free on Google Play, from MadeByWaleed.
+**Made by:** MadeByWaleed (Waleed Khan)
+
+Istiqamah is a prayer tracker for Android, free on Google Play.
 
 According to its listing, it lets you log your five daily prayers and see streaks and a history calendar. It also has prayer times, a Qibla compass, a Qada counter, a Hijri date, dhikr counters, a home-screen widget, and backup and CSV export. The listing says it contains no ads. It states that prayer records stay on your phone unless you turn on Google Drive sync, and that basic usage and crash information is sent to Google.
 
@@ -81,6 +89,8 @@ Worth knowing: it is Android only, it is a new app, and it does not replace a fu
 - **Hate ads?** Look for the paid ad-free tier, or an app whose listing says it has none.
 
 Whatever you pick, one or two good apps beat five half-used ones.
+
+This guide is based on the official store listings, not hands-on tests. Features and prices can change, so check the listing before you install.
 
 ## Sources
 
