@@ -6,7 +6,7 @@ type: post
 topic: travel
 tags: [uae]
 date: 2026-11-05
-updated: 2026-11-28
+updated: 2026-12-31
 author: waleed-khan
 image: ""
 image_alt: ""
@@ -88,7 +88,7 @@ For more places to visit in Dubai beyond the holiday programme, see [8 Places in
 
 ## Ticketed options worth knowing
 
-- **Global Village (Dubai).** Entry is paid, but fireworks, drone shows and many shows inside are included. The weekday ticket price listed for the season was Dh25 (Sunday to Thursday, excluding public holidays), so holiday pricing may differ. Buy online from the official site to avoid queues.
+- **Global Village (Dubai).** Entry is paid, but fireworks, drone shows and many shows inside are included. The 2026-27 season lists a Dh25 Weekday ticket (Monday to Thursday, excluding public holidays) and a Dh30 Any Day ticket. The Weekday ticket is not valid from 11 December 2026 to 11 January 2027, so use the Any Day ticket then. See my [Global Village guide](https://vvaleedkhan.com/blog/travel/global-village-dubai-guide/) for hours and tips. Buy online from the official site to avoid queues.
 - **Expo City Dubai.** Workshops, an orchestra and film screenings over the holiday in 2025. Entry varies by event.
 - **Sheikh Zayed Festival (Al Wathba, Abu Dhabi).** Ticketed, with fireworks and drones last year.
 
@@ -140,4 +140,5 @@ Which emirate are you celebrating in, and which event are you planning to visit?
 - [Al Layyah Canal Sharjah: Timings, Parking & Visit Tips](https://vvaleedkhan.com/blog/travel/al-layyah-canal-sharjah/)
 - [How to get around Sharjah: A Traveller's Guide](https://vvaleedkhan.com/blog/travel/getting-around-sharjah/)
 - [Top Places to Visit in Al Ain — The Garden City of the UAE](https://vvaleedkhan.com/blog/travel/places-to-visit-in-al-ain/)
+- [Global Village Dubai 2026-27: Tickets, Timings & Food](https://vvaleedkhan.com/blog/travel/global-village-dubai-guide/)
 - [8 Places in Dubai That Feel Like Europe](https://vvaleedkhan.com/blog/travel/places-like-europe-in-dubai/)
