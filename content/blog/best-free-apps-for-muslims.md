@@ -27,11 +27,10 @@ This is not a ranking and not a religious guide. It is a plain look at what each
 | Muslim Pro | All-in-one: prayer times, Quran, duas | Yes | Premium removes ads, adds offline Quran | Android, iPhone |
 | Athan (IslamicFinder) | Prayer times and azan alarms | Yes | Athan Pro (ad-free subscription) | Android, iPhone |
 | Tarteel | Quran memorisation with voice feedback | Not stated | Premium (free trial) | Android, iPhone |
-| Istiqamah | Tracking your five daily prayers | No, per its listing | None listed | Android |
+| Istiqamah | Tracking prayers, tilawat, dhikr and sawm, plus Qibla direction | No | None listed | Android only |
 
 ## Quran for Android (Quran.com)
 
-**Made by:** Quran Foundation (quran.com)
 
 A free Quran app from the Quran Foundation. Its Google Play listing mentions Madani-style page images, gapless audio, more than 15 recitations with verse highlighting, search, night mode, bookmarks, and translations and tafsir in over 20 languages. It has 50M+ downloads on Google Play.
 
@@ -41,7 +40,6 @@ A free Quran app from the Quran Foundation. Its Google Play listing mentions Mad
 
 ## Muslim Pro
 
-**Made by:** Bitsmedia
 
 The best-known all-rounder, with 100M+ downloads. Its listing mentions prayer times with azan notifications, a full Quran with audio and translations, a Qibla finder, daily duas, a digital tasbih, halal restaurant and mosque finders, and extras such as live classes.
 
@@ -51,7 +49,6 @@ The best-known all-rounder, with 100M+ downloads. Its listing mentions prayer ti
 
 ## Athan: Prayer Times, Dua-Azkar
 
-**Made by:** IslamicFinder.org
 
 From IslamicFinder.org. The listing mentions prayer times with azan alarms, Quran with audio, dua and athkar with a dhikr counter, Qibla, a tasbeeh counter, a Hijri calendar, Hajj and Umrah guides and daily goals. It has 10M+ downloads.
 
@@ -60,7 +57,6 @@ From IslamicFinder.org. The listing mentions prayer times with azan alarms, Qura
 
 ## Tarteel: AI Quran Memorization
 
-**Made by:** Tarteel Inc.
 
 Built for memorisation. You recite from memory and the app follows your voice and flags mistakes. The listing also mentions goal planning, streaks, voice search for verses and unlimited free listening to reciters. It has 10M+ downloads.
 
@@ -70,15 +66,11 @@ Built for memorisation. You recite from memory and the app follows your voice an
 
 ## Istiqamah: Prayer Tracker
 
-**Made by:** MadeByWaleed (Waleed Khan)
+Istiqamah is a prayer tracker for Android, free on Google Play, from MadeByWaleed. It tracks your prayers, tilawat (Quran reading), dhikr and sawm (fasting), and has Qibla direction. It contains no ads.
 
-Istiqamah is a prayer tracker for Android, free on Google Play.
+The Google Play listing also mentions streaks, a history calendar, prayer times, a Qada counter, a Hijri date, a home-screen widget, and backup and CSV export. It states that prayer records stay on your phone unless you turn on Google Drive sync, and that basic usage and crash information is sent to Google. It is new and Android only. You can see details and the privacy policy on the [Istiqamah page](https://madebywaleed.com/apps/istiqamah/).
 
-According to its listing, it lets you log your five daily prayers and see streaks and a history calendar. It also has prayer times, a Qibla compass, a Qada counter, a Hijri date, dhikr counters, a home-screen widget, and backup and CSV export. The listing says it contains no ads. It states that prayer records stay on your phone unless you turn on Google Drive sync, and that basic usage and crash information is sent to Google.
-
-Worth knowing: it is Android only, it is a new app, and it does not replace a full Quran app. It is about tracking and habit, not reading. You can see details and the privacy policy on the [Istiqamah page](https://madebywaleed.com/apps/istiqamah/).
-
-- **Best for:** people who want a quiet, ad-free way to track prayers and build consistency.
+- **Best for:** people who want a quiet, ad-free way to track their prayers, Quran reading, dhikr and fasting.
 
 ## How to choose
 
