@@ -65,7 +65,7 @@ Hours from the official site are 4pm to midnight Sunday to Wednesday, and 4pm to
 - **Quietest:** Monday to Wednesday evenings are reported to be the least crowded.
 - **Busiest:** public-holiday nights and the weekend. Arrive at opening if you must go then.
 - **Weather:** the evenings are cooler from November to March. Dress for walking, because the park is large.
-- **Shows:** fireworks are reported on Fridays and Saturdays at 9pm, but times change. Check the schedule on the day. Special programmes ran at New Year, including countdowns with fireworks and drone shows, so look for the same around other holidays.
+- **Shows:** fireworks are reported on Fridays and Saturdays at 9pm, but times change. Check the schedule on the day. Countdowns with fireworks and drone shows were reported for New Year's Eve (31 December 2026), so look for special programmes around other holidays too.
 
 ## Tuesdays: ladies and families
 
@@ -83,7 +83,7 @@ Parking and bus details are from published guides, not the official site. Check 
 
 ## What to eat
 
-Global Village is mostly a food trip for many visitors. Reported food areas include the Floating Market, Happiness Street, Dessert District, Indian Chaat Bazaar and Fiesta Street. Stalls change from season to season, and I have not listed prices because I could not confirm them.
+Food is a big part of a night here. Reported food areas include the Floating Market, Happiness Street, Dessert District, Indian Chaat Bazaar and Fiesta Street. Stalls change from season to season, and I have not listed prices because I could not confirm them.
 
 How I would plan it:
 

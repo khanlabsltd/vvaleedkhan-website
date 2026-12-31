@@ -106,6 +106,8 @@ Cooler evenings suit street food and long dinners. Two of my own lists to start 
 3. **Group by area.** Keep city stops (Book Fair, Al Layyah, Al Noor Island) on one day and east coast trips on another.
 4. **Check how you will get around.** See [How to get around Sharjah: A Traveller's Guide](https://vvaleedkhan.com/blog/travel/getting-around-sharjah/).
 
+Planning an evening in Dubai? Global Village runs until May 2027: see my [Global Village guide](https://vvaleedkhan.com/blog/travel/global-village-dubai-guide/) for tickets and timings.
+
 Want a longer winter day trip outside Sharjah? My guide [Top Places to Visit in Al Ain — The Garden City of the UAE](https://vvaleedkhan.com/blog/travel/places-to-visit-in-al-ain/) is a good place to start.
 
 ## Mistakes to avoid
@@ -150,6 +152,7 @@ What is your favourite winter spot in Sharjah? Leave a comment and I will add th
 - [How to get around Sharjah: A Traveller's Guide](https://vvaleedkhan.com/blog/travel/getting-around-sharjah/)
 - [Sharjah: Najd Al Maqsar Village – History on Top of a Mountain](https://vvaleedkhan.com/blog/travel/najd-al-maqsar-village-sharjah/)
 - [UAE National Day 2026: Plans and Free Events](https://vvaleedkhan.com/blog/travel/uae-national-day/)
+- [Global Village Dubai 2026-27: Tickets, Timings & Food](https://vvaleedkhan.com/blog/travel/global-village-dubai-guide/)
 - [Top Places to Visit in Al Ain — The Garden City of the UAE](https://vvaleedkhan.com/blog/travel/places-to-visit-in-al-ain/)
 - [My Favourite Chapli Kabab Restaurants in UAE](https://vvaleedkhan.com/blog/food-drink/chapli-kabab-restaurants-uae/)
 
