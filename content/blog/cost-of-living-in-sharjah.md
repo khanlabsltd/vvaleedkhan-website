@@ -14,6 +14,8 @@ draft: false
 sponsored: false
 affiliate: false
 redirect_from:
+  - /living-in-sharjah
+  - /living-in-sharjah/
   - /2025/03/cost-of-living-in-sharjah.html
 ---
 

@@ -14,6 +14,8 @@ draft: false
 sponsored: false
 affiliate: false
 redirect_from:
+  - /dubai-travel-guide
+  - /dubai-travel-guide/
   - /2025/03/dubai-travel-guide.html
 ---
 

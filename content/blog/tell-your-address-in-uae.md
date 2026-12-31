@@ -14,6 +14,8 @@ draft: false
 sponsored: false
 affiliate: false
 redirect_from:
+  - /how-to-tell-your-address-in-the-united-arab-emirates-uae
+  - /how-to-tell-your-address-in-the-united-arab-emirates-uae/
   - /2025/03/how-to-tell-your-address-in-the-united-arab-emirates-uae.html
 ---
 
