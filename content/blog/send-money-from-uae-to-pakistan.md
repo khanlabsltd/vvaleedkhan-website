@@ -1,5 +1,5 @@
 ---
-title: "Best Ways to Send Money from the UAE to Pakistan (2026)"
+title: "Best Ways to Send Money from the UAE to Pakistan"
 description: "How to send money from the UAE to Pakistan: exchange houses, wallets and apps compared on official fees, speed and what to check, including the exchange rate."
 slug: send-money-from-uae-to-pakistan
 type: guide
