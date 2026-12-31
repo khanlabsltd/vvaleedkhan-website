@@ -491,3 +491,10 @@ body.blog.topic-travel.is-post,body.blog.journal{background:url(/assets/blog/tra
 body.blog.topic-travel.is-post .wrap#main::before,body.blog.journal .wrap#main::before{display:none}
 body.blog.topic-travel.is-post .sitehead,body.blog.topic-travel.is-post .util,body.blog.topic-travel.is-post .wrap,body.blog.journal .sitehead,body.blog.journal .util,body.blog.journal .wrap{background:transparent}
 body.blog.topic-travel.is-post .menu,body.blog.journal .menu{background:var(--bg);box-shadow:none}
+/* World map picture at the top of /blog/travel/. The title card sits under it so no land is covered. */
+.journal .jhero{display:block;max-width:1100px;aspect-ratio:auto;background:none}
+.journal .jhero::before{content:"";display:block;aspect-ratio:2664/1536;margin:0;background:url(/assets/blog/travel/journal/world-1600.webp) center/contain no-repeat;box-shadow:0 6px 18px rgba(60,40,15,.28)}
+@media(min-width:1000px) and (min-resolution:1.5dppx){.journal .jhero::before{background-image:url(/assets/blog/travel/journal/world-2664.webp)}}
+@media(max-width:640px){.journal .jhero::before{background-image:url(/assets/blog/travel/journal/world-1200.webp)}}
+.journal .jcompass{display:none}
+.journal .jtitle{margin:10px auto 0}
