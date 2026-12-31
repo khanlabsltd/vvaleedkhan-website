@@ -17,9 +17,9 @@ affiliate: false
 
 **The short answer**
 
-Yes, you can see Khorfakkan and Fujairah in one day, but only if you choose a few stops and start early. Leave Dubai or Sharjah around 7 AM, spend the morning in Khorfakkan, stop at Al Bidyah Mosque on the way, reach Fujairah's heritage sites in the afternoon, and drive home through Masafi. Expect about 5 to 6 hours of driving in total, so this is a long day.
+Yes, you can see Khorfakkan and Fujairah in one day, but only if you choose a few stops and start early. Leave Dubai or Sharjah around 7 AM, spend the morning in Khorfakkan, stop at Al Bidyah Mosque on the way, reach Fujairah's heritage sites in the afternoon, and drive home through Masafi. Expect roughly 5 to 6 hours of driving in total (an estimate), so this is a long day.
 
-*Last checked: 31 December 2026. Hours and prices come from the official pages and news reports listed at the end, and they can change. Drive times are my own estimates, so check Google Maps on the day. This is general travel information, not an official guide.*
+*Last checked: 31 December 2026. Hours come from the official Fujairah Tourism pages (last updated by them on 21 May 2026) and other reports listed at the end, so they may have changed since. Drive times are estimates, so check Google Maps and confirm hours before you go. This is general travel information, not an official guide.*
 
 ## In this guide
 
@@ -43,7 +43,7 @@ If you would rather slow down, split it in two: do Khorfakkan one weekend and Fu
 
 ## The route at a glance
 
-This is a suggested plan, not a fixed timetable. Times after the first stop are my estimates.
+This is a suggested plan, not a fixed timetable. All times are estimates.
 
 | Time | Stop | Notes |
 | --- | --- | --- |
@@ -79,7 +79,7 @@ Bayut reports that non-Muslim visitors are welcome if modestly dressed. It is st
 
 ## Stop 3: Fujairah city
 
-From Al Bidyah, Fujairah city is about 35 km south by the official page's figure. I estimate that as roughly 35 to 45 minutes' driving.
+From Al Bidyah, Fujairah city is about 35 km south by the official page's figure. That is roughly 35 to 45 minutes' driving (an estimate).
 
 **Fujairah Heritage Village.** Fujairah Tourism says it opened in 1996 in the Madab district and shows models of traditional houses, tools and household items inside a high wall with watchtowers. The official page lists the hours as 8 AM to 6 PM and gives no ticket price. A Bayut guide mentions an AED 5 ticket and different hours, but it is undated, so confirm both at the gate. Plan about an hour.
 
@@ -117,7 +117,7 @@ One guide gives about 163 km by road, roughly 2 hours by car. From Sharjah it is
 
 ### Can you do Khorfakkan and Fujairah in one day?
 
-Yes, if you start early and pick a few stops. Expect about 5 to 6 hours of driving in total, so it is a long day. That total is my estimate.
+Yes, if you start early and pick a few stops. Expect roughly 5 to 6 hours of driving in total (an estimate), so it is a long day. That total is an estimate.
 
 ### Are Khorfakkan and Fujairah in the same emirate?
 
@@ -152,7 +152,7 @@ If you have done this route, tell me what worked and what did not through the co
 
 ## Sources
 
-Checked 31 December 2026. Pages were read as stored copies, so confirm the latest details before you go.
+Checked 31 December 2026. The Fujairah Tourism pages show an update date of 21 May 2026. The other pages show no date, so confirm the latest details before you go.
 
 - Fujairah Tourism: [Heritage Village Museum](https://tourism.fujairah.ae/destinations/heritage-village-museum) and [Al Bidya Mosque](https://tourism.fujairah.ae/destinations/al-bidya-mosque)
 - Ministry of Economy and Tourism: [Fujairah Fort](https://www.moet.gov.ae/en/-/fujairah-fort)
