@@ -1,6 +1,6 @@
 ---
 title: "Best Free Apps for Muslims: Prayer Times, Quran and More (2027)"
-description: "Best free Muslim apps for prayer times, Quran, memorisation and prayer tracking, with what each one offers, its ads and paid plans. One is my own app."
+description: "Best free Muslim apps for prayer times, Quran, memorisation and prayer tracking, with what each one offers, its ads and paid plans."
 slug: best-free-apps-for-muslims
 type: roundup
 topic: technology
@@ -15,7 +15,7 @@ sponsored: false
 affiliate: false
 ---
 
-> **Disclosure:** One app in this list, **Istiqamah**, is my own. I put it last and say plainly where it falls short. Nobody paid me to include any of the other apps and there are no referral links here. This guide is based on the official store listings, not a hands-on test of each app. Details come from Google Play listings (snapshots from October 2026 and, for Istiqamah, December 2026), and iPhone availability from the App Store. Features, prices and ads change, so check the listing before you install.
+> *Istiqamah is made by MadeByWaleed, Waleed Khan's app studio. This guide is based on the official store listings, not hands-on tests. Features and prices can change, so check the listing before you install.*
 
 Ramadan 2027 is expected to begin around 8 February, depending on the moon sighting (see my [Ramadan and Eid Al Fitr 2027 guide](https://vvaleedkhan.com/blog/guides/ramadan-eid-al-fitr-uae/) for the expected dates and working hours), which makes now a good time to sort out the apps on your phone. Most Muslim apps start free, but many show ads or push a paid plan, so it is worth knowing what you are getting before you build a daily habit around one.
 
@@ -29,7 +29,7 @@ This is not a ranking and not a religious guide. It is a plain look at what each
 | Muslim Pro | All-in-one: prayer times, Quran, duas | Yes | Premium removes ads, adds offline Quran | Android, iPhone |
 | Athan (IslamicFinder) | Prayer times and azan alarms | Yes | Athan Pro (ad-free subscription) | Android, iPhone |
 | Tarteel | Quran memorisation with voice feedback | Not stated | Premium (free trial) | Android, iPhone |
-| Istiqamah (my app) | Tracking your five daily prayers | No, per its listing | None listed | Android |
+| Istiqamah | Tracking your five daily prayers | No, per its listing | None listed | Android |
 
 ## Quran for Android (Quran.com)
 
@@ -62,13 +62,13 @@ Built for memorisation. You recite from memory and the app follows your voice an
 - **Worth knowing:** it uses your voice, so read its privacy policy before use.
 - **Best for:** anyone memorising or revising the Quran.
 
-## Istiqamah: Prayer Tracker (my app)
+## Istiqamah: Prayer Tracker
 
-I built Istiqamah, so treat this section as a disclosure as much as a description. It is a prayer tracker for Android, free on Google Play, from my studio MadeByWaleed.
+Istiqamah is a prayer tracker for Android, free on Google Play, from MadeByWaleed.
 
 According to its listing, it lets you log your five daily prayers and see streaks and a history calendar. It also has prayer times, a Qibla compass, a Qada counter, a Hijri date, dhikr counters, a home-screen widget, and backup and CSV export. The listing says it contains no ads. It states that prayer records stay on your phone unless you turn on Google Drive sync, and that basic usage and crash information is sent to Google.
 
-Honest limits: it is Android only, it is a new app, and it does not replace a full Quran app. It is about tracking and habit, not reading. You can see details and the privacy policy on the [Istiqamah page](https://madebywaleed.com/apps/istiqamah/).
+Worth knowing: it is Android only, it is a new app, and it does not replace a full Quran app. It is about tracking and habit, not reading. You can see details and the privacy policy on the [Istiqamah page](https://madebywaleed.com/apps/istiqamah/).
 
 - **Best for:** people who want a quiet, ad-free way to track prayers and build consistency.
 
@@ -84,7 +84,7 @@ Whatever you pick, one or two good apps beat five half-used ones.
 
 ## Sources
 
-Google Play and App Store listings (details as shown in the snapshots checked):
+Google Play and App Store listings. Details are as shown in listing snapshots from October 2026 (Istiqamah: December 2026), with iPhone availability from the App Store:
 
 - [Quran for Android - Quran.com](https://play.google.com/store/apps/details?id=com.quran.labs.androidquran)
 - [Quran for Android on GitHub (licence)](https://github.com/quran/quran_android)
