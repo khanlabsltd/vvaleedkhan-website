@@ -498,7 +498,10 @@ body.blog.topic-travel.is-post .menu,body.blog.journal .menu{background:var(--bg
 @media(max-width:640px){.journal .jhero::before{background-image:url(/assets/blog/travel/journal/world-1200.webp)}}
 .journal .jcompass{display:none}
 .journal .jtitle{margin:10px auto 0}
-/* 1949 memorial stamp beside the title card: kept straight and clear of everything else. */
-.journal .jhero{position:relative}
-.journal .jquaid{position:absolute;left:24px;bottom:4px;width:270px;height:auto}
-@media(max-width:1000px){.journal .jquaid{position:static;display:block;margin:22px auto 0;max-width:80%}}
+/* Plain heading under the map, then the 1949 memorial stamp: straight, uncovered, away from ads. */
+.journal .jtext{text-align:center;margin:26px auto 0;max-width:640px}
+.journal .jtext h1{margin:0 0 6px}
+.journal .jtext .lede{margin:0;font-size:18px}
+.journal .jquaid{display:block;margin:14px auto 0;width:240px;max-width:80%;height:auto}
+.journal .jcities{margin-top:34px}
+@media(max-width:640px){.journal .jquaid{width:270px}}

@@ -134,13 +134,11 @@ STAMPS=[('Dubai','/blog/tags/dubai/','dubai'),('Abu Dhabi','/blog/tags/abu-dhabi
 ('Fujairah','/blog/tags/fujairah/','fujairah'),('Kalba','/blog/tags/kalba/','kalba'),('Hatta','/blog/travel/hatta-day-trip-from-dubai/','hatta'),
 ('Liwa','/blog/travel/liwa-desert-guide/','liwa'),('Peshawar','/blog/travel/peshawar-travel-guide/','peshawar'),('Kaghan Valley','/blog/travel/kaghan-valley-travel-guide/','kaghan')]
 def journal_head(desc):
-    lt=''.join('<span aria-hidden="true">%s</span>'%c for c in 'Travel')
     st=''.join('<li><a href="%s"><img src="%sstamp-%s.webp" alt="%s" width="130" height="161" loading="lazy"></a></li>'%(u,JART,f,E_(n)) for n,u,f in STAMPS)
     extra=''.join('<a href="/blog/tags/%s/">%s</a>'%(t,E_(lbl(t))) for t in ('uae','desert'))
-    return ('<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap" rel="stylesheet"><div class="jhero"><img class="jcompass" src="%scompass.webp" alt="" width="200" height="217">'
-      '<div class="jtitle"><p class="eyebrow">Topic</p><h1 aria-label="Travel">%s</h1><p class="jword" aria-hidden="true">Journal</p><p class="lede">%s</p></div><img class="jquaid" src="%sstamp-quaid-1949.webp" alt="Pakistan 3 annas postage stamp from 1949 in memory of Quaid-e-Azam" width="598" height="408"></div>'
+    return ('<div class="jhero"><div class="jtext"><h1>Travel</h1><p class="lede">%s</p></div><img class="jquaid" src="%sstamp-quaid-1949.webp" alt="Pakistan 3 annas postage stamp from 1949 in memory of Quaid-e-Azam" width="598" height="408"></div>'
       '<nav class="jcities" aria-label="Travel places"><p class="jlabel">Browse by city</p><ul>%s</ul><p class="jextra">Also: %s</p></nav>'
-      '<div class="jpath" aria-hidden="true"><svg viewBox="0 0 900 100" preserveAspectRatio="none"><path d="M4,30 C170,100 330,100 470,70 S720,20 810,42" fill="none" stroke="#6d5640" stroke-width="3" stroke-dasharray="10 9" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><img src="%splane.webp" alt="" width="210" height="210" loading="lazy"></div>')%(JART,lt,desc,JART,st,extra,JART)
+      '<div class="jpath" aria-hidden="true"><svg viewBox="0 0 900 100" preserveAspectRatio="none"><path d="M4,30 C170,100 330,100 470,70 S720,20 810,42" fill="none" stroke="#6d5640" stroke-width="3" stroke-dasharray="10 9" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><img src="%splane.webp" alt="" width="210" height="210" loading="lazy"></div>')%(desc,JART,st,extra,JART)
 def boarding(p):
     city=JCITY.get(p['slug'],('UAE',None))[0]
     return ('<span class="media pass" aria-hidden="true"><span class="ptop"><b>Wander Air</b><i>Boarding pass</i></span>'
