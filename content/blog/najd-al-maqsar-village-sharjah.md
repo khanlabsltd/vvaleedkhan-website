@@ -15,7 +15,6 @@ sponsored: false
 affiliate: false
 redirect_from:
   - /najd-al-maqsar-village-sharjahs-historical-past
-  - /najd-al-maqsar-village-sharjahs-historical-past/
   - /2025/03/sharjah-najd-al-maqsar-village-history.html
 ---
 

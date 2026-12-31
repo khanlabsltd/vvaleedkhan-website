@@ -18,9 +18,7 @@ sponsored: false
 affiliate: false
 redirect_from:
   - /fly-jinnah-airlines-review
-  - /fly-jinnah-airlines-review/
   - /fly-jinnah-airline-economy-class-review
-  - /fly-jinnah-airline-economy-class-review/
   - /2024/10/fly-jinnah-airlines-review.html
 ---
 

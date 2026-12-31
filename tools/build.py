@@ -314,7 +314,8 @@ def main():
     local+=[('/blog/food-and-drink/','/blog/food-drink/')]+[('/blog/food-and-drink/%s/'%p['slug'],p['url']) for p in posts if p['topic']=='food-drink']
     # old blog.vvaleedkhan.com (Blogger) paths: absolute targets so they work from the blog. host too
     B='https://vvaleedkhan.com'
-    old=[(a,B+b) for a,b in red if not a.startswith('/entrepreneurialism')]
+    # root-level old slugs use relative targets: Cloudflare counts absolute targets as 'dynamic' rules (limit 100)
+    old=[(a,b if re.fullmatch(r'/[^/]+',a) else B+b) for a,b in red if not a.startswith('/entrepreneurialism')]
     old+=[(a.lower(),b) for a,b in old if a.lower()!=a]
     old+=[(p,B+t) for p,t in [('/p/about.html','/blog/about/'),('/p/contact.html','/blog/contact/'),('/p/work-with-me.html','/blog/work-with-me/'),('/p/privacy-policy.html','/privacy'),('/p/terms-and-conditions.html','/terms/'),('/p/disclaimer.html','/disclaimer/'),('/p/sitemap.html','/blog/archive/')]]
     seen=set(a for a,_ in local); local+=[x for x in old if x[0] not in seen and not seen.add(x[0])]

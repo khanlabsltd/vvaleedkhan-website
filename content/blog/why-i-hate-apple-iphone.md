@@ -15,7 +15,6 @@ sponsored: false
 affiliate: false
 redirect_from:
   - /why-i-hate-apple-iphone
-  - /why-i-hate-apple-iphone/
   - /2024/11/why-i-hate-apple-iphone-rant.html
 ---
 

@@ -18,7 +18,6 @@ sponsored: false
 affiliate: false
 redirect_from:
   - /invygo-review-uae-car-rental-subscription
-  - /invygo-review-uae-car-rental-subscription/
   - /2025/03/Invygo-review-uae.html
 ---
 

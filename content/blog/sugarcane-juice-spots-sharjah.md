@@ -15,7 +15,6 @@ sponsored: false
 affiliate: false
 redirect_from:
   - /sugarcane-juice-sharjah
-  - /sugarcane-juice-sharjah/
   - /2025/03/sugarcane-juice-sharjah.html
 ---
 
