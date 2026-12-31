@@ -140,7 +140,7 @@ def journal_head(desc):
     return ('<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap" rel="stylesheet"><div class="jhero"><img class="jcompass" src="%scompass.webp" alt="" width="200" height="217">'
       '<div class="jtitle"><p class="eyebrow">Topic</p><h1 aria-label="Travel">%s</h1><p class="jword" aria-hidden="true">Journal</p><p class="lede">%s</p></div></div>'
       '<nav class="jcities" aria-label="Travel places"><p class="jlabel">Browse by city</p><ul>%s</ul><p class="jextra">Also: %s</p></nav>'
-      '<div class="jpath" aria-hidden="true"><img src="%splane.webp" alt="" width="210" height="170" loading="lazy"></div>')%(JART,lt,desc,st,extra,JART)
+      '<div class="jpath" aria-hidden="true"><svg viewBox="0 0 900 100" preserveAspectRatio="none"><path d="M4,30 C170,100 330,100 470,70 S720,20 810,42" fill="none" stroke="#6d5640" stroke-width="3" stroke-dasharray="10 9" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><img src="%splane.webp" alt="" width="210" height="210" loading="lazy"></div>')%(JART,lt,desc,st,extra,JART)
 def boarding(p):
     city=JCITY.get(p['slug'],('UAE',None))[0]
     return ('<span class="media pass" aria-hidden="true"><span class="ptop"><b>Wander Air</b><i>Boarding pass</i></span>'
@@ -159,7 +159,7 @@ def navhtml(path):
     logo=open(os.path.join(ROOT,'content','brand','logo.svg'),encoding='utf-8').read()
     more='<details class="mmore"><summary aria-label="More">Menu</summary><div>'+u('/blog/guides/','Guides',top=='guides')*('guides' in ACTIVE)+u('/blog/reviews/','Reviews',top=='reviews')+u('/blog/about/','About',top=='about')+u('/blog/work-with-me/','Work with me',top=='work-with-me')+u('/blog/contact/','Contact',top=='contact')+'</div></details>'
     h=util+'<header class="sitehead"><a class="logo" href="/blog/" aria-label="Waleed Khan, blog home">%s</a>%s<p class="tagline"><i></i>Food &middot; Travel &middot; Tech &middot; Business &amp; Finance &middot; Lifestyle<i></i></p></header><nav class="menu" aria-label="Blog"><ul>%s</ul></nav>'%(logo,more,items)
-    if top in TOPICS and TOPIC_TAGS.get(top) and not (top=='travel' and (len(parts)==2 or parts[2]=='page')):
+    if top in TOPICS and TOPIC_TAGS.get(top) and not (top=='travel' and len(parts)==2):
         sub=''.join('<a href="/blog/tags/%s/">%s</a>'%(t,E_(lbl(t))) for t in TOPIC_TAGS[top])
         grp=sub
         chars=sum(len(lbl(t)) for t in TOPIC_TAGS[top])
@@ -172,6 +172,7 @@ def bodyclass(path):
     top=parts[1] if len(parts)>1 and parts[0]=='blog' else ''
     c=('topic-'+top) if top in TOPICS else ''
     if top in TOPICS and len(parts)==3: c+=' is-post'
+    if path=='/blog/travel/': c+=' journal'
     return c
 def absimg(i):
     if not i: return BASE+'/assets/og/default.png'
@@ -232,9 +233,8 @@ def media(p):
 def card(p,journal=False):
     m=boarding(p) if journal and media(p).startswith('<span class="media ph') else media(p)
     return '<li class="card topic-%s"><a href="%s">%s<span class="k">%s</span><h3>%s</h3><p>%s</p><span class="date">%s</span></a></li>'%(p['topic'],p['url'],m,E_(TOPICS[p['topic']][0]),E_(p['title']),E_(p['description']),fd(p['date']))
-def listing(ps,top=''):
-    out=[card(p,bool(ps) and all(q['topic']=='travel' for q in ps) and (top=='travel' or top=='related')) for p in ps]
-    if top=='related': top=''
+def listing(ps,top='',journal=False):
+    out=[card(p,journal) for p in ps]
     if top and len(out)>=4: out.insert(3,'<li class="adli">%s</li>'%adbox(top,'infeed','','in-feed'))
     if top and len(out)>=11: out.insert(10,'<li class="adli">%s</li>'%adbox(top,'infeed','','in-feed'))
     return '<ul class="cards">'+''.join(out)+'</ul>'
@@ -262,7 +262,7 @@ def paginate(base,title,desc,intro,ps,trail,per=12):
             mix.sort(key=lambda p:p['date'],reverse=True)
             body='<div class="homeintro">%s</div>'%intro+featured(feat)+'<h2 class="sec">Fresh from every topic</h2>'+listing(mix)+'<p class="allposts"><a class="more" href="/blog/archive/">All posts</a></p>'
         else:
-            body=crumbs(trail)+(journal_head(desc) if base.startswith('/blog/travel/') else '<div class="head">%s</div>'%intro)+listing(chunk,base.strip('/').split('/')[1] if base.count('/')==3 and base.split('/')[2] in TOPICS else '')+nav
+            body=crumbs(trail)+(journal_head(desc) if path=='/blog/travel/' else '<div class="head">%s</div>'%intro)+listing(chunk,base.strip('/').split('/')[1] if base.count('/')==3 and base.split('/')[2] in TOPICS else '',path=='/blog/travel/')+nav
         page(path,t,desc,body,robots='index, follow' if i==0 else 'noindex, follow')
 
 import re as _re
@@ -310,13 +310,11 @@ def main():
         elif p.get('affiliate'): disc='<p class="note">This post contains affiliate links.</p>'
         if p.get('rating'): disc='<p class="myrating"><strong>My rating:</strong> %s/5 <span>for %s</span></p>'%(('%g'%p['rating']),E_(p['review_of']))+disc
         art=crumbs([('/blog/','Blog'),('/blog/%s/'%p['topic'],TOPICS[p['topic']][0]),p['title']])
-        jc=JCITY.get(p['slug'],(None,None))[1] if p['topic']=='travel' else None
-        if jc: art+='<img class="jstamp" src="%sstamp-%s.webp" alt="" width="130" height="161">'%(JART,jc)
         art+='<div class="head"><p class="eyebrow">%s</p><h1>%s</h1><p class="byline"><span>Published <time datetime="%s">%s</time></span><span>Updated <time datetime="%s">%s</time></span><span>%d min read</span></p></div>'%(E_(TOPICS[p['topic']][0]),nb(emph(p['title']) if p['topic']=='lifestyle' else E_(p['title'])),p['date'],fd(p['date']),p['updated'],fd(p['updated']),mins)
         body=place_ads(body,p['topic'])
         art+='<div class="postwrap"><aside class="sideads left"><div class="sideinner">%s</div></aside><aside class="sideads"><div class="sideinner">%s</div></aside><article class="post">%s%s%s</article></div>'%(adbox(p['topic'],'display','ad-side','side-left'),adbox(p['topic'],'display','ad-side','side-right'),disc,body,('<div class="tags" aria-label="Tags">%s</div>'%tg) if tg else '')
         art+=adbox(p['topic'],'multiplex','ad-multi','multiplex')
-        if related: art+='<section class="more"><h2>More in %s</h2>%s</section>'%(E_(TOPICS[p['topic']][0]),listing(related,'related' if p['topic']=='travel' else ''))
+        if related: art+='<section class="more"><h2>More in %s</h2>%s</section>'%(E_(TOPICS[p['topic']][0]),listing(related))
         ld=json.dumps({"@context":"https://schema.org","@graph":[{"@type":"Article","headline":p['title'],"description":p['description'],"datePublished":p['date'],"dateModified":p['updated'],"author":{"@type":"Person","@id":BASE+"/#person","name":"Waleed Khan","url":BASE+"/about","sameAs":SAMEAS},"mainEntityOfPage":BASE+p['url'],"image":absimg(p['image'])},
           *([review_ld(p)] if p.get('rating') else []),
           {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i+1,"name":n,"item":BASE+u} for i,(u,n) in enumerate([('/blog/','Blog'),('/blog/%s/'%p['topic'],TOPICS[p['topic']][0]),(p['url'],p['title'])])]}]},ensure_ascii=False)
