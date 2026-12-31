@@ -542,12 +542,17 @@ body.blog.journal #main .card span.media:not(.ph)::before{content:none}
 body.blog.journal #main .card span.media:not(.ph)::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:url(/assets/blog/travel/journal/frame-tapes.webp) center/100% 100% no-repeat}
 body.blog.journal #main .card span.media:not(.pass):not(.ph) img{position:absolute;left:9.38%;top:15.23%;width:79.29%;height:70.81%;aspect-ratio:auto;object-fit:cover}
 body.blog.journal #main .card span.media.jst:not(.pass):not(.ph) img{position:absolute;left:50%;top:50%;height:74%;width:auto;aspect-ratio:auto;object-fit:contain;transform:translate(-50%,-50%) rotate(1deg)}
-/* Travel posts: "The short answer" as a travel note on torn paper with a tape label. */
-body.blog.topic-travel.is-post #main .answer{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));column-gap:22px;overflow:visible;margin:26px 0 30px;padding:6px 14px 4px;background:none;box-shadow:none;border-radius:0;border-style:solid;border-width:30px;border-color:transparent;border-image:url(/assets/blog/travel/journal/note-paper.webp) 56 fill / 30px stretch;color:#3d2b1d}
+/* Travel posts: "The short answer" on LEE's two-roll scroll (Freepik/Magnific free licence: the credit under the post must stay). */
+body.blog.topic-travel.is-post #main .answer{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));column-gap:14px;overflow:visible;margin:20px calc(-1 * clamp(0px,calc((100vw - 820px) / 2),48px)) 30px;padding:0;background:linear-gradient(#f6e5b6,#f6e5b6) center/calc(100% - 150px) calc(100% - 96px) no-repeat border-box;box-shadow:none;border-radius:0;border-style:solid;border-color:transparent;border-width:52px 78px 50px;border-image:url(/assets/blog/travel/journal/scroll-two.webp) 153 228 148 228 fill stretch;color:#3d2b1d}
 body.blog.topic-travel.is-post #main .answer:before,body.blog.topic-travel.is-post #main .answer .answer-k:before,body.blog.topic-travel.is-post #main .answer .answer-k:after{content:none}
 body.blog.topic-travel.is-post #main .answer>*{grid-column:1/-1;margin-left:0;margin-right:0}
-body.blog.topic-travel.is-post #main .answer .answer-k{justify-self:start;display:block;margin:-44px 0 14px -14px;padding:13px 34px 14px;border-radius:0;transform:rotate(-2deg);background:url(/assets/blog/travel/journal/tape-brown.webp) center/100% 100% no-repeat;font-size:15px}
+body.blog.topic-travel.is-post #main .answer .answer-k{justify-self:start;display:block;margin:0 0 14px -6px;padding:13px 34px 14px;border-radius:0;transform:rotate(-2deg);background:url(/assets/blog/travel/journal/tape-brown.webp) center/100% 100% no-repeat;font-size:15px}
 body.blog.topic-travel.is-post #main .answer .answer-k strong{color:#fff8e8;text-shadow:0 1px 2px rgba(40,22,8,.6)}
-body.blog.topic-travel.is-post #main .answer p{color:#3d2b1d}
+body.blog.topic-travel.is-post #main .answer p,body.blog.topic-travel.is-post #main .answer li{color:#3d2b1d}
 body.blog.topic-travel.is-post #main .answer p.st{grid-column:auto;margin:4px 0 12px;padding-top:10px;border-top:2px dashed rgba(92,61,36,.45);font-size:16px;line-height:1.45}
 body.blog.topic-travel.is-post #main .answer p.st strong{display:inline-block;margin-bottom:2px;font:400 21px/1.3 'TJ Type','Courier New',monospace;color:#3d2b1d}
+@media(max-width:700px){body.blog.topic-travel.is-post #main .answer{margin-left:-12px;margin-right:-12px;background:none;border-width:56px 38px 55px;border-image:url(/assets/blog/travel/journal/scroll-two-up.webp) 223 153 218 153 fill stretch}}
+body.blog.topic-travel.is-post #main .artcredit{font-size:13px;margin:18px 0 0;color:#5c3d24}body.blog.topic-travel.is-post #main .artcredit a{color:inherit;text-decoration:underline}
+/* Numbers in the old book headings come from EB Garamond, which has full-height digits. */
+@font-face{font-family:'TJ Fell';font-style:normal;font-weight:400;font-display:swap;size-adjust:106%;src:url(/assets/blog/fonts/travel/garamond-latin.woff2) format('woff2');unicode-range:U+0030-0039}
+@media(min-width:701px){body.blog.topic-travel.is-post #main .answer:has(p.st~p.st~p.st~p.st){grid-template-columns:1fr 1fr}}
