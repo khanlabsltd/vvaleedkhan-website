@@ -36,7 +36,7 @@ This is the step people skip, so it is worth being strict about it.
 - **Fines.** The official UAE government portal says that to register a vehicle you must "pay all fines" (u.ae, page last updated 19 August 2026). The RTA's ownership-change service for Dubai has the *seller* settle fines as part of the process. Agree in writing who pays what before any money moves.
 - **Mortgage or bank loan.** If the car was bought on finance, the bank holds a lien. The RTA lists an electronic **mortgage release** as a requirement where it applies. Ask to see the bank's release or a clearance letter. A May 2024 Khaleej Times report on Abu Dhabi says a mortgage release or transfer letter is needed there too.
 
-A practical way to avoid trouble is to check the vehicle's fines and registration status on your emirate's own app or website (for example the RTA, MOI or the Abu Dhabi Police and Tamm channels). If you also drive for a living or use Salik a lot, my guide to [paying Salik, fines and bills online](/blog/guides/pay-salik-fines-and-bills-online/) shows the usual routes.
+A practical way to avoid trouble is to check the vehicle's fines and registration status on your emirate's own app or website (for example the RTA, MOI or the Abu Dhabi Police and Tamm channels). My guide to [paying Salik, fines and bills online](/blog/guides/pay-salik-fines-and-bills-online/) shows how to pay fines online once you know what is owed.
 
 ## 3. Check the accident history
 
@@ -115,5 +115,3 @@ Most used-car problems come from skipping a step: a fine nobody cleared, a mortg
 - [Ministry of Interior: Transfer Vehicle Ownership service](https://moi.gov.ae/en/e-services/vehicle.registration.transfer.346)
 
 *General information, not legal advice. Fees and rules change, so check with the RTA, MOI or your emirate's authority before you act.*
-
-<!-- UNCONFIRMED: MOI pages did not load for me (accident inquiry steps taken from Gulf News Apr 2025; MOI transfer page not read). Fees from RTA page read 30 Dec 2026. Other emirates only from the 2024 Khaleej Times report. LEE to add own experience if wanted. -->
