@@ -118,13 +118,13 @@ Finished applications move to **Attested Applications** (the page is titled "Pro
 
 ## What happens after you submit
 
-This is what I understand from using the portal: when the review changes to Approved, the challan (the fee slip) is generated. Once the challan is paid, appointment booking opens. Because this is e-attestation, approval can take a few minutes or a little while. I did not take screenshots of the challan, payment or appointment screens, so I do not show them here.
+MOFA's [How it works](https://attestation.mofa.gov.pk/how-it-works) page describes the official order: an officer reviews your application, you book an appointment after approval, the challan (the fee slip) appears only after the appointment is booked, you pay online, then you visit the liaison office on your date and collect your attested documents from the delivery counter after 1 to 3 hours.
 
-Please read this together with MOFA's own description. MOFA's [How it works](https://attestation.mofa.gov.pk/how-it-works) page says: an officer reviews your application, you book an appointment after approval, the challan appears only after the appointment is booked, you pay online, then visit the liaison office on your date and collect your attested documents from the delivery counter after 1 to 3 hours. The order differs from what I described above, and MOFA's pages do not say whether a visit is always needed. Follow the steps your own portal shows, and treat MOFA's pages as the official version.
+My own application was an e-attestation and I did not visit an office, and I received the attested document electronically (the status changed to E-Issued). I do not remember the exact order of the challan and appointment steps, so I do not describe it from memory. MOFA's pages do not say whether a visit is always needed, so follow the steps your own portal shows and treat MOFA's pages as the official version. I have no screenshots of the challan, payment or appointment screens, so I do not show them here.
 
 ## How long does it take?
 
-The official announcement in the portal says MOFA aims to process and attest documents digitally within **72 working hours (three working days)** of submission. If an application is still unprocessed after that, eligible applicants may visit MOFA Islamabad or a liaison office in Karachi, Lahore, Peshawar, Quetta or Gujrat for walk-in attestation. Actual times can differ, so follow the status in your own portal.
+The official announcement in the portal says MOFA aims to process and attest documents digitally within **72 working hours (three working days)** of submission. If an application is still unprocessed after that, eligible applicants may visit MOFA Islamabad or a liaison office in Karachi, Lahore, Peshawar, Quetta or Gujrat for walk-in attestation. In my case it took at most a week. Actual times can differ, so follow the status in your own portal.
 
 ## Fees
 
