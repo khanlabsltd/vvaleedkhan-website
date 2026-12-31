@@ -482,3 +482,9 @@ body.blog.journal .wrap#main::before{display:none}
 body.blog.journal .sitehead,body.blog.journal .util,body.blog.journal .wrap{background:transparent}
 body.blog.journal .menu{background:var(--bg);box-shadow:none}
 @media(max-width:640px){.journal .jpath{height:80px}.journal .jpath img{width:80px}}
+
+/* Travel posts only: light cream background with faint paper grain. */
+body.blog.topic-travel.is-post{--bg:#f4edda;background:url(/assets/blog/travel/journal/paper.webp),var(--bg)}
+body.blog.topic-travel.is-post .wrap#main::before{display:none}
+body.blog.topic-travel.is-post .sitehead,body.blog.topic-travel.is-post .util,body.blog.topic-travel.is-post .wrap{background:transparent}
+body.blog.topic-travel.is-post .menu{background:url(/assets/blog/travel/journal/paper.webp),var(--bg);box-shadow:none}
