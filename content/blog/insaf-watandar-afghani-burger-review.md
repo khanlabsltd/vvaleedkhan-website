@@ -25,13 +25,13 @@ affiliate: false
 
 **Best part:** The balance: the shape, the mix of ingredients and how fresh it all tasted.
 
-**Price:** 120 Rs when I bought it. The price has gone up since, so ask the shop for today's price.
+**Price:** 350 Rs in January 2027. It was 120 Rs when I first bought it in October 2020.
 
 **Good for:** A filling snack, or a full meal if you eat two.
 
 Insaf Watandar is a small shop in Hayatabad, Peshawar, known for Afghani burgers. This review is about one burger: the Afghani single beef sausage burger, which I bought and took home. It is short for now, and I will add more when I visit again.
 
-*Tried: October 2020, takeaway to home. Last updated: January 2027. I paid for the food myself. Prices here are from my visit and have changed since.*
+*Tried: October 2020, takeaway to home. Last updated: January 2027. I paid for the food myself. The 350 Rs price is as of January 2027; the menu photo below shows older prices.*
 
 ![Afghani single beef sausage burger from Insaf Watandar in Peshawar, opened to show the sausage, fries, cabbage and green sauce inside the bread](/assets/blog/insaf-watandar-afghani-burger-review/afghani-single-beef-sausage-burger-peshawar.webp)
 
@@ -50,7 +50,7 @@ Insaf Watandar is a small shop in Hayatabad, Peshawar, known for Afghani burgers
 |  |  |
 | --- | --- |
 | **Dish** | Afghani single beef sausage burger |
-| **Price on my visit** | 120 Rs (it has increased since) |
+| **Price** | 350 Rs as of January 2027 (120 Rs on my October 2020 visit) |
 | **Inside** | Beef sausage, fries, cabbage and sauces in flatbread |
 | **Portion** | One is a snack, two made me completely full |
 | **How I had it** | Takeaway, eaten at home |
@@ -69,7 +69,7 @@ For me, two of these burgers make me completely full. For many people one is eno
 
 ## Is it worth the price?
 
-When I bought it, this burger was 120 Rs, which I thought was good value for how filling it is. The price has gone up since then, so check the current price with the shop before you order.
+When I bought it in October 2020, this burger was 120 Rs. In January 2027 it is 350 Rs, almost three times more, so it is a much pricier snack now. Prices can change, so check with the shop before you order.
 
 ## Pros, cons and my verdict
 
@@ -82,17 +82,17 @@ When I bought it, this burger was 120 Rs, which I thought was good value for how
 
 ### Cons
 
-- The price has increased since I bought it, so it costs more than the 120 Rs I paid
+- The price has gone up from 120 Rs to 350 Rs since 2020
 
-**Who should try it:** Anyone in Peshawar who wants a filling Afghani burger. Would I go back? Yes.
+**Who should try it:** Anyone in Peshawar who wants a filling Afghani burger. Would I go back? Yes, though the price is now much higher than in 2020.
 
 ## Where to find it
 
 Insaf Watandar is at Hayatabad Phase 1, S-D1, Bilal Market, Street 1, Shop 3, Peshawar. [Open it on Google Maps](https://maps.app.goo.gl/9s4Fhvs1rRCiHqJs5). For delivery, the number is 0332 1501594. You can also find them on [Instagram](https://www.instagram.com/insaf_watandar/) and [Facebook](https://www.facebook.com/profile.php?id=61583372712110). I did not check opening hours, so confirm with the shop.
 
-Here is the menu from my visit. Many other burgers were listed, from single and double sausage and meat loaf burgers to bigger ones. **These prices are old and have since gone up.**
+Here is the menu from my visit. Many other burgers were listed, from single and double sausage and meat loaf burgers to bigger ones. **These prices are from 2020 and are old. For example, the burger I tried was 120 Rs then and is 350 Rs in January 2027.**
 
-![Insaf Afghani Burger menu from my visit. The prices are older and have since increased](/assets/blog/insaf-watandar-afghani-burger-review/insaf-watandar-burger-menu-older-prices.webp)
+![Insaf Afghani Burger menu from my visit. The prices are from 2020 and have since increased](/assets/blog/insaf-watandar-afghani-burger-review/insaf-watandar-burger-menu-older-prices.webp)
 
 ## Frequently asked questions
 
@@ -102,7 +102,7 @@ The Afghani single beef sausage burger.
 
 ### How much is the Afghani burger at Insaf Watandar?
 
-It was 120 Rs when I bought it. It has increased since then, so ask the shop for the current price.
+It is 350 Rs as of January 2027. It was 120 Rs when I bought it in October 2020. Prices can change, so check with the shop.
 
 ### Is one burger enough?
 
