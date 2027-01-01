@@ -5,7 +5,7 @@ slug: insaf-watandar-afghani-burger-review
 type: review
 topic: food-drink
 tags: [burgers, peshawar, reviews]
-date: 2020-10-07
+date: 2027-01-01
 updated: 2027-01-01
 author: waleed-khan
 review_of: "Insaf Watandar"
