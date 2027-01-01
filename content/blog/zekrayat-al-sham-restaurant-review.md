@@ -61,7 +61,7 @@ I visited Zekrayat Al Sham at its Al Buhaira branch in Sharjah and ordered two b
 
 ## Meat manakish
 
-**Price: 9 AED.** The meat manakish was a round, thin flatbread topped with minced beef and pine nuts, baked with a lightly charred edge. It was fresh, juicy and soft. What stood out was the natural, fresh taste of the beef, which came through clearly instead of being hidden under heavy spices.
+**Price: 9 AED** on my visit. The restaurant's online menu listed the Meat Manakish at 8 AED when I checked on 1 January 2027, so the price may have changed. The meat manakish was a round, thin flatbread topped with minced beef and pine nuts, baked with a lightly charred edge. It was fresh, juicy and soft. What stood out was the natural, fresh taste of the beef, which came through clearly instead of being hidden under heavy spices.
 
 ## The meat and cheese boat flatbread
 
