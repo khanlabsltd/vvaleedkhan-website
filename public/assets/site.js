@@ -23,3 +23,7 @@ window.WK={
  copy:function(t,btn){var done=function(){if(btn){var o=btn.textContent;btn.textContent='Copied';setTimeout(function(){btn.textContent=o},1500)}};if(navigator.clipboard){navigator.clipboard.writeText(t).then(done).catch(function(){prompt('Copy:',t)})}else prompt('Copy:',t)}
 };
 })();
+/* Travel pages: line the sticky menu's paper up with the page's paper, so the menu looks see-through. */
+(function(){var b=document.body,m=document.querySelector('.menu');if(!m||!b.matches('.topic-travel.is-post,.journal'))return;
+var t=false,set=function(){t=false;m.style.backgroundPositionY=-(m.getBoundingClientRect().top+window.pageYOffset)+'px'},on=function(){if(!t){t=true;requestAnimationFrame(set)}};
+addEventListener('scroll',on,{passive:true});addEventListener('resize',on);addEventListener('load',on);set()})();

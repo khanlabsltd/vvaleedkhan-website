@@ -556,3 +556,12 @@ body.blog.topic-travel.is-post #main .artcredit{font-size:13px;margin:18px 0 0;c
 /* Numbers in the old book headings come from EB Garamond, which has full-height digits. */
 @font-face{font-family:'TJ Fell';font-style:normal;font-weight:400;font-display:swap;size-adjust:106%;src:url(/assets/blog/fonts/travel/garamond-latin.woff2) format('woff2');unicode-range:U+0030-0039}
 @media(min-width:701px){body.blog.topic-travel.is-post #main .answer:has(p.st~p.st~p.st~p.st){grid-template-columns:1fr 1fr}}
+/* Travel page and posts: see-through city strip; the menu carries the same paper as the page (site.js lines it up), so scrolled text stays hidden behind it. */
+body.blog.topic-travel.is-post .subnav,body.blog.journal .subnav{background:transparent;border-bottom:2px dotted #8a6a45}
+body.blog.topic-travel.is-post .menu,body.blog.journal .menu{background:url(/assets/blog/travel/paper-tile-1600.webp) top center/100% auto repeat,var(--bg)}
+@media(min-width:1367px),(min-width:701px) and (min-resolution:1.5dppx){body.blog.topic-travel.is-post .menu,body.blog.journal .menu{background-image:url(/assets/blog/travel/paper-tile-2560.webp)}}
+@media(max-width:700px){body.blog.topic-travel.is-post .menu,body.blog.journal .menu{background-image:url(/assets/blog/travel/paper-tile-phone.webp)}}
+/* A second copy of the scroll, 1px lower, covers the hairline seams between its stretched slices. */
+body.blog.topic-travel.is-post #main .answer{isolation:isolate}
+body.blog.topic-travel.is-post #main .answer:before{content:"";position:absolute;z-index:-1;pointer-events:none;inset:-51px -78px -51px;width:auto;height:auto;border-radius:0;background:none;border-style:solid;border-color:transparent;border-width:52px 78px 50px;border-image:url(/assets/blog/travel/journal/scroll-two.webp) 153 228 148 228 fill stretch}
+@media(max-width:700px){body.blog.topic-travel.is-post #main .answer:before{inset:-55px -38px -56px;border-width:56px 38px 55px;border-image:url(/assets/blog/travel/journal/scroll-two-up.webp) 223 153 218 153 fill stretch}}
