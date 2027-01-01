@@ -1,6 +1,6 @@
 ---
 title: "Zekrayat Al Sham Review: Al Buhaira, Sharjah"
-description: "Zekrayat Al Sham restaurant review from the Al Buhaira branch in Sharjah: meat manakish, a meat and cheese boat flatbread, free laban, prices and the bakery-style setting."
+description: "Zekrayat Al Sham restaurant review from the Al Buhaira branch in Sharjah: meat manakish, sujuk manakish with cheese, free laban, prices and the bakery-style setting."
 slug: zekrayat-al-sham-restaurant-review
 type: review
 topic: food-drink
@@ -25,11 +25,11 @@ affiliate: false
 
 **Best part:** The natural, fresh taste of the beef.
 
-**Price:** The meat manakish is 8 AED on the restaurant's online menu (checked 1 January 2027), and the boat-shaped meat and cheese flatbread was 12 AED. The laban was free.
+**Price:** The meat manakish is 8 AED on the restaurant's online menu (checked 1 January 2027), and the sujuk manakish with cheese was about 12 AED. The laban was free.
 
 **Good for:** A light, traditional bakery-style meal for one.
 
-I visited Zekrayat Al Sham at its Al Buhaira branch in Sharjah and ordered two baked flatbreads, meat manakish and a boat-shaped one with meat and cheese. This review covers what I ordered, how it tasted, what it cost and what the place is like.
+I visited Zekrayat Al Sham at its Al Buhaira branch in Sharjah and ordered two baked flatbreads, meat manakish and a boat-shaped sujuk manakish with cheese. This review covers what I ordered, how it tasted, what it cost and what the place is like.
 
 *Tried: 21 August 2026, at the Al Buhaira branch in Sharjah. Last updated: 1 January 2027. I paid for the meal myself. The manakish price is from the restaurant's online menu. This is my personal experience.*
 
@@ -39,7 +39,7 @@ I visited Zekrayat Al Sham at its Al Buhaira branch in Sharjah and ordered two b
 
 - [Zekrayat Al Sham at a glance](#zekrayat-al-sham-at-a-glance)
 - [Meat manakish](#meat-manakish)
-- [The meat and cheese boat flatbread](#the-meat-and-cheese-boat-flatbread)
+- [Sujuk manakish with cheese](#sujuk-manakish-with-cheese)
 - [Laban and the salad plate](#laban-and-the-salad-plate)
 - [Portion size](#portion-size)
 - [The place](#the-place)
@@ -51,8 +51,8 @@ I visited Zekrayat Al Sham at its Al Buhaira branch in Sharjah and ordered two b
 
 |  |  |
 | --- | --- |
-| **What I ordered** | Meat manakish, and a boat-shaped flatbread with meat and cheese |
-| **Price** | Meat manakish 8 AED (online menu, 1 January 2027), meat and cheese boat flatbread 12 AED |
+| **What I ordered** | Meat manakish, and sujuk manakish with cheese (boat-shaped) |
+| **Price** | Meat manakish 8 AED (online menu, 1 January 2027), sujuk manakish with cheese about 12 AED |
 | **Free with the meal** | Laban and a plate of salad |
 | **Portion** | Enough for one person |
 | **Branch I tried** | Al Buhaira, Sharjah |
@@ -63,11 +63,11 @@ I visited Zekrayat Al Sham at its Al Buhaira branch in Sharjah and ordered two b
 
 **Price: 8 AED** on the restaurant's online menu, checked on 1 January 2027. I did not note the exact amount on my receipt, so check the menu for the current price. The meat manakish was a round, thin flatbread topped with minced beef and pine nuts, baked with a lightly charred edge. It was fresh, juicy and soft. What stood out was the natural, fresh taste of the beef, which came through clearly instead of being hidden under heavy spices.
 
-## The meat and cheese boat flatbread
+## Sujuk manakish with cheese
 
-**Price: 12 AED.** The second dish was a boat-shaped flatbread, folded at the edges and sprinkled with seeds, with minced meat inside and melted cheese on top. I do not have the name it goes by on the menu, so I am describing it by what it looks like. It came cut into four pieces and arrived hot, with the cheese still melted.
+**Price: about 12 AED.** The second dish was the boat-shaped sujuk manakish with cheese, folded at the edges and sprinkled with seeds, with minced meat inside and melted cheese on top. Sujuk manakish is also on the restaurant's online menu without cheese. It came cut into four pieces and arrived hot, with the cheese still melted.
 
-![The meat and cheese boat flatbread cut into four, with the meat manakish behind it](/assets/blog/zekrayat-al-sham-restaurant-review/meat-and-cheese-boat-flatbread-zekrayat-al-sham-sharjah.webp)
+![The sujuk manakish with cheese cut into four, with the meat manakish behind it](/assets/blog/zekrayat-al-sham-restaurant-review/sujuk-manakish-with-cheese-zekrayat-al-sham-sharjah.webp)
 
 ## Laban and the salad plate
 
@@ -88,7 +88,7 @@ The restaurant is styled like a traditional bakery, with brickwork inside, woode
 ### Pros
 
 - Fresh, juicy and soft meat manakish with a natural beef flavour
-- Low prices: 8 AED for the manakish (online menu) and 12 AED for the boat flatbread
+- Low prices: 8 AED for the manakish (online menu) and about 12 AED for the sujuk manakish with cheese
 - Free laban and a free salad plate
 - A traditional bakery-style setting
 
@@ -102,7 +102,7 @@ I went to the Al Buhaira branch in Sharjah. Search for "Zekrayat Al Sham" on [Go
 
 ### How much is the meat manakish at Zekrayat Al Sham?
 
-On my visit on 21 August 2026, the boat-shaped meat and cheese flatbread cost 12 AED. The restaurant's online menu listed the Meat Manakish at 8 AED on 1 January 2027. Prices can change, so check before you go.
+On my visit on 21 August 2026, the sujuk manakish with cheese cost about 12 AED. The restaurant's online menu listed the Meat Manakish at 8 AED on 1 January 2027. Prices can change, so check before you go.
 
 ### Is the laban free?
 
