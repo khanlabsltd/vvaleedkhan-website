@@ -8,8 +8,8 @@ tags: [mofa-pakistan, attestation, apostille, pakistan]
 date: 2026-12-31
 updated: 2026-12-31
 author: waleed-khan
-image: "/assets/blog/how-to-attest-documents-mofa-pakistan-online/mofa-attestation-guide-featured.webp"
-image_alt: "MOFA Pakistan attestation portal sign-in page, with a label saying this is an unofficial guide"
+image: "/assets/blog/how-to-attest-documents-mofa-pakistan-online/mofa-attestation-guide-cover.webp"
+image_alt: "MOFA Pakistan attestation portal sign-in page"
 draft: false
 sponsored: false
 affiliate: false
@@ -34,7 +34,7 @@ This guide walks through the screens I went through, in order. The screenshots a
 
 ### 1. Sign in or create an applicant account
 
-Open the MOFA attestation portal and sign in. If you are new, choose **Create Applicant Account** and verify your email. The cover image of this post is that sign-in page, cropped.
+Open the MOFA attestation portal and sign in. If you are new, choose **Create Applicant Account** and verify your email.
 
 ### 2. Choose where to get your verification code
 
